@@ -85,65 +85,61 @@ for source in feeds:
     if not url:
         continue
 
-    try:
-        feed = feedparser.parse(url)
+    
+        try:
+            feed = feedparser.parse(url)
 
-    for entry in feed.entries:
-            link = entry.get("link", "")
-            title = entry.get("title", "")
+            for entry in feed.entries:
+                link = entry.get("link", "")
+                title = entry.get("title", "")
 
-            if not link or not title:
-                continue
-
-            published = entry.get("published_parsed") or entry.get("updated_parsed")
-
-            if published:
-                published_at = datetime(*published[:6], tzinfo=timezone.utc)
-                if published_at < datetime.now(timezone.utc) - timedelta(days=7):
+                if not link or not title:
                     continue
 
-            news_id = (
-                link.encode("utf-8")
-            ).hexdigest()[:16]
+                published = entry.get("published_parsed") or entry.get("updated_parsed")
 
-            image = get_image(entry)
-            category = get_category(
-                title,
-                source.get("category", "Gaziantep")
-            )
+                if published:
+                    published_at = datetime(*published[:6], tzinfo=timezone.utc)
+                    if published_at < datetime.now(timezone.utc) - timedelta(days=7):
+                        continue
 
-            if news_id in known:
-                item = known[news_id]
+                news_id = hashlib.sha256(
+                    link.encode("utf-8")
+                ).hexdigest()[:16]
 
-                if image and not item.get("image_url"):
-                    item["image_url"] = image
+                image = get_image(entry)
+                category = get_category(
+                    title,
+                    source.get("category", "Gaziantep")
+                )
 
-                continue
+                if news_id in known:
+                    item = known[news_id]
 
-            item = {
-                "id": news_id,
-                "title": title,
-                "link": link,
-                "source": source.get("name", "RSS"),
-                "category": category,
-                "image_url": image,
-                "date": entry.get("published", ""),
-                "status": "pending",
-                "collected_at": datetime.now(
-                    timezone.utc
-                ).isoformat()
-            }
+                    if image and not item.get("image_url"):
+                        item["image_url"] = image
 
-            news.append(item)
-            known[news_id] = item
+                    continue
 
-    except Exception as error:
-        print("Kaynak okunamadı:", url, error)
+                item = {
+                    "id": news_id,
+                    "title": title,
+                    "link": link,
+                    "source": source.get("name", "RSS"),
+                    "category": category,
+                    "image_url": image,
+                    "date": entry.get("published", ""),
+                    "status": "pending",
+                    "collected_at": datetime.now(
+                        timezone.utc
+                    ).isoformat()
+                }
 
-with open(OUTPUT, "w", encoding="utf-8") as file:
-    json.dump(news, file, ensure_ascii=False, indent=2)
+                news.append(item)
+                known[news_id] = item
 
-print("Toplam haber:", len(news))
-print("Haber toplama tamamlandı.")
+        except Exception as error:
+            print("Kaynak okunamadı:", url, error)
+
 
 
