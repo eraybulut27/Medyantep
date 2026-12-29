@@ -7,56 +7,404 @@
 <meta name="description" content="Medyantep - Gaziantep ve ilçelerinden yerel haberler, siyaset, gündem ve son dakika gelişmeleri.">
 <title>Medyantep | Gaziantep Haber</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f4f5f7;color:#20242b;font-family:Arial,sans-serif}
-a{text-decoration:none;color:inherit}
-header{background:#101c30;color:white}
-.top{max-width:1150px;margin:auto;padding:22px 18px;display:flex;justify-content:space-between;align-items:center;gap:15px}
-.logo{font-size:30px;font-weight:900;letter-spacing:1px}
-.logo span{color:#e53935}
-.tagline{font-size:12px;color:#cbd5e1;margin-top:5px}
-.search{display:flex;gap:6px}
-.search input{width:190px;padding:11px;border:0;border-radius:5px}
-.search button{background:#e53935;color:white;border:0;padding:11px 15px;border-radius:5px}
-nav{background:#1d2b42;border-top:1px solid #344258}
-.navinner{max-width:1150px;margin:auto;display:flex;overflow-x:auto;white-space:nowrap}
-nav a{padding:15px 17px;color:white;font-size:14px}
-nav a:hover{background:#e53935}
-.breaking{background:#d92332;color:white;padding:12px 18px;font-size:14px;font-weight:bold}
-.breaking span{background:white;color:#d92332;padding:5px 9px;margin-right:10px;border-radius:3px}
-.container{max-width:1150px;margin:25px auto;padding:0 15px}
-.section-title{font-size:21px;font-weight:800;border-left:5px solid #e53935;padding-left:12px;margin:25px 0 17px}
-.hero{display:grid;grid-template-columns:2fr 1fr;gap:18px}
-.hero-main,.side-card,.news-card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 2px 9px #0000000d}
-.hero-main{min-height:300px;background:linear-gradient(135deg,#182943,#435a76);color:white;display:flex;align-items:end;padding:28px}
-.hero-main h1{font-size:30px;line-height:1.25;margin:12px 0}
-.hero-main p{color:#e2e8f0;line-height:1.6}
-.label{display:inline-block;background:#e53935;color:white;padding:6px 10px;border-radius:3px;font-size:11px;font-weight:bold}
-.side{display:grid;gap:15px}
-.side-card{padding:20px;border-left:4px solid #e53935}
-.side-card h3{margin:10px 0;font-size:17px}
-.side-card p{font-size:13px;color:#687386;line-height:1.5}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.news-card{padding:19px;min-height:155px}
-.news-card h3{font-size:17px;line-height:1.4;margin:12px 0}
-.news-card p{font-size:13px;color:#687386;line-height:1.5}
-.category{font-size:11px;color:#d92332;font-weight:bold;text-transform:uppercase}
-.empty{padding:25px;background:white;border-radius:8px;color:#687386}
-footer{margin-top:45px;background:#101c30;color:#dbe2ed;padding:35px 18px}
-.footerinner{max-width:1150px;margin:auto}
-footer h2{color:white}
-footer p{font-size:13px;line-height:1.7}
-.small{font-size:12px;color:#aeb9c9;margin-top:25px}
-@media(max-width:700px){
- .top{align-items:flex-start;flex-direction:column}
- .search{width:100%}
- .search input{flex:1;width:100%}
- .hero{grid-template-columns:1fr}
- .hero-main{min-height:260px;padding:20px}
- .hero-main h1{font-size:25px}
- .grid{grid-template-columns:1fr}
- nav a{padding:14px 13px}
+
+* {
+  box-sizing: border-box;
 }
+
+body {
+  margin: 0;
+  background: #f1f3f6;
+  color: #202938;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background: #101b2c;
+  color: white;
+  border-bottom: 4px solid #d62839;
+}
+
+.top {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #e63950;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #bdc7d5;
+  margin-top: 6px;
+  letter-spacing: 1px;
+}
+
+.search {
+  display: flex;
+  gap: 6px;
+}
+
+.search input {
+  padding: 12px;
+  border: 0;
+  border-radius: 5px;
+}
+
+.search button {
+  background: #d62839;
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav {
+  background: #1a2a40;
+}
+
+.navinner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+nav a {
+  padding: 16px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: #d62839;
+}
+
+.breaking {
+  background: #d62839;
+  color: white;
+  padding: 13px 18px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 15px;
+}
+
+.section-title {
+  border-left: 5px solid #d62839;
+  padding-left: 12px;
+  margin: 25px 0 17px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+}
+
+.hero-main {
+  min-height: 330px;
+  border-radius: 10px;
+  background: linear-gradient(135deg,#14263d,#435a76);
+  color: white;
+  padding: 30px;
+  display: flex;
+  align-items: end;
+  box-shadow: 0 5px 18px #00000018;
+}
+
+.hero-main h1 {
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.hero-main p {
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.label {
+  display: inline-block;
+  background: #d7a64a;
+  color: #14263d;
+  padding: 7px 12px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.side {
+  display: grid;
+  gap: 15px;
+}
+
+.side-card,
+.news-card {
+  background: white;
+  border-radius: 9px;
+  padding: 20px;
+  border: 1px solid #e5e9ef;
+  box-shadow: 0 3px 12px #14243a0a;
+}
+
+.side-card {
+  border-left: 4px solid #d62839;
+}
+
+.side-card h3 {
+  font-size: 17px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.news-card {
+  min-height: 155px;
+}
+
+.news-card h3 {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.news-card p {
+  color: #687383;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.category {
+  font-size: 11px;
+  color: #d62839;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.empty {
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+}
+
+footer {
+  margin-top: 45px;
+  background: #101b2c;
+  color: white;
+  padding: 35px 18px;
+  border-top: 4px solid #d62839;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+}
+
+footer h2 {
+  color: white;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.small {
+  font-size: 12px;
+  color: #aeb9c9;
+  margin-top: 25px;
+}
+
+@media(max-width:700px) {
+  .top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .search,
+  .search input {
+    width: 100%;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-main {
+    min-height: 260px;
+    padding: 20px;
+  }
+
+  .hero-main h1 {
+    font-size: 25px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav a {
+    padding: 14px 13px;
+  }
+}
+
+/* MEDYANTEP PROFESYONEL TASARIM */
+body {
+  background: #f2f4f7;
+  color: #172235;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #101d30;
+  border-bottom: 4px solid #d62839;
+}
+
+.top {
+  max-width: 1250px;
+  padding: 22px 18px;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #e63946;
+}
+
+.tagline {
+  color: #cbd5e1;
+  letter-spacing: 1px;
+}
+
+nav {
+  background: #172942;
+}
+
+nav a {
+  transition: .2s;
+}
+
+nav a:hover {
+  background: #d62839;
+}
+
+.breaking {
+  background: #d62839;
+  color: white;
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+.container {
+  max-width: 1250px;
+  padding: 24px 15px;
+}
+
+.hero-main {
+  min-height: 320px;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#14263d,#344f70);
+  box-shadow: 0 8px 25px #14243a20;
+  padding: 35px;
+}
+
+.hero-main h1 {
+  font-size: 34px;
+  line-height: 1.25;
+}
+
+.side-card,
+.news-card {
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #14243a10;
+  border: 1px solid #e8edf2;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.news-card:hover,
+.side-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px #14243a18;
+}
+
+.news-card {
+  padding: 20px;
+  min-height: 170px;
+}
+
+.section-title {
+  border-left: 5px solid #d62839;
+  color: #172235;
+  font-weight: 900;
+}
+
+.category {
+  color: #d62839;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+footer {
+  background: #101d30;
+  border-top: 4px solid #d62839;
+  padding: 40px 18px;
+}
+
+@media(max-width:700px) {
+  .top {
+    padding: 18px 12px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .hero-main {
+    min-height: 250px;
+    padding: 22px;
+  }
+
+  .hero-main h1 {
+    font-size: 25px;
+  }
+
+  .news-card {
+    min-height: 145px;
+  }
+
+  .container {
+    padding: 16px 10px;
+  }
+}
+
 </style>
 </head>
 <body>
