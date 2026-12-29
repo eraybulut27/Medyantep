@@ -1,1 +1,191 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Medyantep - Gaziantep ve ilçelerinden yerel haberler, siyaset, gündem ve son dakika gelişmeleri.">
+<title>Medyantep | Gaziantep Haber</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:#20242b;font-family:Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+header{background:#101c30;color:white}
+.top{max-width:1150px;margin:auto;padding:22px 18px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:30px;font-weight:900;letter-spacing:1px}
+.logo span{color:#e53935}
+.tagline{font-size:12px;color:#cbd5e1;margin-top:5px}
+.search{display:flex;gap:6px}
+.search input{width:190px;padding:11px;border:0;border-radius:5px}
+.search button{background:#e53935;color:white;border:0;padding:11px 15px;border-radius:5px}
+nav{background:#1d2b42;border-top:1px solid #344258}
+.navinner{max-width:1150px;margin:auto;display:flex;overflow-x:auto;white-space:nowrap}
+nav a{padding:15px 17px;color:white;font-size:14px}
+nav a:hover{background:#e53935}
+.breaking{background:#d92332;color:white;padding:12px 18px;font-size:14px;font-weight:bold}
+.breaking span{background:white;color:#d92332;padding:5px 9px;margin-right:10px;border-radius:3px}
+.container{max-width:1150px;margin:25px auto;padding:0 15px}
+.section-title{font-size:21px;font-weight:800;border-left:5px solid #e53935;padding-left:12px;margin:25px 0 17px}
+.hero{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.hero-main,.side-card,.news-card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 2px 9px #0000000d}
+.hero-main{min-height:300px;background:linear-gradient(135deg,#182943,#435a76);color:white;display:flex;align-items:end;padding:28px}
+.hero-main h1{font-size:30px;line-height:1.25;margin:12px 0}
+.hero-main p{color:#e2e8f0;line-height:1.6}
+.label{display:inline-block;background:#e53935;color:white;padding:6px 10px;border-radius:3px;font-size:11px;font-weight:bold}
+.side{display:grid;gap:15px}
+.side-card{padding:20px;border-left:4px solid #e53935}
+.side-card h3{margin:10px 0;font-size:17px}
+.side-card p{font-size:13px;color:#687386;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.news-card{padding:19px;min-height:155px}
+.news-card h3{font-size:17px;line-height:1.4;margin:12px 0}
+.news-card p{font-size:13px;color:#687386;line-height:1.5}
+.category{font-size:11px;color:#d92332;font-weight:bold;text-transform:uppercase}
+.empty{padding:25px;background:white;border-radius:8px;color:#687386}
+footer{margin-top:45px;background:#101c30;color:#dbe2ed;padding:35px 18px}
+.footerinner{max-width:1150px;margin:auto}
+footer h2{color:white}
+footer p{font-size:13px;line-height:1.7}
+.small{font-size:12px;color:#aeb9c9;margin-top:25px}
+@media(max-width:700px){
+ .top{align-items:flex-start;flex-direction:column}
+ .search{width:100%}
+ .search input{flex:1;width:100%}
+ .hero{grid-template-columns:1fr}
+ .hero-main{min-height:260px;padding:20px}
+ .hero-main h1{font-size:25px}
+ .grid{grid-template-columns:1fr}
+ nav a{padding:14px 13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="top">
+  <div>
+   <div class="logo">MEDYA<span>NTEP</span></div>
+   <div class="tagline">GAZİANTEP'İN HABER MERKEZİ</div>
+  </div>
+  <div class="search">
+   <input id="searchInput" type="search" placeholder="Haber ara...">
+   <button onclick="searchNews()">ARA</button>
+  </div>
+ </div>
+ <nav>
+  <div class="navinner">
+   <a href="#anasayfa">Ana Sayfa</a>
+   <a href="#gaziantep">Gaziantep</a>
+   <a href="#araban">Araban</a>
+   <a href="#sehitkamil">Şehitkâmil</a>
+   <a href="#sahinbey">Şahinbey</a>
+   <a href="#siyaset">Siyaset</a>
+   <a href="#ekonomi">Ekonomi</a>
+   <a href="#spor">Spor</a>
+  </div>
+ </nav>
+</header>
+
+<div class="breaking">
+ <span>SON DAKİKA</span>
+ MEDYANTEP HABER PORTALI YAYIN HAZIRLIĞINDA
+</div>
+
+<main class="container" id="anasayfa">
+
+ <div class="hero">
+  <section class="hero-main">
+   <div>
+    <span class="label">MEDYANTEP</span>
+    <h1>Gaziantep'in haber gündemine hoş geldiniz.</h1>
+    <p>Gaziantep ve ilçelerinden gelişmeler, yerel yönetimler, siyaset ve toplumun gündemi.</p>
+   </div>
+  </section>
+
+  <div class="side">
+   <article class="side-card" id="gaziantep">
+    <span class="category">GAZİANTEP</span>
+    <h3>Gaziantep haberleri</h3>
+    <p>Şehrin gündemini takip edin. Haber başlıkları editör tarafından burada yayımlanacak.</p>
+   </article>
+   <article class="side-card" id="siyaset">
+    <span class="category">SİYASET</span>
+    <h3>Gaziantep siyaset gündemi</h3>
+    <p>Yerel siyaset, açıklamalar ve siyasi gelişmeler.</p>
+   </article>
+  </div>
+ </div>
+
+ <h2 class="section-title">İLÇELERİMİZDEN HABERLER</h2>
+ <div class="grid">
+  <article class="news-card" id="araban">
+   <span class="category">ARABAN</span>
+   <h3>Araban'dan haberler ve gelişmeler</h3>
+   <p>Araban ilçesinden güncel haberler bu bölümde yayımlanacak.</p>
+  </article>
+  <article class="news-card" id="sehitkamil">
+   <span class="category">ŞEHİTKÂMİL</span>
+   <h3>Şehitkâmil gündemi</h3>
+   <p>İlçedeki yerel gelişmeler ve belediye haberleri.</p>
+  </article>
+  <article class="news-card" id="sahinbey">
+   <span class="category">ŞAHİNBEY</span>
+   <h3>Şahinbey'den gelişmeler</h3>
+   <p>Şahinbey ilçesinden haber ve duyurular.</p>
+  </article>
+ </div>
+
+ <h2 class="section-title">HABER KATEGORİLERİ</h2>
+ <div class="grid">
+  <article class="news-card">
+   <span class="category">EKONOMİ</span>
+   <h3>Ekonomi ve iş dünyası</h3>
+   <p>Gaziantep ekonomisi, sanayi ve ticaret haberleri.</p>
+  </article>
+  <article class="news-card" id="spor">
+   <span class="category">SPOR</span>
+   <h3>Gaziantep spor gündemi</h3>
+   <p>Futbol ve yerel spor gelişmeleri.</p>
+  </article>
+  <article class="news-card">
+   <span class="category">GÜNDEM</span>
+   <h3>Türkiye ve şehir gündemi</h3>
+   <p>Önemli gelişmeler ve toplumsal konular.</p>
+  </article>
+ </div>
+
+ <div id="searchMessage" class="empty" style="display:none;margin-top:20px"></div>
+
+</main>
+
+<footer>
+ <div class="footerinner">
+  <h2>MEDYANTEP</h2>
+  <p>Gaziantep'in yerel haber platformu.<br>
+  Şehrin gündemi, ilçelerin sesi.</p>
+  <p class="small">© <span id="year"></span> Medyantep. Tüm hakları saklıdır.</p>
+ </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+function searchNews(){
+ const q=document.getElementById("searchInput").value.trim().toLocaleLowerCase("tr");
+ const cards=[...document.querySelectorAll(".news-card,.side-card")];
+ let count=0;
+ cards.forEach(card=>{
+  const match=card.innerText.toLocaleLowerCase("tr").includes(q);
+  card.style.display=(!q||match)?"":"none";
+  if(q&&match)count++;
+ });
+ const msg=document.getElementById("searchMessage");
+ msg.style.display=q?"block":"none";
+ msg.textContent=count?count+" sonuç bulundu.":"Aramanızla eşleşen bölüm bulunamadı.";
+}
+document.getElementById("searchInput").addEventListener("keydown",e=>{
+ if(e.key==="Enter")searchNews();
+});
+</script>
+</body>
+</html>
