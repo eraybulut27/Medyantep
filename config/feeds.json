@@ -3,7 +3,7 @@
   "settings": {
     "mode": "automatic",
     "region": "Gaziantep",
-    "publication": "approve"
+    "publication": "automatic"
   },
   "beslemeler": [
     {
