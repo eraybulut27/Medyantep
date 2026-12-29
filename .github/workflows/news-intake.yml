@@ -26,7 +26,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Haberleri topla
-        run: python komut_dosyalari/collect_rss.py
+        run: |
+          python "komut_dosyalari/collect_rss.py"
 
       - name: Haberleri kaydet
         run: |
@@ -35,4 +36,8 @@ jobs:
           git add data/pending_news.json
           git diff --cached --quiet || git commit -m "Otomatik haber aktarımı"
           git push
+
+
+
+
 
