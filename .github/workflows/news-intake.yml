@@ -25,8 +25,8 @@ jobs:
       - name: Paketleri yükle
         run: pip install -r requirements.txt
 
-      - name: Haberleri topla
-        run: python komut_dosyaları/collect_rss.py
+      -- name: Haberleri topla
+          run: python "komut dosyaları/collect_rss.py"
 
       - name: Haberleri kaydet
         run: |
