@@ -4,7 +4,7 @@ import os
 import hashlib
 import feedparser
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse
 
 CONFIG = "config/feeds.json"
@@ -95,7 +95,13 @@ for source in feeds:
             if not link or not title:
                 continue
 
-            news_id = hashlib.sha256(
+     published = entry.get("published_parsed") or entry.get("updated_parsed")
+
+if published:
+    published_at = datetime(*published[:6], tzinfo=timezone.utc)
+    if published_at < datetime.now(timezone.utc) - timedelta(days=7):
+        continue    
+        news_id = hashlib.sha256(
                 link.encode("utf-8")
             ).hexdigest()[:16]
 
