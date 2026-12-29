@@ -140,6 +140,7 @@ for source in feeds:
 
         except Exception as error:
             print("Kaynak okunamadı:", url, error)
-
+with open(OUTPUT, "w", encoding="utf-8") as file:
+    json.dump(news, file, ensure_ascii=False, indent=2)
 
 
