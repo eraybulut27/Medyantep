@@ -1,0 +1,2 @@
+# Medyantep
+Haber sayfası
