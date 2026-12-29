@@ -5,6 +5,26 @@
     "region": "Gaziantep",
     "publication": "approve"
   },
-  "feeds": []
+  "beslemeler": [
+    {
+      "name": "Gaziantep Haberleri",
+      "url": "https://news.google.com/rss/search?q=Gaziantep&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Gaziantep"
+    },
+    {
+      "name": "Araban Haberleri",
+      "url": "https://news.google.com/rss/search?q=Araban+Gaziantep&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Araban"
+    },
+    {
+      "name": "Türkiye Gündemi",
+      "url": "https://news.google.com/rss/search?q=Türkiye+gündem&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Gündem"
+    },
+    {
+      "name": "Türkiye Siyaset",
+      "url": "https://news.google.com/rss/search?q=Türkiye+siyaset&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Siyaset"
+    }
+  ]
 }
-
