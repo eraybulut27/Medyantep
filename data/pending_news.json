@@ -4428,5 +4428,345 @@
     "date": "Sat, 21 Nov 2026 08:00:00 GMT",
     "status": "pending",
     "collected_at": "2026-12-29T11:34:25.131667+00:00"
+  },
+  {
+    "id": "b15d8a95c05455b7",
+    "title": "Gaziantep Haberleri - Gaziantep'te sis görüş mesafesini düşürdü - Yerel Haberler - Hürriyet",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3poaWpfQW1jUnBia29GTXNPMnJrWTJFc0pCQjVWc2xkUzcxR1ZSVXJnN3ZPblloUXVBYjgxZ1BZM0tfR0hxS0RGS0x3VWVQVWdBbnJPMFdPc2EwdklUamJCRk1Rb0tyS0tqSWpMQVA5aXJZc1NiZWs0WWhjVDZIQzVMb29QalR1YzB6TlctS1VGMmg4OGZPWTQzUGhKMWdPZ0ZhWA?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:37:50 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049535+00:00"
+  },
+  {
+    "id": "f1df58672118fff2",
+    "title": "Gaziantep’te sis etkili oldu - DHA | Demirören Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaWlvWW1zNWlwd3M2ejVfdXpENGRpREoxdjd6eTIyZ21qa1JUU0tQNVQ4Z0dBY0E5ODl6bzRRdWU0SkFrcVRKNjJ6RU9tc0piMmtEYWlfVWVzLTR5cXV3U0NLa2dGc0pNVTMxTDhEMXoxVV9PUzYwNE1DRkViZ2E4dS05bU1yUnJxZDBV?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:04:53 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049559+00:00"
+  },
+  {
+    "id": "4b917a15a0345d8e",
+    "title": "Gaziantep’te demir boru yüklü tır alev alev yandı - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLVBLYmV1SFc5SDA3NEM2bzhzZXNfaGhBQTFUa2lVVHViSEZCa2Y4bm4ycGM2MlhsMXE2MXdPb0ZVbEZ4a1FrNzUwV0RubG01bkVHaFVXTnRqWm5Va21qTlc5RzBTQmdiMjRlNzVvUE5yWEZmNXljZVIwQ2FPVmw1V3NDZW9yS3N4OUd3N3NhQTFqWEhRZ1FYRm9BdVdKT2RrNTc2Zg?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 10:58:57 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049582+00:00"
+  },
+  {
+    "id": "0c04028f207820dc",
+    "title": "Gaziantep Şahinbey'de demir boru yüklü tır sabah saatlerinde alevlere teslim oldu - Son Dakika",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0k0b29WQkUySm9rR3IxSS1GaVN4YXRVMUJKeXQ5Q3Z4WVBMcGFvTnBYa25BUjEyVHp5cXpqalFicUpkY2J1YTlWblhQdS1IYVQxZURBSW55QUVfTnFuMnV4M2U2cjhrSnJvU0lSdnlRSjBTdGsyZzJCWERPdE9IWllVbjhTYU94dFRfaHJVblM5QVNqOW9oX29PYWM3RTjSAZoBQVVfeXFMT084ZC15UXhaUVNkTEwtVjhnWmlvbE9oS1JsMFdURUdjdXhESjdPMTRkendCQ1BMYjRPamVSNUI1Sm1ZQnF3RURnaUdtalFYeUs1NDdmbFctdkVULWl6RTdpQm80UGQ5UWljcXpHbVppOE1UVW1uQWVGRkE0M3gwc1haZXNsU3Z5TG1XSTJhTlk3X3dIQU1mbDJmdw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:21:24 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049589+00:00"
+  },
+  {
+    "id": "fa21840f348de634",
+    "title": "Gaziantep Şahinbey'de Demir Boru Yüklü Tır Yangın Çıkardı - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOFFiOTBqNFRrUTFpM1Z1QTNGMEJ3VVV1RHh2VGxQMjVEVG5ydWlkdlQ3M1hRMk82YmVYTmx0amUyQkQ0dGpsOXJmYS1PQVBmTmExbUF2c2lDY1ZEYVI4clVWNGpsV1UwRTRXWVIwZmFqU2ktTEhXOHQ3NjN4Z3ZBZjN5NkJBWEpHV2JkWGE2b1R2Z2VCN2hEZDVveGJXQdIBV0FVX3lxTFBnckNFMmhwcFQwS21uSm5qLTZvTGJsSkltWUVIbzV5RzdsRkFHZ2Q4MVlJRm9qWUU1RDdlQ201bl9NalZzbDdydjgzc1Q0YS1QYy00OXZEdw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:21:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049599+00:00"
+  },
+  {
+    "id": "4e565a867e13074b",
+    "title": "Gaziantep Şahinbey'de Demir Boru Yüklü Tır Yangın Çıkardı - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNUQ2VXczY0VQTU9MbXV0VFJVN094b2dVWXlBclhBVTZSZHZWOFhaTG5aU0g4V0xUWi1ZNkpvSElGSUowWE9wajIxMko4cFBMUUtvNEpWckZnMDY3dDBGVmlGaFFNOXA2Nld0Rl9sRWVFWmk4cjZlR3JVbjZfaTRnX0hyQmFXelU3eHVjTjJLalNSdTTSAVdBVV95cUxQZ3JDRTJocHBUMEttbkpuai02b0xibEpJbVlFSG81eUc3bEZBR2dkODFZSUZvallFNUQ3ZUNtNW5fTWpWc2w3cnY4M3NUNGEtUGMtNDl2RHc?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:21:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049625+00:00"
+  },
+  {
+    "id": "4bde2def0a8bd3d7",
+    "title": "Gaziantep'te demir boru yüklü tır alev alev yandı - Habertürk",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2NuSnBVa0NEWUFCRnd0LWU5OG1haWpidkJVNVdmQ0taNHVOTUlOZzIweUtrb1BNRDRqSmZqRlFSYkdtMTRTWm9OOGFudFFaMzBQcy1Sc201azV3ZE9UVGNNcG5ZYWVRMUN5R3NGeldGWjRWWnZodV9UWWktMG9TNHJsOGp2WkZsOEdrbldWbWd2RzdTXzlNZjFJSE5mMVg1R1RENkFwRlA3VnNnamNDekpMZ2FvZw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:21:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049654+00:00"
+  },
+  {
+    "id": "9b28cbeb8b4a77a6",
+    "title": "Gaziantep'te akademisyen üniversitenin bahçesinde ölü bulundu - Habertürk",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1YckI3MV8yTC0wSkJIQV9ZR0trS2N5MWU4RU9UaHhWZlhGTHMyYVB3eWV3SlZuT3ByVWNNd2Yxam9vTGpncUN1eExwYlFOSlJ5aE1BLW5hSFNjREpnUm9Lamd5U185NC14TU9wckwwNmgtdGFMd3dtZWxnUGhrU3U1clRpY2pxNmpuR0FfVEhXaUI5MXRrOWNMZlh5cDNKVktBOVRmekRxUGxYZExmclp0b01MeDhIdjRJNkRTTG5vOGV0UVE?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:26:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049659+00:00"
+  },
+  {
+    "id": "90eb41def9df59b0",
+    "title": "Gaziantep'te sis görüş mesafesini düşürdü - Gazete Vatan",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcXpJakxjNUQ0aVVOX3FKZmFBdFcxa2VBSGx0QzFJSTlPN0NiNmdrQXoyR3NscXp1TDlUTWxOV0xoTFVjWVBaeG0wZVZEN1FhT2gydEJacEdnYU96Z3o3algxSVowaWo3SU0wR1VLQTlPVVY3R2tGX09jbVVsSV9tbkh6aFFSVGRjUldqTXBNWXBFNWh2b0VjRVRRNEJudWtxNmdj?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:37:50 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049669+00:00"
+  },
+  {
+    "id": "dd095554dacc3d7b",
+    "title": "Gaziantep'te etkili sis, görüş mesafesini yer yer 30 metreye kadar düşürdü - Son Dakika",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnFwOEhTYy1acS03ZDZBZEFxZzNNY3hRaEN0NHIycUJGSUZ2S3FJT0xyNWN5bE9nVDVHeWxMOUZseTdSYzFXcnNaZjlyeEptb21wUGRvX3dUZWxkVENFM0JpZjRreGFiczlfdGhFZFpJOE9sNmNRT2NsR1NkSVdRbGpjYnA4MWdQS3VKNE50ZzVweDFQZVhZV3dKU1RFZ9IBmgFBVV95cUxNaDlDTFo1X0M5VzBCRi16c0RaX0NURnBWX2NtN1NtX28xSFNLbGZ2c1B3M3hfTndvY1ZQZmVRc044aUxDQlN4WDVVd2NmaGFJckxPa0dJYVlwY0ZNVUhQTkhDY3I4T1A0eFBZcTUxYlA1UXpxckFqTXpUY3ZJcHdpbE02SFpNUEpFdEl0ZHh0ZzNROVNwRE1yZ1FB?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:38:27 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049676+00:00"
+  },
+  {
+    "id": "599c8047cd71b7b9",
+    "title": "Gaziantep’te 112 Acil Sağlık Ekiplerine 2026 Yılında 307 Bin Asılsız Çağrı Geldi - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHY3RG1WYUk4NUN1WVhWZlE2U0gyVjBJMTJVZEhPQ0djNktNZ3VrTnR3N0hBeHJvTEFqVUk3T2I1QXRLYlpIaEhmcDZSMkVYNXl3ZWVfSEdaSDJuNUZNMWdYVjRDRV9pR3JGRHpkN0U3My1vRG80TDlzai1Qbk9va2FJOXc1ZFRlVEZfenpZbXg0bGhhWm9HcTJtTHM0OU4tcW1Qa0dBQ0hGa21KeXNxWlZTbnJva1hFMm9MMmhoU2wzc3ZZdktLZ3dn0gFXQVVfeXFMT3ZvZ1ZkWEthRWNxTVVYN3dOR2ZQSkJ6eEJyVk5WbThNbFlPRFFzVkJOYUdKU2JaN2hoUGtmbjFfY052N2YxOTJqUlotYU9wVy1kdVJjVXhF?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 07:37:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049684+00:00"
+  },
+  {
+    "id": "5f5c3372e1cc64ba",
+    "title": "Gaziantep'te sis sürücülere zor anlar yaşattı, görüş yer yer 30 metreye kadar düştü - Haberler",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdU9iRVdoV3VPUGtPOS1DZGRkZmd5aHJlbWJhUkVqWjJuNlpkVUgwcmVWSUJpZHFlMGFWbVA1Ri03a1oydFVOcFc4N2ZBdEhXZFNqOS1sN3JvQWxtN0xycG9BbkN4MkY5cXc3T1pYcW95d3hNcTRzandHd2dIR0JMZ1VJQ3ZESzlwdldZWEkyUmJsdEl0RWw5cTJB0gGWAUFVX3lxTE82SENnSnBva3hmbFMwV05oTTYwa0dnUnB0RVJsQW5lOVJzekNqa0stdmZqYzBQTko4T1N1cGpBSmJNNklXa0xId3Jaa2dEVFpycXU0X29NLU9sams2WFNpN1Jqd3psLUlTeDNYdVhibzZNeWhkaXF5dFZWX3ZsMktIT1lmVlg3VVRsdlVYOUdrZmppR2p1UQ?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:37:27 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049712+00:00"
+  },
+  {
+    "id": "c1aabfeddafe6b38",
+    "title": "Gaziantep'te 7 şirkette gelişme - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeG5nNmliMGhSTzAyc0FkMEcxaTBvNktHREVOSDBTQnprYnRQdGdIRWI0SXVNaHE3WkdfTXI1a25OTWNGZncwNmZOM3dNSExrUEFnMUNCT2t5QWRBQ2lzSjVpendUdjlVam5qbDNTWFl1S1h6YUhZSDJ0dXFpaEdjVWlmVdIBiAFBVV95cUxQeG04anNwaVByTElVdkkzaWxJRVVIY3FYSUIxVEFUX09xQUxJbW1jYnZ3ZmFBSmFaN0RxTVQ3YXhkaUlsZU82MEFzVklQMlUtZVZwM1BTRXNLRmFKNWZnV24zeS1HQkEyLTdPcTNqX1FPcDFkQnNtXzhScmMxUldsdER3MV9OX0Rt?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 07:30:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049722+00:00"
+  },
+  {
+    "id": "863bb1a1afe38944",
+    "title": "Gaziantep’te sis etkili: Görüş mesafesi 25 metreye düştü - Kars Manşet",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2JmYkNRLUN1NXdQRXVCbklWd05MZF9QQVpLMl9idnU4ZVBiMlFMMl9wb1liZXUtLWp0T2V1c0RuWFA2b3hPQUktU1VoWDFmVDNaR0x5UnVnXzJ5SW1DcGVvSmpBUEdBMXJFaGoweU5hRk95ZkRXNXlWV3liRDdVdS1ZZHBJX2lJVG96R28yZG5KTHJ1Z1hSVGIyeXV6ZkRH0gGwAUFVX3lxTFBQUnlnYWwxc1JlUHNoTGNLdXFnRWxmOHNsZGZkTndnX2laWGNrUTNyUC1tSTVPZHZHR2FmeXJJeUZsdjY2dF9uNFpBOG5wSTlSeTFkUlZzcGdfZTBuNEdHSlhidUp0QmZDdzNsaUVRVWlSVEJhOWt6TkdpOUprNHBjN3BnNzN1VWNOTWtRZHRqOXFhTTlnN2pDWXo1RnZQYmZlYXhGa3g4SnFfbVdybGhf?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 10:58:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049745+00:00"
+  },
+  {
+    "id": "e1ef6f2c6e7aad5b",
+    "title": "Gaziantep'te yağmur ve sis etkili oldu - Sabah",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1JINGF0czdWdnVUUU9xSVhPQUliVDgzb1hKdzRVelYxVjg2R1M0NDdaT2ZlZVJmVHVfcXROVk9FckhiZTkyUVdGaVJQWnNMeWdaU3FZMEVXbWwxV2tvYmdFZHNYaXVaODhhRkxhc2hLT0tpV2tsWUI4NUo2dmxJbTBR0gGEAUFVX3lxTE0zVVF4RkZaNUQ5VmlEd1pzbXlJLXRma3NzUWJRWTkzWWRKd3E4T2MyYjZORnhhckc3N1ZHRloyR0lTWkZLOUtKa01pUklFU3JUSTNsZ2htTGVPbUZZSzNiZ0V4UjFlem5ONjc0VllMelplcDBzemJuMTh4YWh3MEpEaXJ2Zw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Mon, 28 Dec 2026 14:17:42 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049751+00:00"
+  },
+  {
+    "id": "d94bc6ef11ea14ad",
+    "title": "Gaziantep FK, Galatasaray'dan ayrılan Mauro Icardi için harekete geçti - Yeniçağ Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQTVLM2hGRnE1eFRuZXJyRzgxY2ZwdmlHaFN6bWh6WUNyc1YtbWl2b0Rtempyc1hnYzJ3NDM3Q1BVWjZoODg4MFFCWU05YWVNMndxQzRjeGtJRkFveDVsaHBqTnJOSEZwcDM0UGw0Q05HYWRwUFRIMzNScmNMVHhOODlpcjU4NFRWckxMbXY3SFpWVHdjakRUTkNUeDNGODNweUhjMmNHNTBNYVlZWVdRc3V1RQ?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:30:29 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049758+00:00"
+  },
+  {
+    "id": "37de983f7d802cd5",
+    "title": "Gaziantep'te Sis Görüş Mesafesini 30 Metreye Düşürdü - BESNİ GÜNCEL",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQczRVT0pYS0dfQ1ppYjVQQTd0RkE0VzZIN0RqcE1UVnN4bU1MVUc0ZHczbm9LdF9TcDVnWjM2cTFuOUNTWnpBWkg0UndWdGJiMTBJOTBrTTRvYVZwYzFNeU04ZVRGam1NSV8xTy1Ub01SS2owU1VWZFV3b2pSbnJjbmZOelFTQQ?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:56:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049805+00:00"
+  },
+  {
+    "id": "20ad20ef508cd309",
+    "title": "GAZİANTEP BÜYÜKŞEHİR’DEN GENÇLERE DİJİTAL GÜVENLİK EĞİTİMİ - Gaziantep Büyükşehir Belediyesi",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbERTRm1XNmFBS3pzTTJ1RjdmdlF1aFJIa05hWTRGVXJsTHhseGRBazhZbEpUblhqQzlTQlJISWtoaFNYS1VoTE5LTjgtenNRRmRuU0hsVG9PMnhuM0pHQ1VmQjRXbzVTUmI3U3BuN0ZTRVdDeTE4bmVoVEg1OUxGdC1WaGlmQkl2Tkdnc2FldnVZY2ZjRDFYOVNB?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Mon, 28 Dec 2026 09:04:32 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049810+00:00"
+  },
+  {
+    "id": "89a562db3cad0f79",
+    "title": "Gaziantep’te sis etkili: Görüş mesafesi 25 metreye düştü - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHJxWjY3bXR6WUpvZDBhYk16RUx2bDg2NjNHMHEwM3pVV1RrRGdnZmtvNDFRdDlmYU9yamJNYktodlJ2TUtRbmt5U3FHc1dpVGQ5cVZwc2FmLWZoLUtrTTJubEdCUjdwend4TEtZQW9ldHBEUVRPY2pBZU0wcFpnam1rNExoTjI1SjJZaDlJU01fSlYtWm1WV0tWLS1Od0VNWlZDbF9VOWg0X0hi?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 07:37:14 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049818+00:00"
+  },
+  {
+    "id": "923054ddce080cc7",
+    "title": "Gaziantep’te yoğun sis ulaşımı olumsuz etkiledi: Görüş 25 metreye indi - dikGAZETE.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTnFhemlKZ2s4V3NLc2VRTFo4U1N4TzJUT3ZIZlNhbERIUFdBYlRZZWlUNEFaZXVzZHp6VGZ0ZkhUX2hLNnZPS3k5M2luM3pkM1lwaVVjbzdBbDVIRWotQ3BxT2Rsd3kxV0JqSjFMcUdLdU9WbGFQV0RBZ2RvMW1iSEc2RXUwUDVMNk40TGVFSklHdUNtSmVMdXY4a1F5cnh6bHc?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 10:58:57 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049830+00:00"
+  },
+  {
+    "id": "7eed0c0dbe5e9eec",
+    "title": "Gaziantep’te Tır Yangını: Ekipler Müdahale Etti - BESNİ GÜNCEL",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HbVlGUDRNWDkzbzgweFFIYjFhdENYQWRiYnRCUHhmR2VoTVRuck0tRkpDZ0V1eXZsWFJQaWRqSDEtUlNWakgwZUFTMkhCbTZfelNERmF2cTJ0YWR6SElJYUVyc0FQTmFDUDNTRzFacFB0ZWdEUzAtTnB6dlBfdw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 12:22:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049838+00:00"
+  },
+  {
+    "id": "2f74324c16321f2a",
+    "title": "Gaziantep'te sis görüş mesafesini düşürdü - Milliyet",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2NLcUdTMy1WUUYyUmxLdlB1VnpWMUh3V2FibUIwTHRPM29WNHJzc2FkWjFnTUFyRUdwdEJNbkpMamtGYmRGb3NBbWJQdmh6Mzdzb29vcUMweTNpVHJwU2dIMEdVZVAzblBUS0FaRlFjdHRHbzg2MHg0NHBaenpzMDNmSHdCTzBxQTRKSFpXVXI1OUg0XzVQRk9vbGRzVmpnZHNF?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "date": "Tue, 29 Dec 2026 11:37:50 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.049857+00:00"
+  },
+  {
+    "id": "421e5248b96f4180",
+    "title": "Kacır: Türkiye bilim ve teknolojide yeni ufuklara ilerliyor - Adliye Haber",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1RPaUFhZzMtcUZaOU5pRksyTUEzbUhNMS1DTkN3bTNWRWwtMFZOemVyWURqenhlNHBxdDJ6N0ZlOFZkbkdXUUdfdG1lZml2ck1TakdhbVoycnRHbmVJSjhMQmtscFRhcDBSaTFReDFFTkdFQlNVX0VsSHgzN0FjQ21SZEhrc2pmZVRoV0w5WGN6WTlw?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Tue, 29 Dec 2026 11:32:41 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851566+00:00"
+  },
+  {
+    "id": "70b0c31b4a4f2f0d",
+    "title": "\"Tüm belirsizliklere rağmen Türkiye ekonomisi son 25 çeyrektir büyümesini sürdürüyor\" - Son Dakika Haberleri - TRT Haber",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU1dMN0tHdXlkc0M4NV9LU1IwT2ZUbmJiaDdfTkZPeGw2N2RWU2YtdWVnMm1UcWdTS1FGVDBSdWlYeTh2OWtHc1RVY05KRHRyN3dpU2pCRE40UU9hTG5UZE5maDVtLXEtSUVGclN6SnFCdWI1dF9ITmpUUHB6YVpLNEVfd1VwQTFWVjRTc3k5UHZyM28xcjlvYk9BWWZVZUtXNGtyQjhWVFFvSGxMYXphbkJpWGlyZWR3cHdwekIxZTlQRWRRN2M1SGdEaDUydlc4U0ZkY0l2c2NBNVZldm9JNF9KUy1RZWlUNGlV?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Mon, 14 Dec 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851630+00:00"
+  },
+  {
+    "id": "92a6c087593cf9e4",
+    "title": "Kırmızı bültenle aranan suç örgütü üyesi Türkiye'ye iade ediliyor - TRT Haber",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2xBVTFnMUhldUliYU9fT01veFNlR1BGemVZSEZzM2psQ2FQdkZkUWpQNm9TUm9GRmlFRUZkR1NSeThKTzFjRGJSZ2ZQdE9NdW9kdnc2a04xVkVCOThRQjRjV05rd05VOGhnSVFld2Q1QXMtclpJbnNOUkpZR1J6WlM0MmVqNmRfTUZtV3JuTjVYbDZCalE0anN0MWxiY2RNbWhyWXdPVnlLck5kQlNuUnhEUjk?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851669+00:00"
+  },
+  {
+    "id": "e3e62a4a0306db78",
+    "title": "Yunan basınında Türkiye'nin Eurofighter hamlesi - Manşet Haber",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kS0w3aXVjYzljRmRJMl9VcDRBV1ltMFBZak9yV1dwZENZSFFwekdYcEJvaGJ6Z1daRjZkb19TWHdFQXRDS0ZhQnF1M1FxeFpITi02YXFMM0gyY2IyR0lEcWFjdGhOazlGVy0yUkJQNnhKOTdEaEF3V2MxbHZ0UQ?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851722+00:00"
+  },
+  {
+    "id": "6519d74d1305004d",
+    "title": "Türk medyasının dönüşümüne ilişkin kapsamlı rapor: Sansür artık haber yazılmadan başlıyor - Kısa Dalga",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN1dyZ3Y3d0p3T2dCVGxfTndsYWVIVVVOM3ozVlFWQXJ3OVBRcjR3WlM3U2xaaTVYUTQ0OFMxSjlyZ3NRb2xxemdKWnpWcVQ1QVNlRGw1VWpDRFBRUFFpc3RxVlQ2VFhTLTYzOUZGTmpvZjZuZ01SV2NwWTlvODRuTGJ3UFZhVmRfSUNid2gwUHJBM1l3RGpXRE9idzdqNEhkV2NZcG8yNmQ4YjFObXZXWXRRQXpqam1vMTJ5aHhtSlhZRWhsTGZNeEh30gHPAUFVX3lxTE5WcmZIS3YyR2hiUy12dUlTb3FwNGtxT05admd0UHI2c2JuNDVUWGtPYzVRQUtOdDVyYTBIdDN2YTM5WUJEeWlkcUY5VjdGbUozZnMtY1JHSG1ybFFiT0ZNc0JLZ18wY0k1MTA5T3FHY3RsZ2RuaW1fUjNaRWNBdXZaaFpFckM3SFRCYmo3b0tBNFNtSGJKVEZOUkVOR215R3pXVDhHaVNmd2d0dzE4LWZIMi0zMVdhUG9wcXAxaDZVbGdTc2NGQm5nZVlWRFZmcw?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851772+00:00"
+  },
+  {
+    "id": "a649bb9ddeb182f1",
+    "title": "Piyasanın enflasyon beklentisi artarken, hanehalkının geriledi - Bloomberght",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUcxVXAyRDJRNXdROExhaHREbGp4bHhGQktEMFVJVVRObUpmR1R1aUtreVNiUHRKc3JUOWFHX2tnY0NNaHRjM1kwTTYwemIySjRNTFgtV2JCTzJvRVRDRTM1SmprQzNNWENOZkFiSXJCMzBYWGhTRmphQnBPcGx4azVLSnBXMkhrZHRvczd0bmdEMjBrWWk4RkNrTGxtUQ?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851797+00:00"
+  },
+  {
+    "id": "98f87a6f8bcb70d8",
+    "title": "Emekliye zam, fon soruşturması, terörsüz Türkiye: Kabine'nin gündemi yoğun - Sözcü Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NOXpKQ1lmblotc3h3Z2VnLUZMVmNRMlhKa0YxcEdZVC1EQVZyS05CcG5hRWdDcl9QR2x0b2tLSUQzY0VibjJIdGVKNWlnNWVweTJRZEVCQWhYdHpQTF9GcEQwOW1KaXJ1aWZLZy00UjZVRFo1dU1RZ2EwY2Y?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Sun, 22 Nov 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851818+00:00"
+  },
+  {
+    "id": "893772db2fcbc8ee",
+    "title": "Devlet Bahçeli, 50 maddede \"Terörsüz Türkiye\" hedefini değerlendirdi - TRT Haber",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkxKbFMtNngwakdnSHZNd2V4QnVuWmd0RVp1RGJXdmVQdnplYW1QU2JxeGNZQVprLUVCNHFKbWZtajFwZ3BTNS1GNmRuMHhOMllWY1lLZXJRLV9nQ211M2hqNC05Nl9rTlpndTA3RTl1eXpNTE9wa3VnOVpUc0V5LXNEaThpbmtoNklwWndORjh2MjQ2TEFsLVk4N2x2aERCRTNMNlJlTlluZjBrOS13WFRWNnVYZw?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Sun, 15 Nov 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851826+00:00"
+  },
+  {
+    "id": "d2b53537ce9cbaae",
+    "title": "İsrailli bakanın Türkiye sözleri gündem oldu! 'Her ülkeye ayrı hazırlık' - Milliyet",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWpqMkZhWG5naWZBM21kMHo2X3NZVEdOLXZtSC1KaVdhR21iRGVrc1h2aFdUalI4THhKdTl1ODVyY19mNGhkSXhCdUUxejZVa0liSGRyLXlXSjlVYlJXbHJ6Z1czb0xlSGNnOWxwTWl5MkdSV2FhS2JfcTQtT1doLUZVeG9Mb3VLMm1xNmc0UGJ6RzdNOHBEN0UxRE9ac1RYUkIxYWtlS1BYVGl1dktndEt1dmVZcUZLNUZjSEYxbw?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "date": "Tue, 20 Oct 2026 07:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:55.851831+00:00"
+  },
+  {
+    "id": "b16ac0c721c2d75f",
+    "title": "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil - Halk TV",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRlRBd3p3NEVmNFNKbEdJUkRKbFNreVRNaFU0bnRnc3gxUU1MWnlnaUhCNjZZVFBxTDJZY2JkcDNMNkhEajJSR3hwV0FON25tSlY1MVFYQTNhRWFhOXIyWThkUFJ0SGozZEhyYVdWZFA5Wk5zVTV2QVVhaExGNkFQZVVnX2t3dERCODFCRWFTdw?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "date": "Tue, 29 Dec 2026 11:43:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:56.380593+00:00"
+  },
+  {
+    "id": "4419580dd1e64c59",
+    "title": "AK Parti Sözcüsü Çelik: \"(Terörsüz Türkiye) Yeni yılla birlikte önemli bazı iyi gelişmeleri duyacaksınız\" - Düzce TV",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTHItWXo5LWl2VVpvNldnanNRZllvUGo3bVVPcTBFZUlUdUtoS2FoUkRLZnZFWkhNcnVBOWdqaW9BRVN0SDI5X1FyNnRzYjh5cW5CbTkzbUpNVEM5d1d6OEY3YTJ2UEIwb3NhN1dmSkpNVHdBUnd2ZTdTbGpPWERmZjRUS0pEc1NuODJUR0J5ZHg3VnRuc2h5X3F3LXowUVM4bVVEZVNfSGxESEZwXzJoRUtJOFdqMmRHaDRYS0V3Mm13VGhIeGlYa1FSWXRTX3pHYmRIYTR6Z1FQaEtwbGc?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "date": "Tue, 29 Dec 2026 05:58:23 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:56.380612+00:00"
+  },
+  {
+    "id": "e778e9bdcfda0c73",
+    "title": "Türkiye ve Yunanistan arasında Siyasi Diyalog toplantısı: Taraflar işbirliğini geliştirme taahhütlerini yineledi - Independent Türkçe",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44MXEybnJ1VDl3Q0lfS2dNdXhxc3NKaUFaYVE3R3NuX3ZJaXM4NUpUVFk2WkZ0blc0YmFMRFZvbVhyQ0hhdURBbndBemk?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-29T12:34:56.380691+00:00"
   }
 ]
