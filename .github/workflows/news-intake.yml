@@ -27,7 +27,7 @@ jobs:
 
       - name: Haberleri topla
         run: |
-          python "komut_dosyalari/collect_rss.py"
+          python scripts/collect_rss.py
 
       - name: Haberleri kaydet
         run: |
