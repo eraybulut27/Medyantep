@@ -69,8 +69,9 @@
     "source": "Gaziantep Haberleri",
     "category": "Gaziantep",
     "date": "Mon, 28 Dec 2026 11:36:26 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-29T10:05:53.496857+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-29T10:05:53.496857+00:00",
+    "moderated_at": "2026-12-29T22:32:25.013758+00:00"
   },
   {
     "id": "26496fd677b69770",
