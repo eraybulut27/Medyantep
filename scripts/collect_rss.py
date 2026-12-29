@@ -88,9 +88,12 @@ for source in feeds:
     try:
         feed = feedparser.parse(url)
 
-        for entry in feed.entries:
+    for entry in feed.entries:
             link = entry.get("link", "")
             title = entry.get("title", "")
+
+            if not link or not title:
+                continue
 
             published = entry.get("published_parsed") or entry.get("updated_parsed")
 
