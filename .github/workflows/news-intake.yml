@@ -1,1 +1,38 @@
 
+name: Medyantep Otomatik Haber Toplama
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerekli paketleri yükle
+        run: pip install -r requirements.txt
+
+      - name: Haberleri topla
+        run: python scripts/collect_rss.py
+
+      - name: Haberleri kaydet
+        run: |
+          git config user.name "Medyantep Bot"
+          git config user.email "bot@medyantep.com.tr"
+          git add data/pending_news.json
+          git diff --cached --quiet || git commit -m "Otomatik haber aktarımı"
+          git push
+
