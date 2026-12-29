@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Medyantep | Editör Paneli</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#20242b;font-family:Arial,sans-serif}
+header{background:#101c30;color:#fff;padding:20px 16px}.wrap{max-width:980px;margin:auto}
+.brand{font-size:25px;font-weight:900}.brand span{color:#e53935}.sub{font-size:12px;color:#cbd5e1;margin-top:5px}
+main{max-width:980px;margin:22px auto;padding:0 14px}.notice{background:#fff7e6;border:1px solid #f0d59a;border-radius:9px;padding:13px 15px;line-height:1.5;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}.stat{background:#fff;border-radius:9px;padding:16px;box-shadow:0 2px 8px #0000000a}.stat strong{display:block;font-size:25px;margin-top:7px}.stat span{font-size:12px;color:#667085}
+h1{font-size:23px;margin:20px 0 14px}.list{display:grid;gap:12px}.card{background:#fff;border-radius:9px;padding:16px;border-left:4px solid #d99a18;box-shadow:0 2px 8px #0000000a}.card.approved{border-left-color:#24945a}.card.rejected{border-left-color:#c33}
+.category{font-size:11px;font-weight:bold;color:#c52e37;text-transform:uppercase}.card h2{font-size:16px;line-height:1.4;margin:8px 0}.meta{font-size:12px;color:#667085;line-height:1.7;overflow-wrap:anywhere}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+a.btn,button.btn{border:0;border-radius:6px;padding:10px 13px;font-size:13px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:#e53935;color:#fff}.secondary{background:#e9edf3;color:#20242b}.read{color:#1b5da8;text-decoration:underline;font-size:13px}
+.empty,.error{background:#fff;border-radius:8px;padding:18px;color:#667085}.error{color:#a12626}
+footer{text-align:center;color:#788294;font-size:12px;padding:30px 12px}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}.card{padding:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">MEDYA<span>NTEP</span></div><div class="sub">EDİTÖR VE HABER YÖNETİM PANELİ</div></div></header>
+<main>
+<div class="notice"><strong>Güvenli onay akışı:</strong> Bu panel haber listesini gösterir. Onay veya ret işlemi, GitHub hesabında oturum açmanı gerektiren GitHub Actions ekranında tamamlanır. Bu sayfaya parola ya da erişim anahtarı yazma.</div>
+<div class="stats">
+ <div class="stat"><span>Onay bekleyen</span><strong id="pendingCount">—</strong></div>
+ <div class="stat"><span>Yayındaki haber</span><strong id="approvedCount">—</strong></div>
+ <div class="stat"><span>Reddedilen</span><strong id="rejectedCount">—</strong></div>
+</div>
+<div class="actions"><button class="btn secondary" id="refresh">Listeyi yenile</button><a class="btn secondary" href="https://github.com/eraybulut27/Medyantep/actions/workflows/news-approval.yml" target="_blank" rel="noopener noreferrer">GitHub haber onay ekranı</a></div>
+<h1>Onay bekleyen haberler</h1>
+<div class="list" id="pendingList"><div class="empty">Haberler yükleniyor…</div></div>
+<h1>Yayındaki haberler</h1>
+<div class="list" id="approvedList"><div class="empty">Haberler yükleniyor…</div></div>
+<h1>Reddedilen haberler</h1>
+<div class="list" id="rejectedList"><div class="empty">Haberler yükleniyor…</div></div>
+</main>
+<footer>Medyantep · Haberler otomatik toplanır, yayın kararı editöre aittir.</footer>
+<script>
+const workflowUrl = "https://github.com/eraybulut27/Medyantep/actions/workflows/news-approval.yml";
+const $ = id => document.getElementById(id);
+function safeDate(value){
+  if(!value) return "Tarih belirtilmemiş";
+  const d = new Date(value);
+  return Number.isNaN(d.getTime()) ? value : d.toLocaleString("tr-TR");
+}
+function makeCard(news, status){
+  const card = document.createElement("article");
+  card.className = "card " + status;
+  const category = document.createElement("div");
+  category.className = "category";
+  category.textContent = news.category || "GAZİANTEP";
+  const title = document.createElement("h2");
+  title.textContent = news.title || "Başlıksız haber";
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  meta.textContent = "Kaynak: " + (news.source || "Belirtilmemiş") + " · Toplanma: " + safeDate(news.collected_at) + " · Haber ID: " + (news.id || "yok");
+  card.append(category,title,meta);
+  const actions = document.createElement("div");
+  actions.className = "actions";
+  if(news.link){
+    try{
+      const url = new URL(news.link);
+      if(url.protocol === "https:" || url.protocol === "http:"){
+        const read = document.createElement("a");
+        read.className = "read";
+        read.href = url.href;
+        read.target = "_blank";
+        read.rel = "noopener noreferrer";
+        read.textContent = "Kaynak haberi aç";
+        actions.appendChild(read);
+      }
+    }catch(e){}
+  }
+  if(status === "pending" && news.id){
+    const copy = document.createElement("button");
+    copy.className = "btn secondary";
+    copy.textContent = "Haber ID'sini kopyala";
+    copy.addEventListener("click", async () => {
+      try{
+        await navigator.clipboard.writeText(String(news.id));
+        copy.textContent = "ID kopyalandı";
+      }catch(e){
+        copy.textContent = "ID: " + news.id;
+      }
+    });
+    const approve = document.createElement("a");
+    approve.className = "btn primary";
+    approve.href = workflowUrl;
+    approve.target = "_blank";
+    approve.rel = "noopener noreferrer";
+    approve.textContent = "GitHub'da onayla / reddet";
+    actions.append(copy,approve);
+  }
+  card.appendChild(actions);
+  return card;
+}
+async function loadNews(){
+  $("refresh").disabled = true;
+  $("pendingList").innerHTML = '<div class="empty">Haberler yükleniyor…</div>';
+  try{
+    const response = await fetch("./data/pending_news.json?v=" + Date.now(), {cache:"no-store"});
+    if(!response.ok) throw new Error("Haber dosyası okunamadı (HTTP " + response.status + ").");
+    const news = await response.json();
+    if(!Array.isArray(news)) throw new Error("Haber dosyasının biçimi beklenen gibi değil.");
+    const pending = news.filter(x => x.status === "pending");
+    const approved = news.filter(x => x.status === "approved").sort((a,b)=>new Date(b.moderated_at || b.collected_at)-new Date(a.moderated_at || a.collected_at));
+    const rejected = news.filter(x => x.status === "rejected");
+    $("pendingCount").textContent = pending.length;
+    $("approvedCount").textContent = approved.length;
+    $("rejectedCount").textContent = rejected.length;
+    for(const [id,items,status] of [["pendingList",pending,"pending"],["approvedList",approved,"approved"],["rejectedList",rejected,"rejected"]]){
+      const target = $(id);
+      target.replaceChildren();
+      if(!items.length){
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = status === "pending" ? "Şu anda onay bekleyen haber yok." : "Bu bölümde haber bulunmuyor.";
+        target.appendChild(empty);
+      }else{
+        items.forEach(item => target.appendChild(makeCard(item,status)));
+      }
+    }
+  }catch(error){
+    $("pendingList").innerHTML = "";
+    const box = document.createElement("div");
+    box.className = "error";
+    box.textContent = "Haberler yüklenemedi: " + error.message;
+    $("pendingList").appendChild(box);
+  }finally{$("refresh").disabled = false;}
+}
+$("refresh").addEventListener("click",loadNews);
+loadNews();
+</script>
+</body>
+</html>
