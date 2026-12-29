@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  collect:
+  haber-topla:
     runs-on: ubuntu-latest
 
     steps:
@@ -22,17 +22,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Gerekli paketleri yükle
+      - name: Paketleri yükle
         run: pip install -r requirements.txt
 
       - name: Haberleri topla
-        run: python scripts/collect_rss.py
+        run: python komut_dosyaları/collect_rss.py
 
       - name: Haberleri kaydet
         run: |
           git config user.name "Medyantep Bot"
-          git config user.email "bot@medyantep.com.tr"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/pending_news.json
           git diff --cached --quiet || git commit -m "Otomatik haber aktarımı"
           git push
-
