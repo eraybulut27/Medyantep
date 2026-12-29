@@ -92,16 +92,14 @@ for source in feeds:
             link = entry.get("link", "")
             title = entry.get("title", "")
 
-            if not link or not title:
-                continue
+            published = entry.get("published_parsed") or entry.get("updated_parsed")
 
-     published = entry.get("published_parsed") or entry.get("updated_parsed")
+            if published:
+                published_at = datetime(*published[:6], tzinfo=timezone.utc)
+                if published_at < datetime.now(timezone.utc) - timedelta(days=7):
+                    continue
 
-if published:
-    published_at = datetime(*published[:6], tzinfo=timezone.utc)
-    if published_at < datetime.now(timezone.utc) - timedelta(days=7):
-        continue    
-        news_id = hashlib.sha256(
+            news_id = (
                 link.encode("utf-8")
             ).hexdigest()[:16]
 
