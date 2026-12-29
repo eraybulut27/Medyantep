@@ -3,21 +3,73 @@ import json
 import os
 import hashlib
 import feedparser
+import re
 from datetime import datetime, timezone
+from urllib.parse import urlparse
 
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 
 os.makedirs("data", exist_ok=True)
 
+def valid_image(url):
+    if not url:
+        return ""
+    try:
+        p = urlparse(url)
+        if p.scheme in ("http", "https") and p.netloc:
+            return url
+    except Exception:
+        pass
+    return ""
+
+def get_image(entry):
+    for key in ("media_content", "media_thumbnail"):
+        for media in entry.get(key, []) or []:
+            url = valid_image(media.get("url"))
+            if url:
+                return url
+
+    for enclosure in entry.get("enclosures", []) or []:
+        url = valid_image(
+            enclosure.get("href") or enclosure.get("url")
+        )
+        if url:
+            return url
+
+    html = entry.get("summary", "") or ""
+    match = re.search(
+        r'<img[^>]+src=["\']([^"\']+)["\']',
+        html,
+        re.I
+    )
+    if match:
+        return valid_image(match.group(1))
+
+    return ""
+
+def get_category(title, default):
+    title = title.lower()
+
+    rules = {
+        "Araban": ["araban"],
+        "Şehitkâmil": ["şehitkâmil", "şehitkamil"],
+        "Şahinbey": ["şahinbey"],
+        "Spor": ["spor", "futbol", "maç", "transfer"],
+        "Ekonomi": ["ekonomi", "sanayi", "ticaret", "ihracat"],
+        "Siyaset": ["siyaset", "parti", "milletvekili", "bakan"]
+    }
+
+    for category, words in rules.items():
+        if any(word in title for word in words):
+            return category
+
+    return default or "Gaziantep"
+
 with open(CONFIG, "r", encoding="utf-8") as file:
     config = json.load(file)
 
 feeds = config.get("beslemeler", [])
-
-if not feeds:
-    print("Henüz haber kaynağı eklenmedi.")
-    exit(0)
 
 if os.path.exists(OUTPUT):
     with open(OUTPUT, "r", encoding="utf-8") as file:
@@ -25,10 +77,11 @@ if os.path.exists(OUTPUT):
 else:
     news = []
 
-known = {item["id"] for item in news}
+known = {item["id"]: item for item in news if item.get("id")}
 
 for source in feeds:
     url = source.get("url", "")
+
     if not url:
         continue
 
@@ -46,23 +99,36 @@ for source in feeds:
                 link.encode("utf-8")
             ).hexdigest()[:16]
 
+            image = get_image(entry)
+            category = get_category(
+                title,
+                source.get("category", "Gaziantep")
+            )
+
             if news_id in known:
+                item = known[news_id]
+
+                if image and not item.get("image_url"):
+                    item["image_url"] = image
+
                 continue
 
-            news.append({
+            item = {
                 "id": news_id,
                 "title": title,
                 "link": link,
                 "source": source.get("name", "RSS"),
-                "category": source.get("category", "Gaziantep"),
+                "category": category,
+                "image_url": image,
                 "date": entry.get("published", ""),
                 "status": "pending",
                 "collected_at": datetime.now(
                     timezone.utc
                 ).isoformat()
-            })
+            }
 
-            known.add(news_id)
+            news.append(item)
+            known[news_id] = item
 
     except Exception as error:
         print("Kaynak okunamadı:", url, error)
@@ -70,5 +136,7 @@ for source in feeds:
 with open(OUTPUT, "w", encoding="utf-8") as file:
     json.dump(news, file, ensure_ascii=False, indent=2)
 
-print("Toplanan haber sayısı:", len(news))
+print("Toplam haber:", len(news))
+print("Haber toplama tamamlandı.")
+
 
