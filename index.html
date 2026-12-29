@@ -153,7 +153,11 @@ footer p{font-size:13px;line-height:1.7}
    <p>Önemli gelişmeler ve toplumsal konular.</p>
   </article>
  </div>
+<h2 class="section-title">SON HABERLER</h2>
 
+<div class="grid" id="otomatikHaberler">
+  <p>Haberler yükleniyor...</p>
+</div>
  <div id="searchMessage" class="empty" style="display:none;margin-top:20px"></div>
 
 </main>
@@ -167,25 +171,190 @@ footer p{font-size:13px;line-height:1.7}
  </div>
 </footer>
 
-<script>
-document.getElementById("year").textContent=new Date().getFullYear();
 
-function searchNews(){
- const q=document.getElementById("searchInput").value.trim().toLocaleLowerCase("tr");
- const cards=[...document.querySelectorAll(".news-card,.side-card")];
- let count=0;
- cards.forEach(card=>{
-  const match=card.innerText.toLocaleLowerCase("tr").includes(q);
-  card.style.display=(!q||match)?"":"none";
-  if(q&&match)count++;
- });
- const msg=document.getElementById("searchMessage");
- msg.style.display=q?"block":"none";
- msg.textContent=count?count+" sonuç bulundu.":"Aramanızla eşleşen bölüm bulunamadı.";
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+let otomatikHaberler = [];
+
+function guvenliMetin(metin) {
+  return String(metin ?? "").replace(
+    /[&<>"']/g,
+    karakter => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#039;"
+    })[karakter]
+  );
 }
-document.getElementById("searchInput").addEventListener("keydown",e=>{
- if(e.key==="Enter")searchNews();
-});
+
+async function haberleriYukle() {
+  const alan = document.getElementById("otomatikHaberler");
+
+  try {
+    const cevap = await fetch(
+      "./data/pending_news.json?v=" + Date.now()
+    );
+
+    if (!cevap.ok) {
+      throw new Error("Haber dosyası okunamadı.");
+    }
+
+    const veriler = await cevap.json();
+
+    otomatikHaberler = veriler.filter(
+      haber => haber.status === "approved"
+    );
+
+    alan.innerHTML = "";
+
+    if (otomatikHaberler.length === 0) {
+      alan.innerHTML =
+        "<p>Henüz yayına onaylanmış haber bulunmuyor.</p>";
+      return;
+    }
+
+    otomatikHaberler.sort(
+      (a, b) =>
+        new Date(b.collected_at) -
+        new Date(a.collected_at)
+    );
+
+    otomatikHaberler.forEach(haber => {
+      const kart = document.createElement("article");
+      kart.className = "news-card";
+
+      kart.innerHTML = `
+        <span class="category">
+          ${guvenliMetin(haber.category || "GAZİANTEP")}
+        </span>
+        <h3>${guvenliMetin(haber.title)}</h3>
+        <p>${guvenliMetin(haber.source || "Medyantep")}</p>
+        <a href="${guvenliMetin(haber.link)}"
+           target="_blank"
+           rel="noopener noreferrer">
+           Haberin kaynağını oku →
+        </a>
+      `;
+
+      alan.appendChild(kart);
+    });
+
+  } catch (hata) {
+    alan.innerHTML =
+      "<p>Haberler yüklenemedi. Lütfen daha sonra tekrar deneyin.</p>";
+    console.error(hata);
+  }
+}
+
+function searchNews() {
+  const q = document
+    .getElementById("searchInput")
+    .value.trim()
+    .toLocaleLowerCase("tr");
+
+  const kartlar = document.querySelectorAll(
+    ".news-card, .side-card"
+  );
+
+  let bulunan = 0;
+
+  kartlar.forEach(kart => {
+    const eslesme = kart.innerText
+      .toLocaleLowerCase("tr")
+      .includes(q);
+
+    kart.style.display = (!q || eslesme) ? "" : "none";
+
+    if (q && eslesme) bulunan++;
+  });
+
+  const mesaj = document.getElementById("searchMessage");
+
+  mesaj.style.display = q ? "block" : "none";
+  mesaj.textContent = bulunan
+    ? bulunan + " sonuç bulundu."
+    : "Aramanızla eşleşen haber bulunamadı.";
+}
+
+document.getElementById("searchInput")
+  .addEventListener("keydown", e => {
+    if (e.key === "Enter") searchNews();
+  });
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+async function haberleriYukle() {
+  const alan = document.getElementById("otomatikHaberler");
+
+  alan.innerHTML = "<p>Haberler yükleniyor...</p>";
+
+  try {
+    const cevap = await fetch("./data/pending_news.json? t=" + Date.now());
+
+    if (!cevap.ok) throw new Error("Haber dosyası bulunamadı");
+
+    const haberler = await cevap.json();
+
+    const onayli = haberler.filter(h =>
+      h.status === "approved"
+    );
+
+    alan.innerHTML = "";
+
+    if (onayli.length === 0) {
+      alan.innerHTML = "<p>Henüz yayımlanmış haber bulunmuyor.</p>";
+      return;
+    }
+
+    onayli.forEach(haber => {
+      const kart = document.createElement("article");
+      kart.className = "news-card";
+
+      const kategori = document.createElement("span");
+      kategori.className = "category";
+      kategori.textContent = haber.category || "GAZİANTEP";
+
+      const baslik = document.createElement("h3");
+      baslik.textContent = haber.title;
+
+      const kaynak = document.createElement("p");
+      kaynak.textContent = haber.source || "Medyantep";
+
+      kart.append(kategori, baslik, kaynak);
+
+      if (haber.link) {
+        try {
+          const url = new URL(haber.link);
+
+          if (url.protocol === "https:" || url.protocol === "http:") {
+            const link = document.createElement("a");
+            link.href = url.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Haberi Oku →";
+            kart.appendChild(link);
+          }
+        } catch {}
+      }
+
+      alan.appendChild(kart);
+    });
+
+  } catch (hata) {
+    alan.innerHTML = "<p>Haberler şu anda yüklenemiyor.</p>";
+    console.error(hata);
+  }
+}
+
+haberleriYukle();
 </script>
+
+
 </body>
 </html>
