@@ -207,17 +207,18 @@ def main():
             total_entries += len(entries)
             source_added = 0
 
-            for entry in entries:
-                title = clean(entry.get("title"))
-                link = valid_url(entry.get("link"))
-                if not title or not link:
-                    continue
+                    for entry in entries:
+            title = clean(entry.get("title"))
+            link = valid_url(entry.get("link"))
 
-                published = get_published_time(entry)
-                if published and published < cutoff:
-                    continue
+            if not title or not link:
+                continue
 
-                news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
+            published = get_published_time(entry)
+            if published and published < cutoff:
+                continue
+
+            news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
 
                 is_google_news = urlparse(link).netloc.lower() in {
                     "news.google.com", "www.news.google.com"
