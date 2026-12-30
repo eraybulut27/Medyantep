@@ -18,7 +18,7 @@ MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 20
 MAX_FALLBACK_LOOKUPS = 12
 FEED_IMAGE_LOOKUP_LIMIT = 10
-USER_AGENT = "MedyantepBot/1.2 (news image lookup; contact: medyantep.com.tr)"
+USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
 
 
