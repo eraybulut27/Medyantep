@@ -5,7 +5,7 @@ import re
 import time
 from datetime import datetime, timedelta, timezone
 from html import unescape
-from urllib.error import HTTPError, URLError
+from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
@@ -13,9 +13,9 @@ import feedparser
 
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
-MAX_AGE_DAYS = 7
-MAX_ARTICLE_IMAGE_LOOKUPS = 20
-USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.0)"
+MAX_AGE_DAYS = 10
+MAX_IMAGE_LOOKUPS = 35
+USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
 def clean(value):
@@ -40,26 +40,37 @@ def fetch_url(url, timeout=15, limit=2_000_000):
         return response.read(limit), response.geturl()
 
 
+class ImageMetadataParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.images = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = {str(k).lower(): str(v or "") for k, v in attrs}
+        tag = tag.lower()
+        if tag == "meta":
+            key = (attrs.get("property") or attrs.get("name") or attrs.get("itemprop") or "").lower()
+            if key in ("og:image", "og:image:url", "twitter:image", "twitter:image:src", "image"):
+                self.images.append(attrs.get("content", ""))
+        elif tag == "link" and "image_src" in attrs.get("rel", "").lower():
+            self.images.append(attrs.get("href", ""))
+        elif tag == "img":
+            src = attrs.get("src") or attrs.get("data-src") or attrs.get("data-lazy-src")
+            if src and attrs.get("width", "999") not in ("1", "0"):
+                self.images.append(src)
+
+
 def read_existing_news():
     if not os.path.exists(OUTPUT):
         return []
-
     try:
         with open(OUTPUT, "r", encoding="utf-8") as file:
-            raw = file.read().strip()
-
-        if not raw:
-            print("UYARI: Haber dosyasi bos; yeni haberlerle olusturulacak.")
-            return []
-
-        data = json.loads(raw)
+            data = json.load(file)
         if isinstance(data, list):
             return [item for item in data if isinstance(item, dict)]
-
-        print("UYARI: Haber dosyasi liste biciminde degil; yeni liste olusturulacak.")
+        print("UYARI: Haber dosyasi liste degil; bos liste kullaniliyor.")
     except (OSError, json.JSONDecodeError) as error:
-        print("UYARI: Mevcut haber dosyasi okunamadi:", error)
-
+        print("UYARI: Haber dosyasi okunamadi:", error)
     return []
 
 
@@ -72,40 +83,36 @@ def get_image(entry, article_url):
 
     for enclosure in entry.get("enclosures", []) or []:
         image = valid_url(enclosure.get("href") or enclosure.get("url"))
-        if image:
+        mime = str(enclosure.get("type", "")).lower()
+        if image and (not mime or mime.startswith("image/")):
             return image
 
     html_parts = [entry.get("summary", "")]
-    html_parts.extend(x.get("value", "") for x in entry.get("content", []) or [])
-
+    html_parts.extend(item.get("value", "") for item in entry.get("content", []) or [])
     for html in html_parts:
-        match = re.search(r"""<img[^>]+src=["']([^"']+)""", html, re.I)
-        if match:
-            image = valid_url(urljoin(article_url, unescape(match.group(1))))
+        parser = ImageMetadataParser()
+        try:
+            parser.feed(str(html))
+        except Exception:
+            pass
+        for candidate in parser.images:
+            image = valid_url(urljoin(article_url, unescape(candidate)))
             if image:
                 return image
-
     return ""
 
 
 def get_article_image(article_url):
     try:
-        raw, final_url = fetch_url(article_url, timeout=6, limit=900_000)
-        page = raw.decode("utf-8", errors="replace")
-        patterns = [
-            r"""<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)""",
-            r"""<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']""",
-            r"""<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)"""
-        ]
-        for pattern in patterns:
-            match = re.search(pattern, page, re.I)
-            if match:
-                image = valid_url(urljoin(final_url, unescape(match.group(1))))
-                if image:
-                    return image
+        raw, final_url = fetch_url(article_url, timeout=8, limit=1_500_000)
+        parser = ImageMetadataParser()
+        parser.feed(raw.decode("utf-8", errors="replace"))
+        for candidate in parser.images:
+            image = valid_url(urljoin(final_url, unescape(candidate)))
+            if image and not any(word in image.lower() for word in ("logo", "avatar", "icon", "sprite")):
+                return image
     except Exception as error:
-        print("Gorsel alinamadi:", str(error)[:160])
-
+        print("Gorsel alinamadi:", str(error)[:140])
     return ""
 
 
@@ -118,6 +125,7 @@ def get_category(title, default="Gaziantep"):
         "Ekonomi": ["ekonomi", "sanayi", "ticaret", "ihracat", "enflasyon", "yatırım"],
         "Eğitim": ["eğitim", "okul", "üniversite", "öğrenci", "öğretmen", "sınav"],
         "Kültür-Sanat": ["kültür", "sanat", "festival", "konser", "tiyatro", "müze"],
+        "Sağlık": ["sağlık", "hastane", "doktor"],
         "Dünya": ["israil", "filistin", "ukrayna", "rusya", "abd", "avrupa"],
         "Türkiye": ["tbmm", "cumhurbaşkanı", "bakanlık", "yargıtay"]
     }
@@ -129,10 +137,8 @@ def get_category(title, default="Gaziantep"):
 
 def get_district(title, default=""):
     title = clean(title).casefold()
-    districts = [
-        "şahinbey", "şehitkamil", "araban", "islahiye",
-        "nizip", "oğuzeli", "nurdağı", "karkamış", "yavuzeli"
-    ]
+    districts = ["şahinbey", "şehitkamil", "araban", "islahiye", "nizip",
+                 "oğuzeli", "nurdağı", "karkamış", "yavuzeli"]
     for district in districts:
         if district in title:
             return district.title()
@@ -152,53 +158,39 @@ def get_published_time(entry):
 def load_feeds():
     with open(CONFIG, "r", encoding="utf-8") as file:
         config = json.load(file)
-
     feeds = config.get("beslemeler", config.get("feeds", []))
     if isinstance(feeds, dict):
         feeds = list(feeds.values())
     if not isinstance(feeds, list):
         raise ValueError("feeds.json icindeki beslemeler liste olmali.")
-
     return [item for item in feeds if isinstance(item, dict)]
 
 
 def main():
     os.makedirs("data", exist_ok=True)
-
     if not os.path.exists(CONFIG):
         raise FileNotFoundError("RSS ayar dosyasi bulunamadi: " + CONFIG)
 
     news = read_existing_news()
     known = {str(item.get("id")): item for item in news if item.get("id")}
     feeds = load_feeds()
-
     if not feeds:
         raise RuntimeError("RSS kaynak listesi bos. Haber dosyasi degistirilmedi.")
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
-    added = 0
-    updated = 0
-    successful_feeds = 0
-    failed_feeds = 0
-    total_entries = 0
-    image_lookups = 0
-
-    print("RSS kaynak sayisi:", len(feeds))
-    print("Mevcut haber sayisi:", len(news))
+    added = updated = successful_feeds = failed_feeds = total_entries = image_lookups = 0
 
     for source in feeds:
         name = clean(source.get("name")) or "RSS"
         feed_url = valid_url(source.get("url"))
-
         if not feed_url:
-            print("ATLANDI: Gecersiz RSS adresi:", name)
             failed_feeds += 1
+            print("ATLANDI: Gecersiz RSS adresi:", name)
             continue
 
         try:
             raw, _ = fetch_url(feed_url, timeout=18, limit=3_000_000)
             feed = feedparser.parse(raw)
-
             if feed.bozo and not feed.entries:
                 raise ValueError(str(feed.bozo_exception))
 
@@ -208,43 +200,27 @@ def main():
             source_added = 0
 
             for entry in entries:
-            title = clean(entry.get("title"))
-            link = valid_url(entry.get("link"))
+                title = clean(entry.get("title"))
+                link = valid_url(entry.get("link"))
+                if not title or not link:
+                    continue
 
-            if not title or not link:
-                continue
+                published = get_published_time(entry)
+                if published and published < cutoff:
+                    continue
 
-            published = get_published_time(entry)
-            if published and published < cutoff:
-                continue
+                news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
+                old = known.get(news_id)
+                image_url = get_image(entry, link)
 
-            news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
-
-                is_google_news = urlparse(link).netloc.lower() in {
-                    "news.google.com", "www.news.google.com"
-                }
-
-                article_image_url = ""
-
-                if is_google_news and image_lookups < MAX_ARTICLE_IMAGE_LOOKUPS:
-                    article_image_url = get_article_image(link)
+                if not image_url and image_lookups < MAX_IMAGE_LOOKUPS:
+                    image_url = get_article_image(link)
                     image_lookups += 1
-                    time.sleep(0.15)
+                    time.sleep(0.12)
 
-                image_url = article_image_url
-
-                if not image_url and not is_google_news:
-                    image_url = get_image(entry, link)
-
-                if news_id in known:
-                    old = known[news_id]
+                if old:
                     changed = False
-
-                    if article_image_url and article_image_url != old.get("image_url"):
-                        old["image_url"] = article_image_url
-                        changed = True
-
-                    elif image_url and not old.get("image_url"):
+                    if image_url and not old.get("image_url"):
                         old["image_url"] = image_url
                         changed = True
                     district = get_district(title, source.get("district", ""))
@@ -274,7 +250,6 @@ def main():
                 source_added += 1
 
             print("KAYNAK:", name, "| RSS kaydi:", len(entries), "| yeni haber:", source_added)
-
         except Exception as error:
             failed_feeds += 1
             print("RSS KAYNAGI HATASI:", name, "|", str(error)[:220])
@@ -290,11 +265,11 @@ def main():
 
     print("RSS kaydi:", total_entries)
     print("Yeni haber:", added)
-    print("Guncellenen kayit:", updated)
+    print("Gorsel eklenen/guncellenen kayit:", updated)
+    print("Gorsel aramasi:", image_lookups)
     print("Basarili kaynak:", successful_feeds)
     print("Hatali kaynak:", failed_feeds)
     print("Toplam haber:", len(news))
-    print("CIKTI:", OUTPUT)
 
 
 if __name__ == "__main__":
