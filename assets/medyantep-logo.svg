@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="title desc">
+<title id="title">Medyantep — Gaziantep'in Haber Merkezi</title>
+<desc id="desc">Gaziantep Kalesi ve Zeugma mozaiğinden esinlenen Medyantep haber portalı logosu.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7d98b"/><stop offset="1" stop-color="#b77b35"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5968"/><stop offset="1" stop-color="#c9152c"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#203b5c"/><stop offset="1" stop-color="#0d192b"/></linearGradient>
+</defs>
+<g transform="translate(8 8)">
+ <path d="M16 139V74l13-12 13 12V54l15-14 15 14v20l13-12 13 12v65z" fill="url(#blue)" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M11 139h95M24 74h74M33 95v44m18-44v44m19-44v44m18-44v44" stroke="#e8c47b" stroke-width="4" opacity=".9"/>
+ <path d="M28 57l1-18h15l1 18M67 57l1-18h15l1 18" fill="none" stroke="#e8c47b" stroke-width="4"/>
+ <path d="M49 139V112a13 13 0 0 1 26 0v27" fill="#0d192b" stroke="#e8c47b" stroke-width="3"/>
+ <path d="M100 26c18-15 41-16 56-5-13 1-22 8-28 17 12-4 24-3 34 3-17 2-29 11-35 24-9-14-18-24-27-39z" fill="url(#gold)" opacity=".9"/>
+ <g transform="translate(113 76)" fill="none" stroke="#d7b46c" stroke-width="2.4">
+  <path d="M0 0l12-12 12 12-12 12zM24 0l12-12 12 12-12 12zM48 0l12-12 12 12-12 12zM12 24l12-12 12 12-12 12zM36 24l12-12 12 12-12 12z"/>
+  <circle cx="36" cy="12" r="5" fill="#d62839" stroke="none"/>
+ </g>
+</g>
+<g transform="translate(215 28)">
+ <text x="0" y="76" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="900" letter-spacing="-3" fill="#f4f6fa">MEDYA</text>
+ <text x="249" y="76" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="900" letter-spacing="-3" fill="url(#red)">NTEP</text>
+ <path d="M3 93h490" stroke="url(#red)" stroke-width="5" stroke-linecap="round"/>
+ <text x="5" y="128" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="4.4" fill="#d8e0eb">GAZİANTEP’İN HABER MERKEZİ</text>
+</g>
+</svg>
