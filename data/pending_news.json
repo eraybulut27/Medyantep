@@ -23,7 +23,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:13:58 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:44.534197+00:00"
+    "collected_at": "2026-12-30T03:35:44.534197+00:00",
+    "image_last_attempt": "2026-12-30T20:48:47.910438+00:00",
+    "image_attempts": 1
   },
   {
     "id": "77b9298ceacaef482899",
@@ -374,7 +376,9 @@
     "date": "Sun, 27 Dec 2026 12:01:44 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127928+00:00",
-    "updated_at": "2026-12-30T18:36:41.258524+00:00"
+    "updated_at": "2026-12-30T18:36:41.258524+00:00",
+    "image_last_attempt": "2026-12-30T20:48:52.201445+00:00",
+    "image_attempts": 1
   },
   {
     "id": "e7e19ac230be1bc61a36",
@@ -1614,7 +1618,9 @@
     "date": "Wed, 30 Dec 2026 12:56:52 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:40.505757+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:48:50.043663+00:00",
+    "image_attempts": 1
   },
   {
     "id": "d723d45d96f81f87c614",
@@ -1627,7 +1633,9 @@
     "date": "Wed, 30 Dec 2026 12:14:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:40.751832+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:48:45.737065+00:00",
+    "image_attempts": 1
   },
   {
     "id": "320ded9f644965534ee1",
@@ -1653,7 +1661,9 @@
     "date": "Wed, 30 Dec 2026 17:26:27 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:41.527246+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:48:56.563158+00:00",
+    "image_attempts": 1
   },
   {
     "id": "e134a426e4171ff23cea",
@@ -1666,7 +1676,9 @@
     "date": "Wed, 30 Dec 2026 12:59:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:41.798441+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:48:58.735176+00:00",
+    "image_attempts": 1
   },
   {
     "id": "bebaf6a42269d775607f",
@@ -1785,7 +1797,9 @@
     "date": "Wed, 30 Dec 2026 14:39:59 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.727355+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:48:43.566540+00:00",
+    "image_attempts": 1
   },
   {
     "id": "6b946bd51787c2038b00",
@@ -2110,7 +2124,9 @@
     "date": "Wed, 30 Dec 2026 08:59:41 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.731450+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:48:54.364625+00:00",
+    "image_attempts": 1
   },
   {
     "id": "8905585d316e4de8d00c",
@@ -4295,5 +4311,29 @@
     "date": "Tue, 29 Dec 2026 20:12:00 GMT",
     "status": "pending",
     "collected_at": "2026-12-30T20:40:03.924248+00:00"
+  },
+  {
+    "id": "1e6fe8746f3135126d5d",
+    "title": "Gaziantep’te Küba ile dayanışma açıklaması: Küba halkı yalnız değildir - Anka Haber",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTHF4b3UzSVhkNFhxRE5uMV9FNEgxcnJnLS1vWDhPeURvU2FrTEIwWkliRVlHdU5GbkdzMzE2TlpQbHNyTlBaclU5ckQwZDJTdlFreFJMY3BvNXpqZEFmRmR6UGdQbWh4SzZndV9WMnVmMnZrZ3VJaTVVRFJfZ3JmaEFzckw5b2h4OFJtb1pWaWR1aGlGTVk2amR0ZHphZ1Zpb3ZOblNFZzF6dw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 20:41:14 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:49:00.740185+00:00"
+  },
+  {
+    "id": "9856a57539d618674b1b",
+    "title": "AK Parti’li Acar: Türkiye 2026’da Erdoğan liderliğinde rotasından şaşmadı - dikGAZETE.com",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWRIaVhsMHhDZjhFUlpEYjlSa2w1V29heXFTNkdUXy1wZy1ERnNON2s1dWJkU1hTUHZyT2tDNG9WdUwwWjFaNE5NUC04V2tqMm1HdUFFOXpYejktQm1kUEROZmtEQXVrZUV4NExxLU1EOEc0Y0dyZ1BldkdMVUdmbVBSMExWdXFHZnZpN2JXbGVONUZ1Tkt4X3VoWVY5YjFEY0t1LVc0U3EyVmxncElDeVNfS2Q0RDdaV2FjMVBrSnlUZzhiV1FtOE5DLWVUU000MFdz?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 19:13:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:49:02.145840+00:00"
   }
 ]
