@@ -16,6 +16,11 @@ on:
           - approve
           - reject
 
+# Haber toplama ve onay işlemlerinin aynı JSON dosyasına eşzamanlı yazmasını engeller.
+concurrency:
+  group: medyantep-news-intake-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
