@@ -121,7 +121,7 @@ function makeCard(item) {
     img.src = safeLink(item.image_url);
     img.alt = item.title || "Haber görseli";
     img.loading = "lazy";
-    img.referrerPolicy = "no-referrer";
+    img.referrerPolicy = "strict-origin-when-cross-origin";
     img.onerror = () => { img.remove(); thumb.classList.add("no-image"); };
     thumb.appendChild(img);
   }
@@ -182,7 +182,7 @@ function setHero(item) {
     const img = document.createElement("img");
     img.src = safeLink(item.image_url);
     img.alt = "";
-    img.referrerPolicy = "no-referrer";
+    img.referrerPolicy = "strict-origin-when-cross-origin";
     img.onerror = () => img.remove();
     hero.appendChild(img);
   }
