@@ -1,4 +1,6 @@
-
+from urllib.parse import urljoin
+from urllib.request import Request, urlopen
+from html import unescape
 import json
 import os
 import hashlib
