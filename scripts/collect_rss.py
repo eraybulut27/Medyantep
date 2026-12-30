@@ -15,8 +15,8 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
-MAX_IMAGE_LOOKUPS = 40
-FEED_IMAGE_LOOKUP_LIMIT = 20
+MAX_IMAGE_LOOKUPS = 12
+FEED_IMAGE_LOOKUP_LIMIT = 6
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
@@ -175,6 +175,12 @@ def get_image(entry, article_url):
 
 
 def get_article_image(article_url):
+    # Google News redirect pages frequently rate-limit automated article fetches
+    # and do not reliably expose the publisher's original image.
+    article_host = (urlparse(article_url).hostname or "").lower()
+    if article_host == "news.google.com" or article_host.endswith(".google.com"):
+        return ""
+
     # Publishers may rate-limit rapid article-page requests (HTTP 429).
     # Retry once after a longer pause and identify the request as a browser.
     for attempt in range(2):
@@ -190,7 +196,7 @@ def get_article_image(article_url):
         except HTTPError as error:
             if error.code == 429 and attempt == 0:
                 print("Gorsel kaynagi istek siniri koydu; bekleniyor.")
-                time.sleep(8)
+                time.sleep(15)
                 continue
             print("Gorsel alinamadi:", str(error)[:140])
             return ""
@@ -360,7 +366,7 @@ def main():
                         # böylece aynı haber her 30 dakikada yeniden denenmez.
                         entry["_medyantep_image_last_attempt"] = attempt_time
                         entry["_medyantep_image_attempts"] = 1
-                    time.sleep(1.0)
+                    time.sleep(2.0)
 
                 # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
                 if image_url and image_usage.get(image_url, 0) > 0:
@@ -443,7 +449,7 @@ def main():
             item["image_url"] = image_url
             image_usage[image_url] = 1
             updated += 1
-        time.sleep(1.0)
+        time.sleep(2.0)
 
     if successful_feeds == 0:
         raise RuntimeError("Hicbir RSS kaynagi okunamadi. Mevcut haber dosyasi korunuyor.")
