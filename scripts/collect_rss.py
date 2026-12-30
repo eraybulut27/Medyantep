@@ -269,9 +269,10 @@ def main():
                 if image_url and image_usage.get(image_url, 0) > 0:
                     image_url = ""
 
-                # Once existing records have been seen, do not spend the
-                # small lookup budget on old stories before new ones.
-                if not image_url and not old and image_lookups < MAX_IMAGE_LOOKUPS:
+                # Backfill missing images on existing stories as well as
+                # newly collected stories. The per-run cap and delay limit
+                # requests to publishers and reduce HTTP 429 responses.
+                if not image_url and (not old or not old.get("image_url")) and image_lookups < MAX_IMAGE_LOOKUPS:
                     image_url = get_article_image(link)
                     image_lookups += 1
                     time.sleep(2.0)
