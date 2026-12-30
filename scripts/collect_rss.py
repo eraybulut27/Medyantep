@@ -35,7 +35,14 @@ def valid_url(value):
 
 
 def fetch_url(url, timeout=15, limit=2_000_000):
+    # RSS ve haber URL'lerinde Türkçe karakterler bulunabilir.
+    # urllib bunları doğrudan kabul etmediğinden güvenli biçimde kodla.
+    encoded_url = quote(url, safe=":/?#[]@!def fetch_url(url, timeout=15, limit=2_000_000):
     request = Request(url, headers={"User-Agent": USER_AGENT})
+    with urlopen(request, timeout=timeout) as response:
+        return response.read(limit), response.geturl()
+'()*+,;=%")
+    request = Request(encoded_url, headers={"User-Agent": USER_AGENT})
     with urlopen(request, timeout=timeout) as response:
         return response.read(limit), response.geturl()
 
