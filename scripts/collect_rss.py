@@ -313,69 +313,75 @@ def get_article_image(article_url):
 
 
 def get_fallback_image(title, category="Gaziantep", used_images=None):
-    """Find a relevant, reusable Public Domain/CC0 image without reusing images."""
-    global _FALLBACK_RATE_LIMITED
-    if _FALLBACK_RATE_LIMITED:
-        return ""
+    """Find one relevant CC0/public-domain image through Openverse."""
     used_images = used_images or set()
     category_terms = {
-        "Gaziantep": "Gaziantep city Turkey", "Araban": "Araban Gaziantep Turkey",
-        "Spor": "football soccer stadium", "Asayiş": "police emergency services Turkey",
-        "Siyaset": "parliament political meeting Turkey", "Ekonomi": "industry factory business Turkey",
-        "Eğitim": "school university students", "Kültür-Sanat": "Turkey culture art museum",
-        "Sağlık": "hospital healthcare", "Dünya": "world international news",
-        "Türkiye": "Turkey city government",
+        "Gaziantep": "Gaziantep Turkey city",
+        "Araban": "Araban Gaziantep Turkey",
+        "Spor": "football soccer stadium",
+        "Asayiş": "police emergency services",
+        "Siyaset": "parliament political meeting",
+        "Ekonomi": "industry factory business",
+        "Eğitim": "school university students",
+        "Kültür-Sanat": "culture art museum",
+        "Sağlık": "hospital healthcare",
+        "Dünya": "international news world",
+        "Türkiye": "Turkey government",
     }
-    words = [w for w in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", clean(title))
-             if len(w) > 3 and w.casefold() not in {"son", "dakika", "haber", "haberi", "haberleri"}]
-    queries = [" ".join(words[:5])] if words else []
+    words = [
+        word for word in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", clean(title))
+        if len(word) > 3 and word.casefold() not in {
+            "son", "dakika", "haber", "haberi", "haberleri"
+        }
+    ]
     category_query = category_terms.get(category, "Turkey news")
-    if category_query not in queries:
-        queries.append(category_query)
+    # Keep the headline terms first so Openverse ranks topical matches higher.
+    search_terms = words[:6]
+    if not search_terms:
+        search_terms = category_query.split()
+    query = " ".join(search_terms)
+    if len(search_terms) < 3:
+        query = (query + " " + category_query).strip()
 
-    for search_text in queries:
-        if _FALLBACK_RATE_LIMITED:
-            break
-        params = ("action=query&generator=search&gsrnamespace=6&gsrlimit=20"
-                  "&gsrsearch=" + quote("filetype:bitmap " + search_text) +
-                  "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1200&format=json")
-        try:
-            # Wikimedia rate limits burst traffic; space requests apart.
-            time.sleep(3)
-            raw, _ = fetch_url("https://commons.wikimedia.org/w/api.php?" + params, timeout=15, limit=2000000)
-            payload = json.loads(raw.decode("utf-8", errors="replace"))
-            pages = (payload.get("query") or {}).get("pages") or {}
-            candidates = []
-            for page in pages.values():
-                page_title = str(page.get("title", "")).casefold()
-                if any(term in page_title for term in ("logo", "icon", "map", "flag", "coat of arms", "screenshot")):
-                    continue
-                info_list = page.get("imageinfo") or []
-                if not info_list:
-                    continue
-                info = info_list[0]
-                metadata = info.get("extmetadata") or {}
-                license_name = clean((metadata.get("LicenseShortName") or {}).get("value", "")).casefold()
-                usage_terms = clean((metadata.get("UsageTerms") or {}).get("value", "")).casefold()
-                if not (license_name in ("cc0", "public domain", "pd", "pdm") or
-                        "public domain" in usage_terms or "cc0" in usage_terms):
-                    continue
-                image = usable_image_url(info.get("thumburl") or info.get("url"))
-                if image and image not in used_images and image not in candidates:
-                    candidates.append(image)
-            if candidates:
-                print("ALTERNATIF GORSEL:", search_text, "|", len(candidates), "benzersiz uygun gorsel")
-                return candidates[0]
-        except HTTPError as error:
-            if error.code == 429:
-                _FALLBACK_RATE_LIMITED = True
-                print("Wikimedia istek siniri (429); bu calistirmada alternatif arama durduruldu.")
-                return ""
-            print("ALTERNATIF GORSEL ARAMASI HATASI:", str(error)[:160])
-        except Exception as error:
-            print("ALTERNATIF GORSEL ARAMASI HATASI:", str(error)[:160])
+    params = (
+        "q=" + quote(query)
+        + "&license=cc0,pdm"
+        + "&page_size=20&mature=false"
+    )
+    try:
+        raw, _ = fetch_url(
+            "https://api.openverse.org/v1/images/?" + params,
+            timeout=20,
+            limit=2_000_000,
+        )
+        payload = json.loads(raw.decode("utf-8", errors="replace"))
+        results = payload.get("results") or []
+        for result in results:
+            license_name = str(result.get("license", "")).lower()
+            if license_name not in ("cc0", "pdm"):
+                continue
+            image = usable_image_url(result.get("url") or result.get("thumbnail"))
+            if not image or image in used_images:
+                continue
+            width = int(result.get("width") or 0)
+            height = int(result.get("height") or 0)
+            if width and height and (width < 500 or height < 300):
+                continue
+            print(
+                "ALTERNATIF GORSEL (Openverse):",
+                query,
+                "| lisans:",
+                license_name,
+                "|",
+                clean(result.get("title"))[:100],
+            )
+            return image
+        print("ALTERNATIF GORSEL BULUNAMADI (Openverse):", query)
+    except HTTPError as error:
+        print("OPENVERSE GORSEL ARAMASI HATASI:", str(error)[:160])
+    except Exception as error:
+        print("OPENVERSE GORSEL ARAMASI HATASI:", str(error)[:160])
     return ""
-
 
 def get_category(title, default="Gaziantep"):
     title = clean(title).casefold()
@@ -623,8 +629,13 @@ def main():
             except ValueError:
                 pass
         image_url = get_article_image(item["link"])
-        if not image_url:
-            image_url = get_fallback_image(item.get("title", ""), item.get("category", "Gaziantep"), set(image_usage))
+        if not image_url and fallback_lookups < MAX_FALLBACK_LOOKUPS:
+            image_url = get_fallback_image(
+                item.get("title", ""),
+                item.get("category", "Gaziantep"),
+                set(image_usage)
+            )
+            fallback_lookups += 1
         image_lookups += 1
         item["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
         item["image_attempts"] = int(item.get("image_attempts") or 0) + 1
