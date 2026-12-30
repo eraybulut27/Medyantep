@@ -164,6 +164,7 @@ for source in feeds:
                 ).hexdigest()[:16]
 
                 image = get_image(entry)
+                print("GÖRSEL:", title[:70], image or "BULUNAMADI")
                 category = get_category(
                     title,
                     source.get("category", "Gaziantep")
