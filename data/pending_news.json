@@ -1457,11 +1457,12 @@
     "source": "Gaziantep Haberleri",
     "category": "Gaziantep",
     "district": "",
-    "image_url": "",
+    "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
     "date": "Wed, 30 Dec 2026 08:55:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:36.512064+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "updated_at": "2026-12-30T19:59:41.397254+00:00"
   },
   {
     "id": "2354743c8d552703c5a2",
@@ -2630,5 +2631,17 @@
     "date": "Wed, 30 Dec 2026 16:08:24 GMT",
     "status": "pending",
     "collected_at": "2026-12-30T19:53:19.269773+00:00"
+  },
+  {
+    "id": "13556abeebba8ce13a8b",
+    "title": "İş yerinde cinayet - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DbXpJX05KZl9sWHFKTGEtSmJyWFJaS2lqTjJkQTRQXzNFNkdodm1aSXB3VlJzaVhhN3hicE1vLW1OaTVzbUY1UXU2Uy03MmVsV1RkWXBTdG9rZ0puM0o3cnJHdUNhbUQ4bmdJbE95ZG5oZU3SAXhBVV95cUxQbmhpVk45el9GOU1VSXV4S3h4SVZNLWZSck95MFhSVTZna051Zl95NFdha09SbmFXM3UzS1A2Nzl4VUVLMjRwbWZidnJxc3JPSXFrN04yUUZNT1FSTUFaMVJlRHlMQ2VRcHdwZmtPU052TU5WRUp1eGE?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 17:28:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T19:59:44.001924+00:00"
   }
 ]
