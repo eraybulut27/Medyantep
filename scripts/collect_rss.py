@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, urljoin, urlparse
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 import feedparser
@@ -39,8 +39,24 @@ def fetch_url(url, timeout=15, limit=2_000_000):
     # URL'lerdeki Turkce karakterleri urllib icin percent-encode et.
     encoded_url = quote(url, safe=":/?#[]@!$&'()*+,;=%")
     request = Request(encoded_url, headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=timeout) as response:
-        return response.read(limit), response.geturl()
+    # DNS kaynakli gecici hatalarda kisa araliklarla yeniden dene.
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=timeout) as response:
+                return response.read(limit), response.geturl()
+        except URLError as error:
+            reason = str(getattr(error, "reason", error)).lower()
+            dns_error = any(term in reason for term in (
+                "temporary failure in name resolution",
+                "name or service not known",
+                "nodename nor servname provided",
+                "failed to resolve",
+            ))
+            if not dns_error or attempt == 2:
+                raise
+            wait = 2 * (attempt + 1)
+            print("DNS gecici hatasi; yeniden denenecek:", urlparse(url).hostname, "|", wait, "sn")
+            time.sleep(wait)
 
 def usable_image_url(value):
     image = valid_url(value)
@@ -269,9 +285,15 @@ def main():
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     added = updated = successful_feeds = failed_feeds = total_entries = image_lookups = 0
 
+    failed_dns_hosts = set()
     for source in feeds:
         name = clean(source.get("name")) or "RSS"
         feed_url = valid_url(source.get("url"))
+        host = urlparse(feed_url).hostname.lower() if feed_url else ""
+        if host and host in failed_dns_hosts:
+            failed_feeds += 1
+            print("ATLANDI: Ayni alan adinda DNS hatasi daha once goruldu:", name, "|", host)
+            continue
         if not feed_url:
             failed_feeds += 1
             print("ATLANDI: Gecersiz RSS adresi:", name)
@@ -377,6 +399,14 @@ def main():
             print("KAYNAK:", name, "| RSS kaydi:", len(entries), "| yeni haber:", source_added)
         except Exception as error:
             failed_feeds += 1
+            reason = str(getattr(error, "reason", error)).lower()
+            if host and any(term in reason for term in (
+                "temporary failure in name resolution",
+                "name or service not known",
+                "nodename nor servname provided",
+                "failed to resolve",
+            )):
+                failed_dns_hosts.add(host)
             print("RSS KAYNAGI HATASI:", name, "|", str(error)[:220])
 
     if successful_feeds == 0:
