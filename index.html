@@ -1,905 +1,236 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Medyantep - Gaziantep ve ilçelerinden yerel haberler, siyaset, gündem ve son dakika gelişmeleri.">
-<title>Medyantep | Gaziantep Haber</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d30">
+<meta name="description" content="Medyantep: Gaziantep, Araban ve ilçelerinden son dakika haberleri, siyaset, ekonomi, spor ve yaşam.">
+<link rel="canonical" href="https://medyantep.com.tr/">
+<title>Medyantep | Gaziantep'in Haber Merkezi</title>
 <style>
-
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: #f1f3f6;
-  color: #202938;
-  font-family: Arial, sans-serif;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-header {
-  background: #101b2c;
-  color: white;
-  border-bottom: 4px solid #d62839;
-}
-
-.top {
-  max-width: 1200px;
-  margin: auto;
-  padding: 24px 18px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-}
-
-.logo {
-  font-size: 32px;
-  font-weight: 900;
-  letter-spacing: 1px;
-}
-
-.logo span {
-  color: #e63950;
-}
-
-.tagline {
-  font-size: 12px;
-  color: #bdc7d5;
-  margin-top: 6px;
-  letter-spacing: 1px;
-}
-
-.search {
-  display: flex;
-  gap: 6px;
-}
-
-.search input {
-  padding: 12px;
-  border: 0;
-  border-radius: 5px;
-}
-
-.search button {
-  background: #d62839;
-  color: white;
-  border: 0;
-  padding: 12px 18px;
-  border-radius: 5px;
-  font-weight: bold;
-}
-
-nav {
-  background: #1a2a40;
-}
-
-.navinner {
-  max-width: 1200px;
-  margin: auto;
-  display: flex;
-  overflow-x: auto;
-  white-space: nowrap;
-}
-
-nav a {
-  padding: 16px;
-  color: white;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  background: #d62839;
-}
-
-.breaking {
-  background: #d62839;
-  color: white;
-  padding: 13px 18px;
-  font-weight: bold;
-}
-
-.container {
-  max-width: 1200px;
-  margin: auto;
-  padding: 20px 15px;
-}
-
-.section-title {
-  border-left: 5px solid #d62839;
-  padding-left: 12px;
-  margin: 25px 0 17px;
-}
-
-.hero {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 18px;
-}
-
-.hero-main {
-  min-height: 330px;
-  border-radius: 10px;
-  background: linear-gradient(135deg,#14263d,#435a76);
-  color: white;
-  padding: 30px;
-  display: flex;
-  align-items: end;
-  box-shadow: 0 5px 18px #00000018;
-}
-
-.hero-main h1 {
-  font-size: 32px;
-  line-height: 1.25;
-}
-
-.hero-main p {
-  color: #e2e8f0;
-  line-height: 1.6;
-}
-
-.label {
-  display: inline-block;
-  background: #d7a64a;
-  color: #14263d;
-  padding: 7px 12px;
-  border-radius: 3px;
-  font-weight: bold;
-}
-
-.side {
-  display: grid;
-  gap: 15px;
-}
-
-.side-card,
-.news-card {
-  background: white;
-  border-radius: 9px;
-  padding: 20px;
-  border: 1px solid #e5e9ef;
-  box-shadow: 0 3px 12px #14243a0a;
-}
-
-.side-card {
-  border-left: 4px solid #d62839;
-}
-
-.side-card h3 {
-  font-size: 17px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 16px;
-}
-
-.news-card {
-  min-height: 155px;
-}
-
-.news-card h3 {
-  font-size: 17px;
-  line-height: 1.4;
-}
-
-.news-card p {
-  color: #687383;
-  font-size: 13px;
-  line-height: 1.5;
-}
-
-.category {
-  font-size: 11px;
-  color: #d62839;
-  font-weight: bold;
-  text-transform: uppercase;
-}
-
-.empty {
-  padding: 25px;
-  background: white;
-  border-radius: 8px;
-}
-
-footer {
-  margin-top: 45px;
-  background: #101b2c;
-  color: white;
-  padding: 35px 18px;
-  border-top: 4px solid #d62839;
-}
-
-.footer-inner {
-  max-width: 1200px;
-  margin: auto;
-}
-
-footer h2 {
-  color: white;
-}
-
-footer p {
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-.small {
-  font-size: 12px;
-  color: #aeb9c9;
-  margin-top: 25px;
-}
-
-@media(max-width:700px) {
-  .top {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .search,
-  .search input {
-    width: 100%;
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-main {
-    min-height: 260px;
-    padding: 20px;
-  }
-
-  .hero-main h1 {
-    font-size: 25px;
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
-  }
-
-  nav a {
-    padding: 14px 13px;
-  }
-}
-
-/* MEDYANTEP PROFESYONEL TASARIM */
-body {
-  background: #f2f4f7;
-  color: #172235;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  background: #101d30;
-  border-bottom: 4px solid #d62839;
-}
-
-.top {
-  max-width: 1250px;
-  padding: 22px 18px;
-}
-
-.logo {
-  font-size: 34px;
-  font-weight: 900;
-  letter-spacing: -1px;
-}
-
-.logo span {
-  color: #e63946;
-}
-
-.tagline {
-  color: #cbd5e1;
-  letter-spacing: 1px;
-}
-
-nav {
-  background: #172942;
-}
-
-nav a {
-  transition: .2s;
-}
-
-nav a:hover {
-  background: #d62839;
-}
-
-.breaking {
-  background: #d62839;
-  color: white;
-  font-weight: 800;
-  letter-spacing: .3px;
-}
-
-.container {
-  max-width: 1250px;
-  padding: 24px 15px;
-}
-
-.hero-main {
-  min-height: 320px;
-  border-radius: 12px;
-  background: linear-gradient(135deg,#14263d,#344f70);
-  box-shadow: 0 8px 25px #14243a20;
-  padding: 35px;
-}
-
-.hero-main h1 {
-  font-size: 34px;
-  line-height: 1.25;
-}
-
-.side-card,
-.news-card {
-  border-radius: 12px;
-  box-shadow: 0 3px 14px #14243a10;
-  border: 1px solid #e8edf2;
-  transition: transform .2s, box-shadow .2s;
-}
-
-.news-card:hover,
-.side-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 22px #14243a18;
-}
-
-.news-card {
-  padding: 20px;
-  min-height: 170px;
-}
-
-.section-title {
-  border-left: 5px solid #d62839;
-  color: #172235;
-  font-weight: 900;
-}
-
-.category {
-  color: #d62839;
-  font-weight: 800;
-  letter-spacing: .5px;
-}
-
-footer {
-  background: #101d30;
-  border-top: 4px solid #d62839;
-  padding: 40px 18px;
-}
-
-@media(max-width:700px) {
-  .top {
-    padding: 18px 12px;
-  }
-
-  .logo {
-    font-size: 28px;
-  }
-
-  .hero-main {
-    min-height: 250px;
-    padding: 22px;
-  }
-
-  .hero-main h1 {
-    font-size: 25px;
-  }
-
-  .news-card {
-    min-height: 145px;
-  }
-
-  .container {
-    padding: 16px 10px;
-  }
-}
-
-/* MEDYANTEP FOTOĞRAFLI HABER TASARIMI */
-.hero-main {
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-main.has-image {
-  min-height: 390px;
-}
-
-.hero-photo {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-main.has-image::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(8,18,32,.92),
-    rgba(8,18,32,.35)
-  );
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
-}
-
-.news-card {
-  overflow: hidden;
-  padding: 0;
-}
-
-.news-image {
-  width: 100%;
-  height: 185px;
-  object-fit: cover;
-  display: block;
-}
-
-.news-card-body {
-  padding: 18px 20px;
-}
-
-.news-read {
-  display: inline-block;
-  color: #d62839;
-  font-weight: bold;
-  margin-top: 10px;
-}
-
-@media(max-width:700px) {
-  .hero-main.has-image {
-    min-height: 270px;
-  }
-
-  .news-image {
-    height: 190px;
-  }
-}
-
-/* MEDYANTEP PROFESYONEL HABER KARTLARI */
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.news-card {
-  background: #ffffff;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid #e5e7eb;
-  box-shadow: 0 3px 12px rgba(0,0,0,.07);
-  transition: .25s ease;
-}
-
-.news-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 7px 20px rgba(0,0,0,.12);
-}
-
-.news-card img {
-  display: block;
-  width: 100% !important;
-  height: 190px !important;
-  object-fit: cover !important;
-  background: #e9edf2;
-}
-
-.news-card h3 {
-  font-size: 16px;
-  line-height: 1.5;
-  color: #182536;
-  margin: 10px 0;
-}
-
-.news-card p {
-  font-size: 12px;
-  color: #777;
-}
-
-.news-card .category {
-  display: inline-block;
-  background: #d62839;
-  color: white;
-  padding: 5px 10px;
-  border-radius: 4px;
-  font-size: 11px;
-  font-weight: bold;
-}
-
-.news-read {
-  color: #d62839;
-  font-weight: bold;
-}
-
-@media (max-width: 480px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  .news-card img {
-    height: 125px !important;
-  }
-
-  .news-card h3 {
-    font-size: 13px;
-  }
-}
-
+:root{--navy:#101d30;--navy2:#192c46;--red:#d62839;--gold:#e3b35b;--ink:#172235;--muted:#687386;--paper:#f2f4f7;--line:#e5e9ef}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,calc(100% - 28px));margin:auto}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--red)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
+.logo{font-size:34px;font-weight:900;letter-spacing:-1.5px}.logo span{color:#f04b5b}.tagline{font-size:11px;color:#c4cfdd;letter-spacing:1.5px;margin-top:5px}
+.search{display:flex;gap:7px;width:min(390px,50%)}.search input{min-width:0;flex:1;border:0;border-radius:5px;padding:12px;font-size:14px}.search button{border:0;border-radius:5px;padding:0 18px;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
+nav{background:var(--navy2)}.navinner{display:flex;gap:2px;overflow:auto;white-space:nowrap}.navinner a{padding:14px 13px;color:#fff;font-size:13px;font-weight:700}.navinner a:hover,.navinner a.active{background:var(--red)}
+.breaking{background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:11px 0}.breaking b{color:#fff1b7;margin-right:12px}
+main{padding:22px 0 40px}.hero{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.hero-main{min-height:350px;position:relative;display:flex;align-items:end;overflow:hidden;border-radius:12px;background:linear-gradient(135deg,#14263d,#49617c);color:#fff;padding:28px;isolation:isolate}
+.hero-main:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,13,25,.94),rgba(5,13,25,.08));z-index:-1}
+.hero-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.hero-copy{max-width:760px}.hero-kicker{display:inline-block;background:var(--red);color:#fff;padding:6px 10px;border-radius:3px;font-size:11px;font-weight:800}.hero-main h1{font-size:clamp(23px,3vw,35px);line-height:1.2;margin:12px 0}.hero-main p{color:#e1e7ef;margin:0;font-size:13px}
+.side{display:grid;gap:12px}.side-card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:9px;padding:17px}.side-card h2{font-size:16px;margin:7px 0}.side-card p{font-size:12px;color:var(--muted);line-height:1.5;margin:0}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:27px 0 14px}.section-head h2{font-size:20px;margin:0;border-left:5px solid var(--red);padding-left:11px}.section-head small{font-size:11px;color:var(--muted)}
+.category-bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}.chip{border:1px solid #dce2ea;background:#fff;color:#344256;padding:8px 12px;border-radius:30px;font-size:12px;font-weight:700;cursor:pointer}.chip.active,.chip:hover{background:var(--navy2);border-color:var(--navy2);color:#fff}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.news-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0;box-shadow:0 3px 12px #14243a0b;transition:transform .18s,box-shadow .18s}.news-card:hover{transform:translateY(-3px);box-shadow:0 8px 22px #14243a18}
+.thumb{height:185px;background:linear-gradient(135deg,#263f5d,#657b95);position:relative;overflow:hidden}.thumb img{width:100%;height:100%;display:block;object-fit:cover}.thumb.no-image:after{content:"MEDYANTEP";position:absolute;inset:0;display:grid;place-items:center;color:#ffffff9c;font-weight:900;font-size:22px;letter-spacing:2px}
+.card-body{padding:15px}.category{display:inline-block;color:var(--red);font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.5px}.news-card h3{font-size:16px;line-height:1.42;margin:8px 0 10px}.meta{font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.read{display:inline-block;color:var(--red);font-size:12px;font-weight:800;margin-top:13px}
+.empty{background:#fff;border:1px solid var(--line);border-radius:9px;padding:24px;color:var(--muted);grid-column:1/-1}
+footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding:32px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row p{font-size:12px;color:#c3ccda;line-height:1.7}.footer-nav{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#dce3ed}.copyright{border-top:1px solid #ffffff20;padding-top:15px;margin-top:20px;color:#aeb9c9;font-size:11px}
+@media(max-width:760px){.top{align-items:flex-start;flex-direction:column;padding:16px 0;gap:12px}.logo{font-size:29px}.search{width:100%}.hero{grid-template-columns:1fr}.hero-main{min-height:270px;padding:20px}.side{grid-template-columns:1fr 1fr}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.thumb{height:135px}.card-body{padding:11px}.news-card h3{font-size:13px}.section-head h2{font-size:17px}}
+@media(max-width:420px){.side{grid-template-columns:1fr}.news-grid{grid-template-columns:1fr 1fr}.thumb{height:115px}.news-card h3{font-size:12px}.meta{font-size:10px}}
 </style>
 </head>
 <body>
-
 <header>
- <div class="top">
-  <div>
-   <div class="logo">MEDYA<span>NTEP</span></div>
-   <div class="tagline">GAZİANTEP'İN HABER MERKEZİ</div>
+  <div class="wrap top">
+    <a href="./" aria-label="Medyantep ana sayfa"><div class="logo">MEDYA<span>NTEP</span></div><div class="tagline">GAZİANTEP'İN HABER MERKEZİ</div></a>
+    <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Haberlerde ara..." aria-label="Haber ara"><button type="submit">ARA</button></form>
   </div>
-  <div class="search">
-   <input id="searchInput" type="search" placeholder="Haber ara...">
-   <button onclick="searchNews()">ARA</button>
-  </div>
- </div>
- <nav>
-  <div class="navinner">
-   <a href="#anasayfa">Ana Sayfa</a>
-   <a href="#gaziantep">Gaziantep</a>
-   <a href="#araban">Araban</a>
-   <a href="#sehitkamil">Şehitkâmil</a>
-   <a href="#sahinbey">Şahinbey</a>
-   <a href="#siyaset">Siyaset</a>
-   <a href="#ekonomi">Ekonomi</a>
-   <a href="#spor">Spor</a>
-  </div>
- </nav>
+  <nav><div class="wrap navinner" id="mainNav">
+    <a href="./" class="active" data-category="Tümü">Ana Sayfa</a>
+    <a href="#haberler" data-category="Gaziantep">Gaziantep</a>
+    <a href="#haberler" data-category="Araban">Araban</a>
+    <a href="#haberler" data-category="Siyaset">Siyaset</a>
+    <a href="#haberler" data-category="Ekonomi">Ekonomi</a>
+    <a href="#haberler" data-category="Spor">Spor</a>
+    <a href="#haberler" data-category="Asayiş">Asayiş</a>
+    <a href="#haberler" data-category="Eğitim">Eğitim</a>
+    <a href="#haberler" data-category="Kültür-Sanat">Kültür-Sanat</a>
+  </div></nav>
 </header>
-
-<div class="breaking">
- <span>SON DAKİKA</span>
- MEDYANTEP HABER PORTALI YAYIN HAZIRLIĞINDA
-</div>
-
-<main class="container" id="anasayfa">
-
- <div class="hero">
-  <section class="hero-main">
-   <div>
-    <span class="label">MEDYANTEP</span>
-    <h1>Gaziantep'in haber gündemine hoş geldiniz.</h1>
-    <p>Gaziantep ve ilçelerinden gelişmeler, yerel yönetimler, siyaset ve toplumun gündemi.</p>
-   </div>
+<div class="breaking"><div class="wrap"><b>SON HABERLER</b><span id="ticker">Gaziantep ve ilçelerinden gelişmeler Medyantep'te.</span></div></div>
+<main class="wrap">
+  <section class="hero" aria-label="Öne çıkan haber">
+    <article class="hero-main" id="heroCard"><div class="hero-copy"><span class="hero-kicker">MEDYANTEP</span><h1>Gaziantep'in haber gündemi</h1><p>Şehrin ve ilçelerinin nabzını tutuyoruz.</p></div></article>
+    <div class="side">
+      <article class="side-card"><span class="category">YEREL HABER</span><h2>Gaziantep ve ilçeleri</h2><p>Şehrimizin tüm ilçelerinden gelişmeleri tek noktada takip edin.</p></article>
+      <article class="side-card"><span class="category">MEDYANTEP</span><h2>Doğru kaynak, açık haber</h2><p>Haberlerin kaynağını görüntüleyin; gelişmeleri kaynağından takip edin.</p></article>
+    </div>
   </section>
-
-  <div class="side">
-   <article class="side-card" id="gaziantep">
-    <span class="category">GAZİANTEP</span>
-    <h3>Gaziantep haberleri</h3>
-    <p>Şehrin gündemini takip edin. Haber başlıkları editör tarafından burada yayımlanacak.</p>
-   </article>
-   <article class="side-card" id="siyaset">
-    <span class="category">SİYASET</span>
-    <h3>Gaziantep siyaset gündemi</h3>
-    <p>Yerel siyaset, açıklamalar ve siyasi gelişmeler.</p>
-   </article>
-  </div>
- </div>
-
- <h2 class="section-title">İLÇELERİMİZDEN HABERLER</h2>
- <div class="grid">
-  <article class="news-card" id="araban">
-   <span class="category">ARABAN</span>
-   <h3>Araban'dan haberler ve gelişmeler</h3>
-   <p>Araban ilçesinden güncel haberler bu bölümde yayımlanacak.</p>
-  </article>
-  <article class="news-card" id="sehitkamil">
-   <span class="category">ŞEHİTKÂMİL</span>
-   <h3>Şehitkâmil gündemi</h3>
-   <p>İlçedeki yerel gelişmeler ve belediye haberleri.</p>
-  </article>
-  <article class="news-card" id="sahinbey">
-   <span class="category">ŞAHİNBEY</span>
-   <h3>Şahinbey'den gelişmeler</h3>
-   <p>Şahinbey ilçesinden haber ve duyurular.</p>
-  </article>
- </div>
-
- <h2 class="section-title">HABER KATEGORİLERİ</h2>
- <div class="grid">
-  <article class="news-card">
-   <span class="category">EKONOMİ</span>
-   <h3>Ekonomi ve iş dünyası</h3>
-   <p>Gaziantep ekonomisi, sanayi ve ticaret haberleri.</p>
-  </article>
-  <article class="news-card" id="spor">
-   <span class="category">SPOR</span>
-   <h3>Gaziantep spor gündemi</h3>
-   <p>Futbol ve yerel spor gelişmeleri.</p>
-  </article>
-  <article class="news-card">
-   <span class="category">GÜNDEM</span>
-   <h3>Türkiye ve şehir gündemi</h3>
-   <p>Önemli gelişmeler ve toplumsal konular.</p>
-  </article>
- </div>
-<h2 class="section-title">SON HABERLER</h2>
-
-<div class="grid" id="otomatikHaberler">
-  <p>Haberler yükleniyor...</p>
-</div>
- <div id="searchMessage" class="empty" style="display:none;margin-top:20px"></div>
-
+  <section id="haberler">
+    <div class="section-head"><h2>SON HABERLER</h2><small id="resultCount">Haberler yükleniyor…</small></div>
+    <div class="category-bar" id="categoryBar">
+      <button class="chip active" data-filter="Tümü">Tümü</button>
+      <button class="chip" data-filter="Gaziantep">Gaziantep</button>
+      <button class="chip" data-filter="Araban">Araban</button>
+      <button class="chip" data-filter="Siyaset">Siyaset</button>
+      <button class="chip" data-filter="Ekonomi">Ekonomi</button>
+      <button class="chip" data-filter="Spor">Spor</button>
+      <button class="chip" data-filter="Asayiş">Asayiş</button>
+      <button class="chip" data-filter="Eğitim">Eğitim</button>
+      <button class="chip" data-filter="Kültür-Sanat">Kültür-Sanat</button>
+    </div>
+    <div class="news-grid" id="newsGrid"><div class="empty">Haberler yükleniyor…</div></div>
+  </section>
 </main>
-
-<footer>
- <div class="footerinner">
-  <h2>MEDYANTEP</h2>
-  <p>Gaziantep'in yerel haber platformu.<br>
-  Şehrin gündemi, ilçelerin sesi.</p>
-  <p class="small">© <span id="year"></span> Medyantep. Tüm hakları saklıdır.</p>
- </div>
-</footer>
-
-
+<footer><div class="wrap">
+  <div class="footer-row"><div><div class="logo">MEDYA<span>NTEP</span></div><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
+  <div class="footer-nav"><a href="./">Ana Sayfa</a><a href="mailto:info@medyantep.com.tr">İletişim</a><a href="./admin.html">Editör Paneli</a></div></div>
+  <div class="copyright">© <span id="year"></span> Medyantep. Haberlerin kaynak bağlantıları ilgili yayıncılara aittir.</div>
+</div></footer>
 <script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+const grid = document.getElementById("newsGrid");
+const count = document.getElementById("resultCount");
+const hero = document.getElementById("heroCard");
+const searchInput = document.getElementById("searchInput");
+let allNews = [];
+let activeFilter = "Tümü";
+let query = "";
 
-let otomatikHaberler = [];
-
-function guvenliMetin(metin) {
-  return String(metin ?? "").replace(
-    /[&<>"']/g,
-    karakter => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#039;"
-    })[karakter]
-  );
+const esc = value => String(value ?? "");
+function categoryOf(item) {
+  return item.district ? item.district : (item.category || "Gaziantep");
 }
-
-async function haberleriYukle() {
-  const alan = document.getElementById("otomatikHaberler");
-
+function safeLink(value) {
+  try { const url = new URL(value); return ["https:","http:"].includes(url.protocol) ? url.href : ""; }
+  catch { return ""; }
+}
+function dateText(value) {
+  if (!value) return "Güncel";
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? "Güncel" : date.toLocaleDateString("tr-TR");
+}
+function makeCard(item) {
+  const card = document.createElement("article");
+  card.className = "news-card";
+  const thumb = document.createElement("div");
+  thumb.className = "thumb" + (item.image_url ? "" : " no-image");
+  if (item.image_url) {
+    const img = document.createElement("img");
+    img.src = safeLink(item.image_url);
+    img.alt = item.title || "Haber görseli";
+    img.loading = "lazy";
+    img.referrerPolicy = "no-referrer";
+    img.onerror = () => { img.remove(); thumb.classList.add("no-image"); };
+    thumb.appendChild(img);
+  }
+  const body = document.createElement("div");
+  body.className = "card-body";
+  const category = document.createElement("span");
+  category.className = "category";
+  category.textContent = item.district || item.category || "Gaziantep";
+  const title = document.createElement("h3");
+  title.textContent = item.title || "Başlıksız haber";
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  const source = document.createElement("span");
+  source.textContent = item.source || "Haber kaynağı";
+  const date = document.createElement("time");
+  date.textContent = dateText(item.date || item.collected_at);
+  meta.append(source,date);
+  body.append(category,title,meta);
+  const url = safeLink(item.link);
+  if (url) {
+    const link = document.createElement("a");
+    link.className = "read";
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Kaynağından oku →";
+    body.appendChild(link);
+  }
+  card.append(thumb,body);
+  return card;
+}
+function render() {
+  const filtered = allNews.filter(item => {
+    const matchesCategory = activeFilter === "Tümü" ||
+      item.category === activeFilter || item.district === activeFilter;
+    const haystack = [item.title,item.source,item.category,item.district].join(" ").toLocaleLowerCase("tr");
+    return matchesCategory && (!query || haystack.includes(query));
+  });
+  grid.replaceChildren();
+  count.textContent = filtered.length + " haber";
+  if (!filtered.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "Bu seçimle eşleşen haber bulunamadı.";
+    grid.appendChild(empty);
+  } else {
+    filtered.slice(0, 60).forEach(item => grid.appendChild(makeCard(item)));
+  }
+  document.querySelectorAll(".chip").forEach(button =>
+    button.classList.toggle("active", button.dataset.filter === activeFilter));
+  document.querySelectorAll("#mainNav a").forEach(link =>
+    link.classList.toggle("active", (link.dataset.category || "") === activeFilter));
+}
+function setHero(item) {
+  if (!item) return;
+  hero.replaceChildren();
+  if (safeLink(item.image_url)) {
+    const img = document.createElement("img");
+    img.src = safeLink(item.image_url);
+    img.alt = "";
+    img.referrerPolicy = "no-referrer";
+    img.onerror = () => img.remove();
+    hero.appendChild(img);
+  }
+  const copy = document.createElement("div");
+  copy.className = "hero-copy";
+  const tag = document.createElement("span");
+  tag.className = "hero-kicker";
+  tag.textContent = item.district || item.category || "GAZİANTEP";
+  const title = document.createElement("h1");
+  title.textContent = item.title || "Gaziantep'in haber gündemi";
+  const desc = document.createElement("p");
+  desc.textContent = (item.source || "Medyantep") + " · Kaynağından okuyun";
+  copy.append(tag,title,desc);
+  hero.appendChild(copy);
+}
+async function loadNews() {
   try {
-    const cevap = await fetch(
-      "./data/pending_news.json?v=" + Date.now()
-    );
-
-    if (!cevap.ok) {
-      throw new Error("Haber dosyası okunamadı.");
-    }
-
-    const veriler = await cevap.json();
-
-    otomatikHaberler = veriler.filter(
-      haber => haber.status === "approved"
-    );
-
-    alan.innerHTML = "";
-
-    if (otomatikHaberler.length === 0) {
-      alan.innerHTML =
-        "<p>Henüz yayına onaylanmış haber bulunmuyor.</p>";
-      return;
-    }
-
-    otomatikHaberler.sort(
-      (a, b) =>
-        new Date(b.collected_at) -
-        new Date(a.collected_at)
-    );
-
-    otomatikHaberler.forEach(haber => {
-      const kart = document.createElement("article");
-      kart.className = "news-card";
-
-      kart.innerHTML = `
-        <span class="category">
-          ${guvenliMetin(haber.category || "GAZİANTEP")}
-        </span>
-        <h3>${guvenliMetin(haber.title)}</h3>
-        <p>${guvenliMetin(haber.source || "Medyantep")}</p>
-        <a href="${guvenliMetin(haber.link)}"
-           target="_blank"
-           rel="noopener noreferrer">
-           Haberin kaynağını oku →
-        </a>
-      `;
-
-      alan.appendChild(kart);
-    });
-
-  } catch (hata) {
-    alan.innerHTML =
-      "<p>Haberler yüklenemedi. Lütfen daha sonra tekrar deneyin.</p>";
-    console.error(hata);
+    const response = await fetch("./data/pending_news.json?v=" + Date.now(), {cache:"no-store"});
+    if (!response.ok) throw new Error("Haber dosyası alınamadı (HTTP " + response.status + ").");
+    const data = await response.json();
+    if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
+    allNews = data.filter(item => item && item.status === "approved")
+      .sort((a,b) => new Date(b.date || b.collected_at || 0) - new Date(a.date || a.collected_at || 0));
+    setHero(allNews[0]);
+    document.getElementById("ticker").textContent = allNews[0]?.title || "Gaziantep ve ilçelerinden gelişmeler Medyantep'te.";
+    render();
+  } catch (error) {
+    grid.innerHTML = "";
+    const box = document.createElement("div");
+    box.className = "empty";
+    box.textContent = "Haberler yüklenemedi. " + error.message;
+    grid.appendChild(box);
+    count.textContent = "Bağlantı hatası";
   }
 }
-
-function searchNews() {
-  const q = document
-    .getElementById("searchInput")
-    .value.trim()
-    .toLocaleLowerCase("tr");
-
-  const kartlar = document.querySelectorAll(
-    ".news-card, .side-card"
-  );
-
-  let bulunan = 0;
-
-  kartlar.forEach(kart => {
-    const eslesme = kart.innerText
-      .toLocaleLowerCase("tr")
-      .includes(q);
-
-    kart.style.display = (!q || eslesme) ? "" : "none";
-
-    if (q && eslesme) bulunan++;
-  });
-
-  const mesaj = document.getElementById("searchMessage");
-
-  mesaj.style.display = q ? "block" : "none";
-  mesaj.textContent = bulunan
-    ? bulunan + " sonuç bulundu."
-    : "Aramanızla eşleşen haber bulunamadı.";
-}
-
-document.getElementById("searchInput")
-  .addEventListener("keydown", e => {
-    if (e.key === "Enter") searchNews();
-  });
-
-document.getElementById("year").textContent =
-new Date().getFullYear();
-
-
-function kategoriAdi(kategori) {
-  const k = (kategori || "Gaziantep").toLocaleLowerCase("tr");
-
-  if (k.includes("araban")) return "Araban";
-  if (k.includes("şehitk")) return "Şehitkâmil";
-  if (k.includes("şahin")) return "Şahinbey";
-  if (k.includes("siyaset")) return "Siyaset";
-  if (k.includes("ekonomi")) return "Ekonomi";
-  if (k.includes("spor")) return "Spor";
-  if (k.includes("gündem")) return "Gündem";
-
-  return "Gaziantep";
-}
-
-async function haberleriYukle() {
-  const alan = document.getElementById("otomatikHaberler");
-  alan.innerHTML = "<p>Haberler yükleniyor...</p>";
-
-  try {
-    const cevap = await fetch("./data/pending_news.json?v=" + Date.now());
-
-    if (!cevap.ok) throw new Error("Haber dosyası okunamadı");
-
-    const haberler = await cevap.json();
-
-    const onayli = haberler
-      .filter(h => h.status === "approved")
-      .sort((a, b) =>
-        new Date(b.collected_at || b.date || 0) -
-        new Date(a.collected_at || a.date || 0)
-      );
-
-    alan.innerHTML = "";
-
-    if (!onayli.length) {
-      alan.textContent = "Henüz haber bulunmuyor.";
-      return;
-    }
-
-    const gruplar = {};
-
-    onayli.forEach(haber => {
-      const kategori = kategoriAdi(haber.category);
-      if (!gruplar[kategori]) gruplar[kategori] = [];
-      gruplar[kategori].push(haber);
-    });
-
-    Object.entries(gruplar).forEach(([kategori, liste]) => {
-      const bolum = document.createElement("section");
-      bolum.style.marginBottom = "30px";
-
-      const baslik = document.createElement("h2");
-      baslik.className = "section-title";
-      baslik.textContent = kategori.toLocaleUpperCase("tr") + " HABERLERİ";
-
-      const grid = document.createElement("div");
-      grid.className = "grid";
-
-      liste.forEach(haber => {
-        const kart = document.createElement("article");
-        kart.className = "news-card";
-
-        if (haber.image_url) {
-          const img = document.createElement("img");
-          img.src = haber.image_url;
-          img.alt = haber.title || "Haber görseli";
-          img.loading = "lazy";
-          img.style.width = "100%";
-          img.style.height = "190px";
-          img.style.objectFit = "cover";
-
-          img.onerror = () => img.remove();
-          kart.appendChild(img);
-        }
-
-        const govde = document.createElement("div");
-        govde.style.padding = "14px";
-
-        const etiket = document.createElement("span");
-        etiket.className = "category";
-        etiket.textContent = kategori;
-
-        const h3 = document.createElement("h3");
-        h3.textContent = haber.title || "Haber başlığı";
-
-        const kaynak = document.createElement("p");
-        kaynak.textContent = haber.source || "Medyantep";
-
-        govde.append(etiket, h3, kaynak);
-
-        if (haber.link) {
-          try {
-            const url = new URL(haber.link);
-            if (url.protocol === "https:" || url.protocol === "http:") {
-              const link = document.createElement("a");
-              link.href = url.href;
-              link.target = "_blank";
-              link.rel = "noopener noreferrer";
-              link.className = "news-read";
-              link.textContent = "Haberi Oku →";
-              govde.appendChild(link);
-            }
-          } catch {}
-        }
-
-        kart.appendChild(govde);
-        grid.appendChild(kart);
-      });
-
-      bolum.append(baslik, grid);
-      alan.appendChild(bolum);
-    });
-
-  } catch (hata) {
-    alan.textContent = "Haberler yüklenemedi.";
-    console.error(hata);
-  }
-}
-
-
-
-
-haberleriYukle();
-
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("categoryBar").addEventListener("click", event => {
+  const button = event.target.closest("button[data-filter]");
+  if (!button) return;
+  activeFilter = button.dataset.filter;
+  render();
+});
+document.getElementById("mainNav").addEventListener("click", event => {
+  const link = event.target.closest("a[data-category]");
+  if (!link) return;
+  event.preventDefault();
+  activeFilter = link.dataset.category;
+  render();
+  document.getElementById("haberler").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("searchForm").addEventListener("submit", event => {
+  event.preventDefault();
+  query = searchInput.value.trim().toLocaleLowerCase("tr");
+  render();
+});
+loadNews();
 </script>
 </body>
 </html>
