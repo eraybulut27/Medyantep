@@ -364,7 +364,6 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
                 for token in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", query)
                 if len(token) > 3
             }
-            regional_query = category in ("Gaziantep", "Araban")
             category_tokens = {
                 "Spor": {"football", "soccer", "stadium", "match", "basketball"},
                 "Asayiş": {"police", "emergency", "firefighter", "ambulance"},
@@ -410,8 +409,9 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
                     continue
                 if category_tokens and category_match_count == 0:
                     continue
-                if regional_query and not ({"gaziantep", "araban"} & result_tokens):
-                    continue
+                # Openverse etiketlerinde sehir adi her zaman bulunmuyor.
+                # Sorgu kelimeleri yeterince eslestiginde yerel fotograflari
+                # yalnizca etiket eksikligi nedeniyle eleme.
                 print(
                     "ALTERNATIF GORSEL (Openverse):",
                     query,
