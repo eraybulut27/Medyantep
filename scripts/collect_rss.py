@@ -16,7 +16,7 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 20
-MAX_FALLBACK_LOOKUPS = 12
+MAX_FALLBACK_LOOKUPS = 30
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
@@ -779,8 +779,8 @@ def main():
                 else:
                     fallback_last_attempt = str(entry.get("_medyantep_fallback_last_attempt") or "")
 
-                fallback_retry_allowed = True
-                if fallback_last_attempt:
+                fallback_retry_allowed = not old or str(old.get("fallback_version") or "") != "2"
+                if fallback_last_attempt and not fallback_retry_allowed:
                     try:
                         fallback_attempted_at = datetime.fromisoformat(
                             fallback_last_attempt.replace("Z", "+00:00")
@@ -806,6 +806,7 @@ def main():
                     if old:
                         old["fallback_last_attempt"] = fallback_last_attempt
                         old["fallback_attempts"] = int(old.get("fallback_attempts") or 0) + 1
+                        old["fallback_version"] = "2"
                     else:
                         entry["_medyantep_fallback_last_attempt"] = fallback_last_attempt
                         entry["_medyantep_fallback_attempts"] = 1
@@ -845,6 +846,7 @@ def main():
                     "image_attempts": entry.get("_medyantep_image_attempts", 0),
                     "fallback_last_attempt": entry.get("_medyantep_fallback_last_attempt", ""),
                     "fallback_attempts": entry.get("_medyantep_fallback_attempts", 0),
+                    "fallback_version": "2",
                     "date": entry.get("published") or entry.get("updated") or "",
                     "status": "pending",
                     "collected_at": datetime.now(timezone.utc).isoformat()
