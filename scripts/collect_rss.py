@@ -72,9 +72,22 @@ class ImageMetadataParser(HTMLParser):
         elif tag == "link" and "image_src" in attrs.get("rel", "").lower():
             self.images.append(attrs.get("href", ""))
         elif tag == "img":
-            src = attrs.get("src") or attrs.get("data-src") or attrs.get("data-lazy-src")
+            src = (attrs.get("src") or attrs.get("data-src") or
+                   attrs.get("data-lazy-src") or attrs.get("data-original"))
             if src and attrs.get("width", "999") not in ("1", "0"):
                 self.images.append(src)
+            # Lazy-loaded publishers often keep the real photo in srcset.
+            srcset = attrs.get("srcset") or attrs.get("data-srcset", "")
+            if srcset:
+                candidate = srcset.split(",")[0].strip().split(" ")[0]
+                if candidate:
+                    self.images.append(candidate)
+        elif tag == "source":
+            srcset = attrs.get("srcset", "")
+            if srcset:
+                candidate = srcset.split(",")[0].strip().split(" ")[0]
+                if candidate:
+                    self.images.append(candidate)
 
 
 def read_existing_news():
@@ -92,20 +105,45 @@ def read_existing_news():
 
 
 def get_image(entry, article_url):
-    for key in ("media_content", "media_thumbnail"):
-        for media in entry.get(key, []) or []:
-            image = usable_image_url(media.get("url"))
-            if image:
-                return image
+    # RSS 2.0 media:content / media:thumbnail and Media RSS groups.
+    media_items = []
+    for key in ("media_content", "media_thumbnail", "media_group"):
+        value = entry.get(key, []) or []
+        if isinstance(value, dict):
+            value = [value]
+        for item in value:
+            if isinstance(item, dict):
+                media_items.append(item)
+                media_items.extend(x for x in (item.get("contents") or []) if isinstance(x, dict))
+                media_items.extend(x for x in (item.get("thumbnails") or []) if isinstance(x, dict))
 
-    for enclosure in entry.get("enclosures", []) or []:
-        image = usable_image_url(enclosure.get("href") or enclosure.get("url"))
-        mime = str(enclosure.get("type", "")).lower()
+    for media in media_items:
+        image = usable_image_url(media.get("url") or media.get("href"))
+        mime = str(media.get("type", "")).lower()
         if image and (not mime or mime.startswith("image/")):
             return image
 
-    html_parts = [entry.get("summary", "")]
-    html_parts.extend(item.get("value", "") for item in entry.get("content", []) or [])
+    # RSS enclosures and Atom links with rel=enclosure.
+    link_items = list(entry.get("enclosures", []) or [])
+    link_items.extend(x for x in (entry.get("links", []) or []) if isinstance(x, dict))
+    for enclosure in link_items:
+        rel = str(enclosure.get("rel", "enclosure")).lower()
+        mime = str(enclosure.get("type", "")).lower()
+        if rel not in ("enclosure", "") and not mime.startswith("image/"):
+            continue
+        image = usable_image_url(enclosure.get("href") or enclosure.get("url"))
+        if image and (not mime or mime.startswith("image/")):
+            return image
+
+    # Some feeds expose a single image object rather than media_content.
+    image_object = entry.get("image")
+    if isinstance(image_object, dict):
+        image = usable_image_url(image_object.get("href") or image_object.get("url"))
+        if image:
+            return image
+
+    html_parts = [entry.get("summary", ""), entry.get("summary_detail", {}).get("value", "")]
+    html_parts.extend(item.get("value", "") for item in entry.get("content", []) or [] if isinstance(item, dict))
     for html in html_parts:
         parser = ImageMetadataParser()
         try:
