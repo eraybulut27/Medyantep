@@ -1,13 +1,15 @@
 
+import os
+import re
+import json
+import hashlib
+import feedparser
+
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 from html import unescape
-from datetime import datetime, timezone, timedelta
-import json
-import os
-import hashlib
-import feedparser
-import re
+
 
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
@@ -15,22 +17,44 @@ OUTPUT = "data/pending_news.json"
 os.makedirs("data", exist_ok=True)
 
 
-def valid_image(url):
-    if not url:
-        return ""
+def clean(text):
+    text = unescape(str(text or ""))
+    return re.sub(r"\s+", " ", text).strip()
 
+
+def valid_url(url):
     try:
-        parsed = urlparse(url)
+        parsed = urlparse(str(url or ""))
         if parsed.scheme in ("http", "https") and parsed.netloc:
             return url
     except Exception:
         pass
-
     return ""
 
 
-def get_page_image(link):
-    link = valid_image(link)
+def get_image(entry):
+    for key in ("media_content", "media_thumbnail"):
+        for media in entry.get(key, []) or []:
+            image = valid_url(media.get("url"))
+            if image:
+                return image
+
+    for enclosure in entry.get("enclosures", []) or []:
+        image = valid_url(enclosure.get("href") or enclosure.get("url"))
+        if image:
+            return image
+
+    for content in entry.get("content", []) or []:
+        html = content.get("value", "")
+        match = re.search(
+            r'<img[^>]+src=["\']([^"\']+)',
+            html,
+            re.I
+        )
+        if match:
+            return valid_url(match.group(1))
+
+    link = valid_url(entry.get("link"))
     if not link:
         return ""
 
@@ -41,29 +65,19 @@ def get_page_image(link):
         )
 
         with urlopen(request, timeout=8) as response:
-            page_url = response.geturl()
             page = response.read(1500000).decode(
                 "utf-8", errors="replace"
             )
 
-        tags = re.findall(r"<meta\b[^>]*>", page, re.I)
+        patterns = [
+            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']'
+        ]
 
-        for tag in tags:
-            prop = re.search(
-                r"""(?:property|name)\s*=\s*["'](?:og:image|og:image:url|twitter:image)["']""",
-                tag, re.I
-            )
-
-            match = re.search(
-                r"""content\s*=\s*["']([^"']+)["']""",
-                tag, re.I
-            )
-
-            if prop and match:
-                image = valid_image(
-                    urljoin(page_url, unescape(match.group(1)))
-                )
-
+        for pattern in patterns:
+            match = re.search(pattern, page, re.I)
+            if match:
+                image = valid_url(urljoin(link, match.group(1)))
                 if image:
                     return image
 
@@ -73,73 +87,8 @@ def get_page_image(link):
     return ""
 
 
-def get_image(entry):
-    for key in ("media_content", "media_thumbnail"):
-        for media in entry.get(key, []) or []:
-            image = valid_image(media.get("url"))
-            if image:
-                return image
-
-    for enclosure in entry.get("enclosures", []) or []:
-        image = valid_image(
-            enclosure.get("href") or enclosure.get("url")
-        )
-        if image:
-            return image
-
-    html_parts = [
-        entry.get("summary", "") or "",
-        entry.get("description", "") or ""
-    ]
-
-    for block in entry.get("content", []) or []:
-        html_parts.append(block.get("value", "") or "")
-
-    for html_text in html_parts:
-        match = re.search(
-            r"""<img[^>]+src=["']([^"']+)["']""",
-            html_text, re.I
-        )
-
-        if match:
-            image = valid_image(match.group(1))
-            if image:
-                return image
-
-    return get_page_image(entry.get("link", ""))
-
-
-DISTRICTS = {
-    "Araban": ["araban"],
-    "Şahinbey": ["şahinbey"],
-    "Şehitkâmil": ["şehitkamil", "şehitkâmil"],
-    "Nizip": ["nizip"],
-    "İslahiye": ["islahiye"],
-    "Nurdağı": ["nurdağı", "nurdagi"],
-    "Oğuzeli": ["oğuzeli", "oguzeli"],
-    "Yavuzeli": ["yavuzeli"],
-    "Karkamış": ["karkamış", "karkamis"]
-}
-
-
-def get_district(title, default=""):
-    title = str(title or "").casefold()
-
-    for district, words in DISTRICTS.items():
-        if any(word in title for word in words):
-            return district
-
-    default = str(default or "").casefold()
-
-    for district in DISTRICTS:
-        if default == district.casefold():
-            return district
-
-    return ""
-
-
-def get_category(title, default=""):
-    title = str(title or "").casefold()
+def get_category(title, default="Gaziantep"):
+    title = clean(title).casefold()
 
     rules = {
         "Spor": [
@@ -149,7 +98,7 @@ def get_category(title, default=""):
         "Asayiş": [
             "kaza", "tutuklandı", "gözaltı",
             "operasyon", "yangın", "hırsızlık",
-            "polis", "jandarma", "firari"
+            "polis", "jandarma", "trafik"
         ],
         "Siyaset": [
             "siyaset", "parti", "milletvekili",
@@ -181,51 +130,58 @@ def get_category(title, default=""):
         if any(word in title for word in words):
             return category
 
-    allowed = [
-        "Gaziantep", "Asayiş", "Siyaset",
-        "Ekonomi", "Spor", "Eğitim",
-        "Kültür-Sanat", "Türkiye", "Dünya"
+    return default or "Gaziantep"
+
+
+def get_district(title, default=""):
+    title = clean(title).casefold()
+
+    districts = [
+        "şahinbey", "şehitkamil", "araban",
+        "islahiye", "nizip", "oğuzeli",
+        "nurdağı", "karkamış", "yavuzeli"
     ]
 
-    if default in allowed:
-        return default
+    for district in districts:
+        if district in title:
+            return district.title()
 
-    return "Gaziantep"
+    return default or ""
 
 
 def main():
+    if not os.path.exists(CONFIG):
+        print("RSS ayar dosyası bulunamadı:", CONFIG)
+        return
 
     with open(CONFIG, "r", encoding="utf-8") as file:
         config = json.load(file)
 
-    feeds = config.get("beslemeler", [])
+    feeds = config.get("beslemeler", config.get("feeds", []))
+
+    if isinstance(feeds, dict):
+        feeds = list(feeds.values())
 
     if os.path.exists(OUTPUT):
         with open(OUTPUT, "r", encoding="utf-8") as file:
             news = json.load(file)
+
+        if not isinstance(news, list):
+            news = []
     else:
         news = []
 
     known = {
-        item["id"]: item
+        item.get("id"): item
         for item in news
         if item.get("id")
     }
 
-    for item in news:
-        item["category"] = get_category(
-            item.get("title", ""),
-            item.get("category", "Gaziantep")
-        )
-
-        item["district"] = get_district(
-            item.get("title", ""),
-            item.get("district", "")
-        )
+    added = 0
+    updated = 0
 
     for source in feeds:
-
-        url = source.get("url", "")
+        url = valid_url(source.get("url"))
 
         if not url:
             continue
@@ -234,9 +190,8 @@ def main():
             feed = feedparser.parse(url)
 
             for entry in feed.entries:
-
-                link = entry.get("link", "")
-                title = entry.get("title", "")
+                link = valid_url(entry.get("link"))
+                title = clean(entry.get("title"))
 
                 if not link or not title:
                     continue
@@ -253,8 +208,8 @@ def main():
                     )
 
                     if published_at < (
-                        datetime.now(timezone.utc)
-                        - timedelta(days=7)
+                        datetime.now(timezone.utc) -
+                        timedelta(days=7)
                     ):
                         continue
 
@@ -269,12 +224,20 @@ def main():
                     source.get("category", "Gaziantep")
                 )
 
-                if news_id in known:
+                district = get_district(
+                    title,
+                    source.get("district", "")
+                )
 
+                if news_id in known:
                     item = known[news_id]
 
                     if image and not item.get("image_url"):
                         item["image_url"] = image
+                        updated += 1
+
+                    if district and not item.get("district"):
+                        item["district"] = district
 
                     continue
 
@@ -284,7 +247,7 @@ def main():
                     "link": link,
                     "source": source.get("name", "RSS"),
                     "category": category,
-                    "district": get_district(title),
+                    "district": district,
                     "image_url": image,
                     "date": entry.get("published", ""),
                     "status": "approved",
@@ -295,12 +258,10 @@ def main():
 
                 news.append(item)
                 known[news_id] = item
-
-                print("HABER:", title)
-                print("GÖRSEL:", image or "BULUNAMADI")
+                added += 1
 
         except Exception as error:
-            print("Kaynak okunamadı:", url, error)
+            print("RSS kaynağı okunamadı:", url, error)
 
     with open(OUTPUT, "w", encoding="utf-8") as file:
         json.dump(
@@ -310,8 +271,9 @@ def main():
             indent=2
         )
 
+    print("Yeni haber:", added)
+    print("Güncellenen görsel:", updated)
     print("Toplam haber:", len(news))
-    print("Haber toplama tamamlandı.")
 
 
 if __name__ == "__main__":
