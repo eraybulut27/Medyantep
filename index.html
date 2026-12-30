@@ -156,9 +156,9 @@ function makeCard(item) {
 function titleWords(value) {
   return String(value || "").toLocaleLowerCase("tr")
     .replace(/[’‘]/g, "'")
-    .replace(/\\s[-|–]\\s[^-|–]+$/, "")
+    .replace(/\s[-|–]\s[^-|–]+$/, "")
     .replace(/[^a-z0-9çğıöşü]+/g, " ")
-    .trim().split(/\\s+/)
+    .trim().split(/\s+/)
     .filter(word => word.length > 2 &&
       !["gaziantep", "gaziantepte", "gaziantep'te", "son", "dakika", "haber", "haberi", "haberleri"].includes(word));
 }
@@ -171,7 +171,7 @@ function titleSimilarity(first, second) {
 }
 function removeDuplicateStories(items) {
   const newestFirst = [...items].sort((a,b) =>
-    new Date(b.date || b.collected_at || 0) - new Date(a.date || a.collected_at || 0));
+    new Date(b.collected_at || b.date || 0) - new Date(a.collected_at || a.date || 0));
   const unique = [];
   for (const item of newestFirst) {
     const duplicate = unique.some(existing => {
