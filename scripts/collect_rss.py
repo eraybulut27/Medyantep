@@ -359,6 +359,23 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
             )
             payload = json.loads(raw.decode("utf-8", errors="replace"))
             results = payload.get("results") or []
+            query_tokens = {
+                token.casefold()
+                for token in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", query)
+                if len(token) > 3
+            }
+            regional_query = category in ("Gaziantep", "Araban")
+            category_tokens = {
+                "Spor": {"football", "soccer", "stadium", "match", "basketball"},
+                "Asayiş": {"police", "emergency", "firefighter", "ambulance"},
+                "Siyaset": {"parliament", "political", "government", "election"},
+                "Ekonomi": {"industry", "factory", "business", "economy"},
+                "Eğitim": {"school", "university", "student", "classroom"},
+                "Kültür-Sanat": {"culture", "art", "museum", "traditional"},
+                "Sağlık": {"hospital", "healthcare", "doctor", "medical"},
+                "Dünya": {"international", "world", "global"},
+                "Türkiye": {"turkey", "turkish", "ankara", "istanbul"},
+            }.get(category, set())
             for result in results:
                 license_name = str(result.get("license", "")).lower()
                 if license_name not in ("cc0", "pdm"):
@@ -369,6 +386,31 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
                 width = int(result.get("width") or 0)
                 height = int(result.get("height") or 0)
                 if width and height and (width < 500 or height < 300):
+                    continue
+                tags = result.get("tags") or []
+                tag_text = " ".join(
+                    str(tag.get("name", "")) if isinstance(tag, dict) else str(tag)
+                    for tag in tags
+                )
+                searchable = " ".join((
+                    str(result.get("title", "")),
+                    str(result.get("description", "")),
+                    tag_text,
+                )).casefold()
+                result_tokens = {
+                    token.casefold()
+                    for token in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", searchable)
+                    if len(token) > 3
+                }
+                title_match_count = len(query_tokens & result_tokens)
+                category_match_count = len(category_tokens & result_tokens)
+                # Reject unrelated search-engine results (e.g. graduation photos
+                # returned for football) instead of publishing them as news art.
+                if query_tokens and title_match_count < min(2, len(query_tokens)):
+                    continue
+                if category_tokens and category_match_count == 0:
+                    continue
+                if regional_query and not ({"gaziantep", "araban"} & result_tokens):
                     continue
                 print(
                     "ALTERNATIF GORSEL (Openverse):",
