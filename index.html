@@ -472,6 +472,78 @@ footer {
   }
 }
 
+/* MEDYANTEP PROFESYONEL HABER KARTLARI */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.news-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 3px 12px rgba(0,0,0,.07);
+  transition: .25s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(0,0,0,.12);
+}
+
+.news-card img {
+  display: block;
+  width: 100% !important;
+  height: 190px !important;
+  object-fit: cover !important;
+  background: #e9edf2;
+}
+
+.news-card h3 {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #182536;
+  margin: 10px 0;
+}
+
+.news-card p {
+  font-size: 12px;
+  color: #777;
+}
+
+.news-card .category {
+  display: inline-block;
+  background: #d62839;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.news-read {
+  color: #d62839;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .news-card img {
+    height: 125px !important;
+  }
+
+  .news-card h3 {
+    font-size: 13px;
+  }
+}
+
 </style>
 </head>
 <body>
