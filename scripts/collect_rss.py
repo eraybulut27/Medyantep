@@ -16,6 +16,7 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 40
+FEED_IMAGE_LOOKUP_LIMIT = 20
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
@@ -346,7 +347,7 @@ def main():
                         retry_allowed = True
 
                 if (not image_url and (not old or not old.get("image_url"))
-                        and image_lookups < MAX_IMAGE_LOOKUPS and retry_allowed):
+                        and image_lookups < FEED_IMAGE_LOOKUP_LIMIT and retry_allowed):
                     image_url = get_article_image(link)
                     image_lookups += 1
                     attempt_time = datetime.now(timezone.utc).isoformat()
