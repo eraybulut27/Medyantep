@@ -550,17 +550,44 @@ def main():
                 if image_url and image_usage.get(image_url, 0) > 0:
                     image_url = ""
 
-                # Kaynakta fotoğraf yoksa başlığa, ardından kategoriye uygun
-                # Public Domain/CC0 alternatif görsel bul.
-                if (old and old.get("status") == "approved" and not image_url
-                        and not old.get("image_url")
+                # Kaynakta fotoğraf yoksa yeni ve mevcut tüm haberler için
+                # başlığa, ardından kategoriye uygun CC0/Public Domain görsel ara.
+                # Aynı haber için başarısız aramayı her 30 dakikada tekrarlama.
+                fallback_last_attempt = ""
+                if old:
+                    fallback_last_attempt = str(old.get("fallback_last_attempt") or "")
+                else:
+                    fallback_last_attempt = str(entry.get("_medyantep_fallback_last_attempt") or "")
+
+                fallback_retry_allowed = True
+                if fallback_last_attempt:
+                    try:
+                        fallback_attempted_at = datetime.fromisoformat(
+                            fallback_last_attempt.replace("Z", "+00:00")
+                        )
+                        fallback_retry_allowed = (
+                            datetime.now(timezone.utc) - fallback_attempted_at
+                            >= timedelta(hours=12)
+                        )
+                    except ValueError:
+                        fallback_retry_allowed = True
+
+                if (not image_url and (not old or not old.get("image_url"))
+                        and fallback_retry_allowed
                         and fallback_lookups < MAX_FALLBACK_LOOKUPS):
+                    fallback_last_attempt = datetime.now(timezone.utc).isoformat()
                     fallback = get_fallback_image(
                         title,
                         get_category(title, source.get("category", "Gaziantep")),
                         set(image_usage)
                     )
                     fallback_lookups += 1
+                    if old:
+                        old["fallback_last_attempt"] = fallback_last_attempt
+                        old["fallback_attempts"] = int(old.get("fallback_attempts") or 0) + 1
+                    else:
+                        entry["_medyantep_fallback_last_attempt"] = fallback_last_attempt
+                        entry["_medyantep_fallback_attempts"] = 1
                     if fallback and image_usage.get(fallback, 0) == 0:
                         image_url = fallback
                         image_usage[image_url] = 1
@@ -595,6 +622,8 @@ def main():
                     "image_url": image_url,
                     "image_last_attempt": entry.get("_medyantep_image_last_attempt", ""),
                     "image_attempts": entry.get("_medyantep_image_attempts", 0),
+                    "fallback_last_attempt": entry.get("_medyantep_fallback_last_attempt", ""),
+                    "fallback_attempts": entry.get("_medyantep_fallback_attempts", 0),
                     "date": entry.get("published") or entry.get("updated") or "",
                     "status": "pending",
                     "collected_at": datetime.now(timezone.utc).isoformat()
