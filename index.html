@@ -270,7 +270,7 @@ function setHero(item) {
     heroImage.dataset.fallbackApplied = "1";
     heroImage.src = fallbackImage(item, false);
   };
-  heroImage.src = safeLink(item.image_url) || fallbackImage(item);
+  heroImage.src = safeLink(item.image_url) || fallbackImage(item, false);
   hero.appendChild(heroImage);
   const copy = document.createElement("div");
   copy.className = "hero-copy";
