@@ -507,6 +507,102 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
     return ""
 
 
+
+def get_wikimedia_image(title, category="Gaziantep", used_images=None):
+    """Search Wikimedia Commons for a title-specific, reusable image."""
+    used_images = used_images or set()
+    normalized = clean(title).casefold()
+    # Entity-aware queries beat broad category searches.
+    entity_queries = [
+        ("iyi parti", "IYI Party logo"),
+        ("ak parti", "Justice and Development Party Turkey logo"),
+        ("chp", "Republican People's Party Turkey logo"),
+        ("cumhuriyet halk partisi", "Republican People's Party Turkey logo"),
+        ("mhp", "Nationalist Movement Party Turkey logo"),
+        ("dem parti", "Peoples' Equality and Democracy Party logo"),
+        ("zafer partisi", "Victory Party Turkey logo"),
+        ("anahtar parti", "Anahtar Party Turkey logo"),
+        ("gaziantep fk", "Gaziantep FK football club"),
+        ("kocaelispor", "Kocaelispor football club"),
+        ("trafik kaz", "car crash traffic accident"),
+        ("çarpış", "two cars collision traffic accident"),
+        ("yangın", "building fire firefighters"),
+        ("deprem", "earthquake damaged buildings"),
+        ("altın", "gold bullion"),
+        ("dolar", "US dollar banknotes"),
+        ("borsa", "stock exchange trading"),
+        ("belediye", "municipal city hall Turkey"),
+        ("üniversite", "university students Turkey"),
+        ("hastane", "hospital doctors"),
+    ]
+    query = next((term for key, term in entity_queries if key in normalized), "")
+    if not query:
+        words = [
+            word for word in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", clean(title))
+            if len(word) > 3 and word.casefold() not in {
+                "son", "dakika", "haber", "haberi", "haberleri", "gaziantep"
+            }
+        ]
+        query = " ".join(words[:5])
+    if not query:
+        query = {
+            "Spor": "football soccer stadium match",
+            "Asayiş": "traffic accident police emergency",
+            "Siyaset": "Turkey political party parliament",
+            "Ekonomi": "gold currency stock exchange",
+        }.get(category, "Gaziantep Turkey")
+    params = urlencode({
+        "action": "query",
+        "generator": "search",
+        "gsrsearch": "filetype:bitmap " + query,
+        "gsrnamespace": 6,
+        "gsrlimit": 12,
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata|size",
+        "iiurlwidth": 1200,
+        "format": "json",
+    })
+    try:
+        raw, _ = fetch_url(
+            "https://commons.wikimedia.org/w/api.php?" + params,
+            timeout=20,
+            limit=2_000_000,
+        )
+        payload = json.loads(raw.decode("utf-8", errors="replace"))
+        pages = (payload.get("query") or {}).get("pages") or {}
+        query_tokens = {
+            token.casefold()
+            for token in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", query)
+            if len(token) > 3
+        }
+        candidates = []
+        for page in pages.values():
+            info = (page.get("imageinfo") or [{}])[0]
+            meta = info.get("extmetadata") or {}
+            license_name = clean((meta.get("LicenseShortName") or {}).get("value", "")).casefold()
+            # Keep only public-domain / CC0 images to avoid uncredited reuse.
+            if not any(term in license_name for term in ("cc0", "public domain", "pd-us", "pd-old")):
+                continue
+            image = usable_image_url(info.get("thumburl") or info.get("url"))
+            if not image or image in used_images:
+                continue
+            width, height = int(info.get("width") or 0), int(info.get("height") or 0)
+            if width and height and (width < 500 or height < 300):
+                continue
+            page_title = clean(page.get("title", "")).casefold()
+            matched = sum(1 for token in query_tokens if token in page_title)
+            candidates.append((matched, image, page.get("title", "")))
+        if candidates:
+            candidates.sort(key=lambda item: item[0], reverse=True)
+            # If title-specific search returned weak matches, do not publish an unrelated photo.
+            if candidates[0][0] >= (1 if len(query_tokens) <= 2 else 2):
+                print("ALTERNATIF GORSEL (Wikimedia Commons):", query, "|", candidates[0][2])
+                return candidates[0][1]
+        print("WIKIMEDIA UYGUN GORSEL BULUNAMADI:", query)
+    except Exception as error:
+        print("WIKIMEDIA GORSEL ARAMASI HATASI:", str(error)[:160])
+    return ""
+
 def get_category(title, default="Gaziantep"):
     title = clean(title).casefold()
     rules = {
@@ -700,10 +796,11 @@ def main():
                         and fallback_retry_allowed
                         and fallback_lookups < MAX_FALLBACK_LOOKUPS):
                     fallback_last_attempt = datetime.now(timezone.utc).isoformat()
-                    fallback = get_fallback_image(
-                        title,
-                        get_category(title, source.get("category", "Gaziantep")),
-                        set(image_usage)
+                    fallback_category = get_category(title, source.get("category", "Gaziantep"))
+                    fallback = get_wikimedia_image(
+                        title, fallback_category, set(image_usage)
+                    ) or get_fallback_image(
+                        title, fallback_category, set(image_usage)
                     )
                     fallback_lookups += 1
                     if old:
