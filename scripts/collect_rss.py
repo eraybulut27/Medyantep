@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import quote, urljoin, urlparse
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 import feedparser
@@ -14,7 +15,7 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
-MAX_IMAGE_LOOKUPS = 35
+MAX_IMAGE_LOOKUPS = 8
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
@@ -119,16 +120,28 @@ def get_image(entry, article_url):
 
 
 def get_article_image(article_url):
-    try:
-        raw, final_url = fetch_url(article_url, timeout=8, limit=1_500_000)
-        parser = ImageMetadataParser()
-        parser.feed(raw.decode("utf-8", errors="replace"))
-        for candidate in parser.images:
-            image = usable_image_url(urljoin(final_url, unescape(candidate)))
-            if image and not any(word in image.lower() for word in ("logo", "avatar", "icon", "sprite")):
-                return image
-    except Exception as error:
-        print("Gorsel alinamadi:", str(error)[:140])
+    # Publishers may rate-limit rapid article-page requests (HTTP 429).
+    # Retry once after a longer pause and identify the request as a browser.
+    for attempt in range(2):
+        try:
+            raw, final_url = fetch_url(article_url, timeout=10, limit=1_500_000)
+            parser = ImageMetadataParser()
+            parser.feed(raw.decode("utf-8", errors="replace"))
+            for candidate in parser.images:
+                image = usable_image_url(urljoin(final_url, unescape(candidate)))
+                if image and not any(word in image.lower() for word in ("logo", "avatar", "icon", "sprite")):
+                    return image
+            return ""
+        except HTTPError as error:
+            if error.code == 429 and attempt == 0:
+                print("Gorsel kaynagi istek siniri koydu; bekleniyor.")
+                time.sleep(8)
+                continue
+            print("Gorsel alinamadi:", str(error)[:140])
+            return ""
+        except Exception as error:
+            print("Gorsel alinamadi:", str(error)[:140])
+            return ""
     return ""
 
 
@@ -256,10 +269,12 @@ def main():
                 if image_url and image_usage.get(image_url, 0) > 0:
                     image_url = ""
 
-                if not image_url and image_lookups < MAX_IMAGE_LOOKUPS:
+                # Once existing records have been seen, do not spend the
+                # small lookup budget on old stories before new ones.
+                if not image_url and not old and image_lookups < MAX_IMAGE_LOOKUPS:
                     image_url = get_article_image(link)
                     image_lookups += 1
-                    time.sleep(0.12)
+                    time.sleep(2.0)
 
                 # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
                 if image_url and image_usage.get(image_url, 0) > 0:
