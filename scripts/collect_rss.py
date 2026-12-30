@@ -252,6 +252,31 @@ def get_image(entry, article_url):
     return ""
 
 
+def get_publisher_url(entry, article_url):
+    # Google News RSS bazen haberin asil adresi yerine kendi yonlendirme
+    # baglantisini verir. Feed icindeki source/alternate baglantilarindan
+    # yayinci adresini bulabilirsek gorseli dogrudan o sayfadan al.
+    candidates = []
+    source = entry.get("source")
+    if isinstance(source, dict):
+        candidates.extend((source.get("href", ""), source.get("url", "")))
+    for link_item in entry.get("links", []) or []:
+        if isinstance(link_item, dict):
+            rel = str(link_item.get("rel", "")).lower()
+            href = link_item.get("href") or link_item.get("url") or ""
+            host = (urlparse(valid_url(href)).hostname or "").lower()
+            if href and rel in ("alternate", "") and host and not (
+                host == "news.google.com" or host.endswith(".google.com")
+            ):
+                candidates.append(href)
+    for candidate in candidates:
+        publisher_url = valid_url(candidate)
+        host = (urlparse(publisher_url).hostname or "").lower()
+        if publisher_url and host and host != "news.google.com" and not host.endswith(".google.com"):
+            return publisher_url
+    return valid_url(article_url)
+
+
 def get_article_image(article_url):
     # Google News RSS links are redirect URLs. Follow the redirect first so
     # metadata is read from the original publisher page, not the RSS wrapper.
@@ -433,7 +458,7 @@ def main():
 
                 if (not image_url and (not old or not old.get("image_url"))
                         and image_lookups < FEED_IMAGE_LOOKUP_LIMIT and retry_allowed):
-                    image_url = get_article_image(link)
+                    image_url = get_article_image(get_publisher_url(entry, link))
                     image_lookups += 1
                     attempt_time = datetime.now(timezone.utc).isoformat()
                     if old:
@@ -482,7 +507,7 @@ def main():
                     "image_last_attempt": entry.get("_medyantep_image_last_attempt", ""),
                     "image_attempts": entry.get("_medyantep_image_attempts", 0),
                     "date": entry.get("published") or entry.get("updated") or "",
-                    "status": "approved",
+                    "status": "pending",
                     "collected_at": datetime.now(timezone.utc).isoformat()
                 }
                 news.append(item)
