@@ -15,8 +15,8 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
-MAX_IMAGE_LOOKUPS = 12
-FEED_IMAGE_LOOKUP_LIMIT = 6
+MAX_IMAGE_LOOKUPS = 20
+FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
@@ -116,33 +116,73 @@ class ImageMetadataParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.images = []
+        self._jsonld = False
+        self._jsonld_chunks = []
 
     def handle_starttag(self, tag, attrs):
         attrs = {str(k).lower(): str(v or "") for k, v in attrs}
         tag = tag.lower()
-        if tag == "meta":
+        if tag == "script" and "ld+json" in attrs.get("type", "").lower():
+            self._jsonld = True
+            self._jsonld_chunks = []
+        elif tag == "meta":
             key = (attrs.get("property") or attrs.get("name") or attrs.get("itemprop") or "").lower()
             if key in ("og:image", "og:image:url", "twitter:image", "twitter:image:src", "image"):
                 self.images.append(attrs.get("content", ""))
         elif tag == "link" and "image_src" in attrs.get("rel", "").lower():
             self.images.append(attrs.get("href", ""))
-        elif tag == "img":
-            src = (attrs.get("src") or attrs.get("data-src") or
-                   attrs.get("data-lazy-src") or attrs.get("data-original"))
-            if src and attrs.get("width", "999") not in ("1", "0"):
-                self.images.append(src)
+        elif tag in ("img", "source"):
+            for key in ("src", "data-src", "data-lazy-src", "data-original",
+                        "data-original-src", "data-lazy", "data-image"):
+                candidate = attrs.get(key, "")
+                if candidate and attrs.get("width", "999") not in ("1", "0"):
+                    self.images.append(candidate)
             # Lazy-loaded publishers often keep the real photo in srcset.
-            srcset = attrs.get("srcset") or attrs.get("data-srcset", "")
-            if srcset:
-                candidate = srcset.split(",")[0].strip().split(" ")[0]
-                if candidate:
-                    self.images.append(candidate)
-        elif tag == "source":
-            srcset = attrs.get("srcset", "")
-            if srcset:
-                candidate = srcset.split(",")[0].strip().split(" ")[0]
-                if candidate:
-                    self.images.append(candidate)
+            for srcset in (attrs.get("srcset", ""), attrs.get("data-srcset", "")):
+                if srcset:
+                    for part in srcset.split(","):
+                        candidate = part.strip().split(" ")[0]
+                        if candidate:
+                            self.images.append(candidate)
+
+    def handle_data(self, data):
+        if self._jsonld:
+            self._jsonld_chunks.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() != "script" or not self._jsonld:
+            return
+        self._jsonld = False
+        try:
+            payload = json.loads("".join(self._jsonld_chunks))
+        except (ValueError, TypeError):
+            return
+
+        def collect(value):
+            if isinstance(value, dict):
+                for key, child in value.items():
+                    if str(key).lower() in ("image", "thumbnailurl", "contenturl"):
+                        collect_image(child)
+                    elif isinstance(child, (dict, list)):
+                        collect(child)
+            elif isinstance(value, list):
+                for child in value:
+                    collect(child)
+
+        def collect_image(value):
+            if isinstance(value, str):
+                self.images.append(value)
+            elif isinstance(value, dict):
+                for key in ("url", "contentUrl", "@id"):
+                    if value.get(key):
+                        self.images.append(str(value[key]))
+                if not any(value.get(key) for key in ("url", "contentUrl", "@id")):
+                    collect(value)
+            elif isinstance(value, list):
+                for child in value:
+                    collect_image(child)
+
+        collect(payload)
 
 
 def read_existing_news():
@@ -387,7 +427,7 @@ def main():
                 if last_attempt:
                     try:
                         attempted_at = datetime.fromisoformat(last_attempt.replace("Z", "+00:00"))
-                        retry_allowed = datetime.now(timezone.utc) - attempted_at >= timedelta(hours=6)
+                        retry_allowed = datetime.now(timezone.utc) - attempted_at >= timedelta(hours=2)
                     except ValueError:
                         retry_allowed = True
 
