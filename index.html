@@ -156,61 +156,71 @@ function safeLink(value) {
   try { const url = new URL(value); return ["https:","http:"].includes(url.protocol) ? url.href : ""; }
   catch { return ""; }
 }
-// Kaynak fotoğrafı bulunmayan veya uzaktan yüklenemeyen haberler için
-// başlık ve kategoriye göre tarayıcıda üretilen yerel alternatif görsel.
-function fallbackImage(item, includeTitle = true) {
+// Kaynak fotoğrafı bulunmayan haberler için başlık odaklı tematik SVG.
+ // Bunlar olay fotoğrafı değildir; temsili illüstrasyon olarak etiketlenir.
+ function fallbackImage(item, includeTitle = true) {
+  const title = String(item.title || "");
   const category = String(item.category || item.district || "Gaziantep");
+  const normalized = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+  const has = (...words) => words.some(word => normalized.includes(word));
+  const parties = [
+   {keys:["iyi parti","iyi parti'den","iyi partiden"],name:"İYİ PARTİ",short:"İYİ",color:"#00a6a6"},
+   {keys:["ak parti","akp"],name:"AK PARTİ",short:"AK",color:"#ed8b22"},
+   {keys:["chp","cumhuriyet halk partisi"],name:"CHP",short:"CHP",color:"#d71920"},
+   {keys:["mhp","milliyetci hareket partisi"],name:"MHP",short:"MHP",color:"#b51f2b"},
+   {keys:["dem parti","halklarin esitlik"],name:"DEM PARTİ",short:"DEM",color:"#7a4a9e"},
+   {keys:["zafer partisi"],name:"ZAFER PARTİSİ",short:"ZAFER",color:"#243b70"},
+   {keys:["anahtar parti"],name:"ANAHTAR PARTİ",short:"ANAHTAR",color:"#d1a52b"}
+  ];
+  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\\u0300-\\u036f]/g,""))));
+  let kind = "local";
+  if (party) kind = "party";
+  else if (has("kaza","carpis","carpti","devrildi","zincirleme","trafik")) kind = "crash";
+  else if (has("yangin","alev","itfaiye")) kind = "fire";
+  else if (has("futbol","mac","gaziantep fk","kocaelispor","spor","transfer")) kind = "sport";
+  else if (has("altin","dolar","euro","borsa","ekonomi","enflasyon","ihracat","ticaret")) kind = "economy";
+  else if (has("okul","universite","ogrenci","egitim","ogretmen")) kind = "education";
+  else if (has("hastane","saglik","doktor","saglik")) kind = "health";
+  else if (has("belediye","meclis","valilik","gaziantep","araban")) kind = "local";
   const palettes = {
-    "Gaziantep":["#102b46","#287b86"], "Araban":["#183b50","#78945c"],
-    "Spor":["#102f50","#287d65"], "Asayiş":["#182b45","#56677d"],
-    "Siyaset":["#292c4d","#9b4554"], "Ekonomi":["#163b4a","#4b7b83"],
-    "Eğitim":["#263a62","#6585a8"], "Kültür-Sanat":["#49314e","#a56b58"],
-    "Sağlık":["#16434a","#4a8e91"], "Dünya":["#1c3557","#526b91"],
-    "Türkiye":["#3b263d","#9d4355"]
+   party:[party?.color || "#d62839","#15243a"], crash:["#27384c","#b44b3d"],
+   fire:["#342b36","#b84b2f"], sport:["#103a4b","#16816e"],
+   economy:["#17364a","#b28a35"], education:["#263d61","#4c78a5"],
+   health:["#17464b","#3d9690"], local:["#182d46","#347b83"]
   };
-  const colors = palettes[category] || palettes["Gaziantep"];
-  const xml = value => String(value || "").replace(/[&<>"']/g, ch => ({
-    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"
-  }[ch]));
-  const headline = xml(item.title || "Gaziantep'ten güncel haberler");
-  const label = xml(category.toLocaleUpperCase("tr"));
-  const words = headline.split(/\s+/);
+  const colors = palettes[kind];
+  const esc = value => String(value || "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[ch]));
+  const label = esc(category.toLocaleUpperCase("tr"));
+  const headline = esc(title || "Gaziantep'ten güncel haberler");
+  let illustration = "";
+  if (kind === "party") {
+   illustration = `<circle cx="930" cy="265" r="145" fill="${colors[0]}" opacity=".22"/><circle cx="930" cy="265" r="105" fill="none" stroke="${colors[0]}" stroke-width="10"/><path d="M875 270h110M930 215v110" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".9"/><text x="930" y="430" text-anchor="middle" fill="#fff" font-size="44" font-weight="900">${esc(party.name)}</text>`;
+  } else if (kind === "crash") {
+   illustration = `<path d="M690 355h430l-65 95H760z" fill="#0b1a2a" opacity=".55"/><g transform="translate(690 250)"><path d="M0 100l25-65h190l42 65v70H0z" fill="#d9e2ec"/><path d="M55 45h120l32 48H35z" fill="#5c7d96"/><circle cx="55" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/><circle cx="205" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/></g><g transform="translate(930 280) scale(-1 1)"><path d="M0 100l25-65h190l42 65v70H0z" fill="#d45a4b"/><path d="M55 45h120l32 48H35z" fill="#6e899b"/><circle cx="55" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/><circle cx="205" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/></g><path d="M850 205l25 35-25 30 40-10 25 35 2-45 40-15-43-10-5-43-23 35z" fill="#f5c45d"/>`;
+  } else if (kind === "sport") {
+   illustration = `<path d="M650 390V245l280-120 280 120v145z" fill="#fff" opacity=".13"/><path d="M710 390V270l220-95 220 95v120" fill="none" stroke="#fff" stroke-width="9" opacity=".7"/><path d="M790 390V300h280v90M930 300v90" fill="none" stroke="#fff" stroke-width="7" opacity=".65"/><circle cx="930" cy="260" r="62" fill="#fff"/><path d="M930 218l28 20-11 34h-34l-11-34zM902 238l-35 5m91-5 35 5m-80 24-22 29m56-29 22 29" fill="#18364b" stroke="#18364b" stroke-width="7"/>`;
+  } else if (kind === "economy") {
+   illustration = `<path d="M700 390V290h85v100M820 390V230h85v160M940 390V165h85v225M1060 390V110h85v280" fill="#fff" opacity=".18"/><path d="M690 180l125-55 115 35 145-100" fill="none" stroke="#f4c65e" stroke-width="13" stroke-linecap="round"/><path d="M1050 60h35v35" fill="none" stroke="#f4c65e" stroke-width="13"/>`;
+  } else if (kind === "fire") {
+   illustration = `<path d="M930 410c-115-75-110-170-35-260 0 85 55 85 45 10 100 100 135 180 70 250-30 33-60 40-80 0z" fill="#f4a34d"/><path d="M930 405c-50-45-45-95-5-145 5 45 35 45 32 5 55 55 60 105 25 140-18 18-38 20-52 0z" fill="#ffe6a4"/>`;
+  } else {
+   illustration = `<path d="M660 390l120-150 95 100 95-135 150 185z" fill="#fff" opacity=".13"/><path d="M760 390V275h340v115M825 275v-75h210v75" fill="none" stroke="#fff" stroke-width="10" opacity=".55"/><path d="M875 390v-75h110v75" fill="none" stroke="#fff" stroke-width="8" opacity=".55"/>`;
+  }
   const lines = [];
   let line = "";
-  for (const word of words) {
-    const next = line ? line + " " + word : word;
-    if (next.length > 39 && line) {
-      lines.push(line);
-      line = word;
-    } else {
-      line = next;
-    }
-    if (lines.length === 3) break;
+  for (const word of title.split(/\\s+/)) {
+   const next = line ? line + " " + word : word;
+   if (next.length > 43 && line) { lines.push(line); line = word; }
+   else line = next;
+   if (lines.length === 3) break;
   }
   if (line && lines.length < 3) lines.push(line);
-  const titleMarkup = includeTitle
-    ? lines.map((part, index) => '<text x="76" y="' + (420 + index * 55) + '" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">' + part + '</text>').join("")
-    : "";
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
-    <defs>
-      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient>
-      <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#071827" stop-opacity="0"/><stop offset="1" stop-color="#071827" stop-opacity=".88"/></linearGradient>
-    </defs>
-    <rect width="1200" height="675" fill="url(#g)"/>
-    <circle cx="1030" cy="110" r="265" fill="#fff" opacity=".07"/>
-    <circle cx="1050" cy="560" r="330" fill="#071827" opacity=".18"/>
-    <path d="M0 520 Q260 390 520 520 T1200 490 V675 H0Z" fill="#fff" opacity=".07"/>
-    <path d="M0 580 Q280 470 560 580 T1200 550" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="3"/>
-    <rect width="1200" height="675" fill="url(#shade)"/>
-    <text x="76" y="105" fill="#fff" opacity=".78" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="5">MEDYANTEP</text>
-    <rect x="76" y="145" width="8" height="38" rx="4" fill="#ef5262"/>
-    <text x="105" y="173" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" letter-spacing="2">${label}</text>
-    ${titleMarkup}
-    <text x="76" y="620" fill="#fff" opacity=".7" font-family="Arial,Helvetica,sans-serif" font-size="18">GAZİANTEP'İN HABER MERKEZİ</text>
-  </svg>`;
+  const titleMarkup = includeTitle ? lines.map((part,i) => `<text x="70" y="${470+i*48}" fill="#fff" font-family="Arial,sans-serif" font-size="37" font-weight="700">${esc(part)}</text>`).join("") : "";
+  const typeLabel = kind === "party" ? "SİYASET · PARTİ HABERİ" : kind === "crash" ? "ASAYİŞ · TEMSİLİ KAZA GÖRSELİ" : kind === "fire" ? "ASAYİŞ · TEMSİLİ GÖRSEL" : label;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#071827" stop-opacity="0"/><stop offset="1" stop-color="#071827" stop-opacity=".92"/></linearGradient></defs><rect width="1200" height="675" fill="url(#bg)"/><circle cx="1050" cy="100" r="260" fill="#fff" opacity=".06"/>${illustration}<rect width="1200" height="675" fill="url(#shade)"/><text x="70" y="75" fill="#fff" opacity=".78" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">MEDYANTEP</text><rect x="70" y="105" width="7" height="32" rx="3" fill="#ef5262"/><text x="95" y="130" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="1">${esc(typeLabel)}</text>${titleMarkup}<text x="70" y="625" fill="#fff" opacity=".72" font-family="Arial,sans-serif" font-size="17">GAZİANTEP'İN HABER MERKEZİ</text><text x="1125" y="625" text-anchor="end" fill="#fff" opacity=".68" font-family="Arial,sans-serif" font-size="14">TEMSİLİ GÖRSEL</text></svg>`;
   return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
-}
-function dateText(value) {
+ }
+ function dateText(value) {
   if (!value) return "Güncel";
   const date = new Date(value);
   return Number.isNaN(date.getTime()) ? "Güncel" : date.toLocaleDateString("tr-TR");
