@@ -185,6 +185,13 @@ else:
 
 known = {item["id"]: item for item in news if item.get("id")}
 
+# Mevcut haberleri yeni kategori sistemine göre düzenle
+for item in news:
+    item["category"] = get_category(
+        item.get("title", ""),
+        item.get("category", "Gaziantep")
+    )
+
 for source in feeds:
     url = source.get("url", "")
 
