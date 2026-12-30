@@ -552,8 +552,14 @@ def main():
 
                 # Kaynakta fotoğraf yoksa başlığa, ardından kategoriye uygun
                 # Public Domain/CC0 alternatif görsel bul.
-                if not image_url and fallback_lookups < MAX_FALLBACK_LOOKUPS:
-                    fallback = get_fallback_image(title, get_category(title, source.get("category", "Gaziantep")), set(image_usage))
+                if (old and old.get("status") == "approved" and not image_url
+                        and not old.get("image_url")
+                        and fallback_lookups < MAX_FALLBACK_LOOKUPS):
+                    fallback = get_fallback_image(
+                        title,
+                        get_category(title, source.get("category", "Gaziantep")),
+                        set(image_usage)
+                    )
                     fallback_lookups += 1
                     if fallback and image_usage.get(fallback, 0) == 0:
                         image_url = fallback
@@ -614,7 +620,12 @@ def main():
     # RSS akışlarında artık görünmeyen eski haberlerin görsellerini de
     # bağımsız olarak tamamla. Önce en uzun süredir denenmemiş kayıtlar işlenir.
     backfill_candidates = sorted(
-        (item for item in news if not item.get("image_url") and item.get("link")),
+        (
+            item for item in news
+            if item.get("status") == "approved"
+            and not item.get("image_url")
+            and item.get("link")
+        ),
         key=lambda item: str(item.get("image_last_attempt") or "")
     )
     for item in backfill_candidates:
