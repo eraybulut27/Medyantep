@@ -9,7 +9,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 15:08:12 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:44.125930+00:00"
+    "collected_at": "2026-12-30T03:35:44.125930+00:00",
+    "image_last_attempt": "2026-12-30T20:35:46.817893+00:00",
+    "image_attempts": 1
   },
   {
     "id": "4862014935e30540a8e2",
@@ -33,7 +35,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 16:50:37 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:44.954116+00:00"
+    "collected_at": "2026-12-30T03:35:44.954116+00:00",
+    "image_last_attempt": "2026-12-30T20:35:51.083582+00:00",
+    "image_attempts": 1
   },
   {
     "id": "b15d8a95c05455b71026",
@@ -131,7 +135,9 @@
     "date": "Tue, 29 Dec 2026 12:40:31 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.126799+00:00",
-    "updated_at": "2026-12-30T18:36:38.380977+00:00"
+    "updated_at": "2026-12-30T18:36:38.380977+00:00",
+    "image_last_attempt": "2026-12-30T20:35:55.349875+00:00",
+    "image_attempts": 1
   },
   {
     "id": "6da66f64b3e130435b88",
@@ -144,7 +150,9 @@
     "date": "Tue, 29 Dec 2026 19:31:09 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.126874+00:00",
-    "updated_at": "2026-12-30T18:36:38.628760+00:00"
+    "updated_at": "2026-12-30T18:36:38.628760+00:00",
+    "image_last_attempt": "2026-12-30T20:35:57.475328+00:00",
+    "image_attempts": 1
   },
   {
     "id": "4b917a15a0345d8eb363",
@@ -427,7 +435,9 @@
     "date": "Tue, 29 Dec 2026 12:25:20 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.128166+00:00",
-    "updated_at": "2026-12-30T18:36:38.130581+00:00"
+    "updated_at": "2026-12-30T18:36:38.130581+00:00",
+    "image_last_attempt": "2026-12-30T20:35:53.218154+00:00",
+    "image_attempts": 1
   },
   {
     "id": "2f74324c16321f2a0be4",
@@ -1475,7 +1485,9 @@
     "date": "Wed, 30 Dec 2026 10:12:35 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:36.796558+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:35:42.538217+00:00",
+    "image_attempts": 1
   },
   {
     "id": "1a807c60d80a8ccc1eeb",
@@ -1501,7 +1513,9 @@
     "date": "Wed, 30 Dec 2026 12:57:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:37.574805+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:35:48.940325+00:00",
+    "image_attempts": 1
   },
   {
     "id": "15a435cdfa6b1ea83d58",
@@ -2462,7 +2476,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:11:35 GMT",
     "status": "pending",
-    "collected_at": "2026-12-30T19:20:46.546621+00:00"
+    "collected_at": "2026-12-30T19:20:46.546621+00:00",
+    "image_last_attempt": "2026-12-30T20:35:44.659413+00:00",
+    "image_attempts": 1
   },
   {
     "id": "a1929625f09d5554da7b",
@@ -3783,5 +3799,473 @@
     "date": "Wed, 30 Dec 2026 13:58:20 GMT",
     "status": "pending",
     "collected_at": "2026-12-30T20:32:23.288714+00:00"
+  },
+  {
+    "id": "c9037b267c7b4a249076",
+    "title": "AK Parti'li Acar: Türkiye rotasından şaşmadı - DHA | Demirören Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUNVLS1MNFg2NGhPY3JPMG5pR1RpVkZpYUQ2U1lnTUdjYUUzUEc0R0tfVWttZWNfUVdzX0pUYndBYWZwQnYtenVzTVZJcmgyc3ZFcHNlaTlBOEpxS2NZb0xCb3FrcUY1aXZZMlpyUWhJOUVHTy05Q1VENGZaME9Tc1pXamRSOTNWcWc?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 19:34:28 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:00.913079+00:00"
+  },
+  {
+    "id": "6fb1357a8a2939983d5f",
+    "title": "İLBANK'tan 2026'da 28,2 Milyar TL Yatırım: Gaziantep de Asfalt ve Güneş Enerjisi İçin Bu Kaynağa Başvurdu",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425809/ilbanktan-2026da-282-milyar-tl-yatirim-gaziantep-de-asfalt-ve-gunes-enerjisi-icin-bu-kaynaga-basvurdu",
+    "source": "Gaziantep Haberci",
+    "category": "Ekonomi",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/ilbank-altyapi-3012.webp",
+    "date": "Wed, 30 Dec 2026 16:51:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170379+00:00"
+  },
+  {
+    "id": "25e998bc2df1d22a678f",
+    "title": "Bakan Bolat'tan Emeklilere \"Önümüzdeki Hafta\" Mesajı: Kapsam ve Oran Açıklanmadı",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425341/bakan-bolattan-emeklilere-onumuzdeki-hafta-mesaji-kapsam-ve-oran-aciklanmadi",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/aw865414-01.jpg",
+    "date": "Wed, 30 Dec 2026 15:49:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170458+00:00"
+  },
+  {
+    "id": "628a36caba4dad795f5b",
+    "title": "Turizm İstihdamı 5 Yılda Yüzde 51,5 Arttı: Gaziantep'te Konaklayan Turist Sayısı 1 Milyonu Aştı",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425334/turizm-istihdami-5-yilda-yuzde-515-artti-gaziantepte-konaklayan-turist-sayisi-1-milyonu-asti",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/turizm-istihdam-3012.webp",
+    "date": "Wed, 30 Dec 2026 15:49:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170527+00:00"
+  },
+  {
+    "id": "f83041e5783e1e30e651",
+    "title": "Türkiye'de OSB Sayısı 376'ya Çıktı: En Büyüğü Gaziantep'te, Çalışan Sayısı 300 Bine Yaklaştı",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425332/turkiyede-osb-sayisi-376ya-cikti-en-buyugu-gaziantepte-241-bin-kisi-calisiyor",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/osb-376-sanayi-3012.webp",
+    "date": "Wed, 30 Dec 2026 15:48:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170590+00:00"
+  },
+  {
+    "id": "7c36b2fd981661e8caf6",
+    "title": "Gelir ve Kurum Geçici Vergisinde e-Beyan Dönemi Başlıyor: Gaziantepli Mükelleflere 1 Ocak Uyarısı",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425315/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-gaziantepli-mukelleflere-1-ocak-uyarisi",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/ebeyan-gecici-vergi-3012.webp",
+    "date": "Wed, 30 Dec 2026 15:47:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170665+00:00"
+  },
+  {
+    "id": "f86e97297a7489a372bb",
+    "title": "Salça, pestil, pekmez üreticisine yüzde 70'e varan hibe! Başvurular 12 Ocak'ta başlıyor",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425125/salca-pestil-pekmez-ureticisine-yuzde-70e-varan-hibe-basvurular-12-ocakta-basliyor",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/3y1a4986-1600.jpg",
+    "date": "Wed, 30 Dec 2026 15:26:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170731+00:00"
+  },
+  {
+    "id": "11d8b138e12f0ec99ba6",
+    "title": "Kırsal yatırıma 52 milyon Avro hibe: Gaziantep'te başvurular 12 Ocak'ta başlıyor",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29425120/kirsal-yatirima-52-milyon-avro-hibe-gaziantepte-basvurular-12-ocakta-basliyor",
+    "source": "Gaziantep Haberci",
+    "category": "Ekonomi",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 15:25:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170899+00:00"
+  },
+  {
+    "id": "91b710af109731446ffd",
+    "title": "Şahinbey'de Nikah Rekoru: Bir Yılda 9 Bin 732 Çift Evlendi, Hedef 10 Bini Aşmak",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29424787/sahinbeyde-nikah-rekoru-bir-yilda-9-bin-732-cift-evlendi-hedef-10-bini-asmak",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "Şahinbey",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/20261230aw865446-01.jpg",
+    "date": "Wed, 30 Dec 2026 14:55:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.170966+00:00"
+  },
+  {
+    "id": "aeee6c8e3181ae104a4d",
+    "title": "Şehitkamil'de aile bütçesine destek: Uygun fiyatlı et ve baklavadan ücretsiz düğüne",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29424615/sehitkamilde-aile-butcesine-destek-uygun-fiyatli-et-ve-baklavadan-ucretsiz-dugune",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "Şehitkamil",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/sehitkamil-fiyat-denetim-3012-169.jpg",
+    "date": "Wed, 30 Dec 2026 14:34:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171026+00:00"
+  },
+  {
+    "id": "c86a7b465cb77659f2b4",
+    "title": "Gaziantep'te 5 bin 260 kişiye evde fizik tedavi: Engelli ve yaşlılara hangi destekler var?",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29424541/gaziantepte-5-bin-260-kisiye-evde-fizik-tedavi-engelli-ve-yaslilara-hangi-destekler-var",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/kapak.jpg",
+    "date": "Wed, 30 Dec 2026 14:25:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171085+00:00"
+  },
+  {
+    "id": "ee9eab17a7153367c1de",
+    "title": "Gaziantep FK'nın Transfer Yasağı Sürüyor: FIFA Listesinde 7 Aktif Kayıt",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29423950/gaziantep-fknin-transfer-yasagi-suruyor-fifa-listesinde-7-aktif-kayit",
+    "source": "Gaziantep Haberci",
+    "category": "Spor",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/aw861548-01.webp",
+    "date": "Wed, 30 Dec 2026 13:11:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171136+00:00"
+  },
+  {
+    "id": "25f52ccbafdfdd6ab7b5",
+    "title": "Gaziantepli yüzücüler Antalya'dan kupayla döndü: Türkiye üçüncülüğü geldi",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29423625/gaziantepli-yuzuculer-antalyadan-kupayla-dondu-turkiye-ucunculugu-geldi",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/gaziantep-buyuksehir-yuzme-takimi.jpg",
+    "date": "Wed, 30 Dec 2026 12:29:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171192+00:00"
+  },
+  {
+    "id": "83d0e483ad9828f2a2a2",
+    "title": "Gaziantep'te Otobüs Şoförleri Yeni Bir Dil Öğreniyor: 930 Personel Eğitimde",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29423313/gaziantepte-otobus-soforleri-yeni-bir-dil-ogreniyor-930-personel-egitimde",
+    "source": "Gaziantep Haberci",
+    "category": "Eğitim",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/20261230aw865208-01.webp",
+    "date": "Wed, 30 Dec 2026 11:49:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171245+00:00"
+  },
+  {
+    "id": "ac3990a0607db9cb782f",
+    "title": "31 Aralık Perşembe Günlük Burç Yorumları",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29423173/31-aralik-persembe-gunluk-burc-yorumlari",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/burc-31-aralik-2026-persembe-kapak.jpg",
+    "date": "Wed, 30 Dec 2026 11:33:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171298+00:00"
+  },
+  {
+    "id": "ca2bacfb4844d171cca6",
+    "title": "31 Aralık Perşembe Gaziantep hava durumu: Yağmur bitti, yılın son gününde güneş yüzünü gösterecek mi?",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29422887/31-aralik-persembe-gaziantep-hava-durumu-yagmur-bitti-yilin-son-gununde-gunes-yuzunu-gosterecek-mi",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/hava-31-aralik.jpg",
+    "date": "Wed, 30 Dec 2026 11:01:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171361+00:00"
+  },
+  {
+    "id": "a52332b3bf473489cfa7",
+    "title": "Gaziantep'te Yılbaşı Öncesi Bu Çiçeğe Yoğun Talep: Fiyatı 5 Bin Liraya Kadar Çıkıyor",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29422848/gaziantepte-yilbasi-oncesi-bu-cicege-yogun-talep-fiyati-5-bin-liraya-kadar-cikiyor",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/aw865124-01.webp",
+    "date": "Wed, 30 Dec 2026 10:57:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171419+00:00"
+  },
+  {
+    "id": "1208b3b55c9fcf5adcc5",
+    "title": "30 Aralık 2026 Gaziantep Sebze Meyve Fiyatları: Patlıcan Şok'ta 125 TL, Migros'ta 209,95 TL",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29422838/30-aralik-2026-gaziantep-sebze-meyve-fiyatlari-patlican-sokta-125-tl-migrosta-20995-tl",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/hal-market-30aralik-2026-patlican-kapak.jpg",
+    "date": "Wed, 30 Dec 2026 10:56:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171478+00:00"
+  },
+  {
+    "id": "7f9ce2e1b221a80245f2",
+    "title": "Gümrük Müşavirliği Tarifesinde İhracat İndirimi Düştü: Gaziantepli İhracatçılar İçin 1 Ocak 2027 Değişikliği",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29421499/gumruk-musavirligi-tarifesinde-ihracat-indirimi-dustu-gaziantepli-ihracatcilar-icin-1-ocak-2027-degisikligi",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/gumruk-musavirligi-indirim-2027-kapak.jpg",
+    "date": "Wed, 30 Dec 2026 02:02:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171538+00:00"
+  },
+  {
+    "id": "b1715e6ed9efbdd70e27",
+    "title": "Sağlık Bakanlığı 29 Bin 61 Sözleşmeli Personel Alıyor: Gaziantep'te KPSS-2026/3 Tercihleri Başlıyor",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29421498/saglik-bakanligi-29-bin-61-sozlesmeli-personel-aliyor-gaziantepte-kpss-20263-tercihleri-basliyor",
+    "source": "Gaziantep Haberci",
+    "category": "Sağlık",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/saglik-bakanligi-29061-personel-kapak.jpg",
+    "date": "Wed, 30 Dec 2026 02:01:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171594+00:00"
+  },
+  {
+    "id": "7a387a75b5d580d2b9de",
+    "title": "30 Aralık 2026 Resmî Gazete Yayımlandı: Gaziantep Esnaf ve İhracatçısını İlgilendiren 2027 Tarifeleri",
+    "link": "https://www.gaziantepinhabercisi.com/haber/29421496/30-aralik-2026-resmi-gazete-yayimlandi-gaziantep-esnaf-ve-ihracatcisini-ilgilendiren-2027-tarifeleri",
+    "source": "Gaziantep Haberci",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/rg-30aralik-2027-tarifeler-kapak.jpg",
+    "date": "Wed, 30 Dec 2026 02:00:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.171664+00:00"
+  },
+  {
+    "id": "722d2a632b2a23519176",
+    "title": "HKÜ’de akademisyenin şok ölümü",
+    "link": "https://www.gazianteppusula.com/haber/29420787/hkude-akademisyenin-sok-olumu",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/img-2691.jpeg",
+    "date": "Tue, 29 Dec 2026 20:21:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384527+00:00"
+  },
+  {
+    "id": "6ed530ec0d0080e7fc91",
+    "title": "Fatma Şahin minik öğrencilere süt ve simit dağıttı",
+    "link": "https://www.gazianteppusula.com/haber/29418804/fatma-sahin-minik-ogrencilere-sut-ve-simit-dagitti",
+    "source": "Gaziantep Pusula",
+    "category": "Eğitim",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/ekran-resmi-2026-12-29-1792327456.png",
+    "date": "Tue, 29 Dec 2026 14:13:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384594+00:00"
+  },
+  {
+    "id": "738f964b713107ab4cf5",
+    "title": "Umut Yılmaz pazarda esnafın nabzını tuttu",
+    "link": "https://www.gazianteppusula.com/haber/29418758/umut-yilmaz-pazarda-esnafin-nabzini-tuttu",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/15.jpeg",
+    "date": "Tue, 29 Dec 2026 14:08:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384664+00:00"
+  },
+  {
+    "id": "fbdd68a519f60bd8fa96",
+    "title": "Gaziantep’in kurtuluşu için 400 sporcu hamle yaptı",
+    "link": "https://www.gazianteppusula.com/haber/29418729/gaziantepin-kurtulusu-icin-400-sporcu-hamle-yapti",
+    "source": "Gaziantep Pusula",
+    "category": "Spor",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/mailgoogle-1798542313.webp",
+    "date": "Tue, 29 Dec 2026 14:04:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384716+00:00"
+  },
+  {
+    "id": "242da257b70dfe5a9c31",
+    "title": "Dev Adamlarda ara yok",
+    "link": "https://www.gazianteppusula.com/haber/29413444/dev-adamlarda-ara-yok",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/dev-adamlarda-ara-yok.webp",
+    "date": "Mon, 28 Dec 2026 20:05:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384766+00:00"
+  },
+  {
+    "id": "fa90e573335f1f28c70a",
+    "title": "Özmen, Demirel ile görüşecek",
+    "link": "https://www.gazianteppusula.com/haber/29413417/ozmen-demirel-ile-gorusecek",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ozmen-demirel-ile-gorusecek.jpg",
+    "date": "Mon, 28 Dec 2026 19:45:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384817+00:00"
+  },
+  {
+    "id": "b4a92a2db281518a9855",
+    "title": "Kozlowski, yeni takımını belli etti",
+    "link": "https://www.gazianteppusula.com/haber/29413424/kozlowski-yeni-takimini-belli-etti",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/kozlowski-yeni-takimini-belli-etti.webp",
+    "date": "Mon, 28 Dec 2026 19:10:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384870+00:00"
+  },
+  {
+    "id": "2a984e2e6932277f9d09",
+    "title": "Volkan Group durdurulamıyor",
+    "link": "https://www.gazianteppusula.com/haber/29413454/volkan-group-durdurulamiyor",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/volkan-group-durdurulamiyor.jpeg",
+    "date": "Mon, 28 Dec 2026 18:55:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384920+00:00"
+  },
+  {
+    "id": "0be9339d98a615a6562b",
+    "title": "Arda’nın işi kulüplere kaldı!",
+    "link": "https://www.gazianteppusula.com/haber/29413429/ardanin-isi-kuluplere-kaldi",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ardanin-isi-kuluplere-kaldi.jpg",
+    "date": "Mon, 28 Dec 2026 18:20:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.384969+00:00"
+  },
+  {
+    "id": "ae8a076394e47c8b4708",
+    "title": "Ulrich Meleke’ye de ilgi var",
+    "link": "https://www.gazianteppusula.com/haber/29413438/ulrich-melekeye-de-ilgi-var",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ulrich-melekeye-de-ilgi-var.jpg",
+    "date": "Mon, 28 Dec 2026 18:00:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385018+00:00"
+  },
+  {
+    "id": "cd401c20ec7c64665e9e",
+    "title": "Gaziantep’te 4 bin 88 öğrenciye dijital güvenlik eğitimi",
+    "link": "https://www.gazianteppusula.com/haber/29413331/gaziantepte-4-bin-88-ogrenciye-dijital-guvenlik-egitimi",
+    "source": "Gaziantep Pusula",
+    "category": "Eğitim",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ekran-resmi-2026-12-28-1793733721.png",
+    "date": "Mon, 28 Dec 2026 14:54:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385069+00:00"
+  },
+  {
+    "id": "2f8a11b71c5c7623060b",
+    "title": "GİBTÜ’den YÖK raporunda büyük başarı!",
+    "link": "https://www.gazianteppusula.com/haber/29413291/gibtuden-yok-raporunda-buyuk-basari",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1798458644.jpg",
+    "date": "Mon, 28 Dec 2026 14:50:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385120+00:00"
+  },
+  {
+    "id": "9131609812d9ca0f8aa6",
+    "title": "Umut Yılmaz halkın içinden çıkmıyor",
+    "link": "https://www.gazianteppusula.com/haber/29413252/umut-yilmaz-halkin-icinden-cikmiyor",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1794311984.webp",
+    "date": "Mon, 28 Dec 2026 14:46:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385168+00:00"
+  },
+  {
+    "id": "18853a930f008cc68214",
+    "title": "Şahinbey’den üreticiye 120 milyon liralık yem desteği!",
+    "link": "https://www.gazianteppusula.com/haber/29413210/sahinbeyden-ureticiye-120-milyon-liralik-yem-destegi",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "Şahinbey",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1798458048.jpg",
+    "date": "Mon, 28 Dec 2026 14:40:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385221+00:00"
+  },
+  {
+    "id": "5451f6bacd6c03ccafe0",
+    "title": "ÇKS kaydı için 7 bin TL aidat iddiası TBMM gündeminde!",
+    "link": "https://www.gazianteppusula.com/haber/29411347/cks-kaydi-icin-7-bin-tl-aidat-iddiasi-tbmm-gundeminde",
+    "source": "Gaziantep Pusula",
+    "category": "Türkiye",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1798445070.jpg",
+    "date": "Mon, 28 Dec 2026 11:04:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385274+00:00"
+  },
+  {
+    "id": "1330bcc906f8c8773426",
+    "title": "27 yıl hapis cezasıyla aranan şahıs JASAT'tan kaçamadı",
+    "link": "https://www.gazianteppusula.com/haber/29411208/27-yil-hapis-cezasiyla-aranan-sahis-jasattan-kacamadi",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/cf0a0e5b-49fd-4a3a-96c0-69d9feb30eae-1798444315.jpg",
+    "date": "Mon, 28 Dec 2026 10:51:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385326+00:00"
+  },
+  {
+    "id": "f785385ffac8c8446b88",
+    "title": "Bilal Çeker gururlu",
+    "link": "https://www.gazianteppusula.com/haber/29407830/bilal-ceker-gururlu",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/27/large/img-2665.jpeg",
+    "date": "Sun, 27 Dec 2026 22:00:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385372+00:00"
+  },
+  {
+    "id": "eead7b2fd3b7060f2f3e",
+    "title": "Kozlowski ülkesine de dönebilir",
+    "link": "https://www.gazianteppusula.com/haber/29407807/kozlowski-ulkesine-de-donebilir",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/27/large/img-2669.jpeg",
+    "date": "Sun, 27 Dec 2026 22:00:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:36:01.385417+00:00"
   }
 ]
