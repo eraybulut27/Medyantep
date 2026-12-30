@@ -16,7 +16,7 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 20
-MAX_FALLBACK_LOOKUPS = 4
+MAX_FALLBACK_LOOKUPS = 12
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.2 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
@@ -467,11 +467,15 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
                 }
                 title_match_count = len(query_tokens & result_tokens)
                 category_match_count = len(category_tokens & result_tokens)
-                # Reject unrelated search-engine results (e.g. graduation photos
-                # returned for football) instead of publishing them as news art.
-                if query_tokens and title_match_count < min(2, len(query_tokens)):
+                # Baslik aramasi yalnizca baslikla guclu eslesen fotograflari kabul eder.
+                # Kategori aramasi ise haberin kategorisine uygun genel editoryal gorsel
+                # saglayabilir; alakasiz kategorileri yine reddeder.
+                is_title_query = bool(title_query and query == title_query)
+                if is_title_query and query_tokens and title_match_count < min(2, len(query_tokens)):
                     continue
-                if category_tokens and category_match_count == 0:
+                if not is_title_query and category_tokens and category_match_count == 0:
+                    continue
+                if not is_title_query and not category_tokens and query_tokens and title_match_count == 0:
                     continue
                 # Openverse etiketlerinde sehir adi her zaman bulunmuyor.
                 # Sorgu kelimeleri yeterince eslestiginde yerel fotograflari
