@@ -129,7 +129,7 @@ for source in feeds:
                     "category": category,
                     "image_url": image,
                     "date": entry.get("published", ""),
-                    "status": "approved",
+                    "status": "pending",
                     "collected_at": datetime.now(
                         timezone.utc
                     ).isoformat()
