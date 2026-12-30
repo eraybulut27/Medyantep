@@ -3,6 +3,10 @@ name: Medyantep Otomatik Haber Toplama
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/collect_rss.py"
+      - "config/feeds.json"
   schedule:
     - cron: "*/30 * * * *"
 
