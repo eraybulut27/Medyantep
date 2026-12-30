@@ -552,7 +552,7 @@ def main():
 
                 # Kaynakta fotoğraf yoksa yeni ve mevcut tüm haberler için
                 # başlığa, ardından kategoriye uygun CC0/Public Domain görsel ara.
-                # Aynı haber için başarısız aramayı her 30 dakikada tekrarlama.
+                # Aynı haber için başarısız aramayı 12 saat dolmadan tekrarlama.
                 fallback_last_attempt = ""
                 if old:
                     fallback_last_attempt = str(old.get("fallback_last_attempt") or "")
