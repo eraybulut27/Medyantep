@@ -28,7 +28,7 @@ def clean(value):
 
 def title_words(value):
     title = clean(value).lower().replace("’", "'").replace("‘", "'")
-    title = re.sub(r"\\s[-|–]\\s[^-|–]+$", "", title)
+    title = re.sub(r"\s[-|–]\s[^-|–]+$", "", title)
     words = re.sub(r"[^a-z0-9çğıöşü]+", " ", title).split()
     ignored = {"gaziantep", "gaziantepte", "gaziantep'te", "son", "dakika", "haber", "haberi", "haberleri"}
     return {word for word in words if len(word) > 2 and word not in ignored}
