@@ -40,17 +40,33 @@ jobs:
           git add -A data/
           git diff --cached --quiet || git commit -m "Otomatik haber aktarımı"
 
-          # Başka bir workflow main dalını güncellediyse önce değişiklikleri al.
-          # Push yarışı olursa yeniden senkronize edip sınırlı sayıda tekrar dene.
+          # Onay paneli ayni JSON dosyasini guncelleyebilir. Cakisma olursa
+          # en guncel main surumunu koru ve haberleri onun uzerinden yeniden topla.
           for attempt in 1 2 3 4 5; do
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            git fetch origin "$GITHUB_REF_NAME"
+
+            if ! git rebase "origin/$GITHUB_REF_NAME"; then
+              echo "Birlesme cakismasi algilandi; guncel haber/onay verileri korunuyor."
+              git rebase --abort || true
+              git reset --hard "origin/$GITHUB_REF_NAME"
+
+              # Script mevcut dosyayi okuyup haberleri birlestirir; onay durumlarini korur.
+              python scripts/collect_rss.py
+              git add -A data/
+              if ! git diff --cached --quiet; then
+                git commit -m "Otomatik haber aktarimi"
+              fi
+            fi
+
             if git push origin "HEAD:$GITHUB_REF_NAME"; then
               echo "Haber verileri GitHub'a başarıyla kaydedildi."
               break
             fi
+
             if [ "$attempt" -eq 5 ]; then
               echo "Push 5 denemeden sonra başarısız oldu." >&2
               exit 1
             fi
+
             sleep "$((attempt * 3))"
           done
