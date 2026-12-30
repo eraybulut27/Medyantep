@@ -217,7 +217,7 @@ def main():
                 if published and published < cutoff:
                     continue
 
-                                news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
+                news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
 
                 is_google_news = urlparse(link).netloc.lower() in {
                     "news.google.com", "www.news.google.com"
