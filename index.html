@@ -106,6 +106,34 @@ function safeLink(value) {
   try { const url = new URL(value); return ["https:","http:"].includes(url.protocol) ? url.href : ""; }
   catch { return ""; }
 }
+// Kaynak fotoğrafı bulunmayan veya uzaktan yüklenemeyen haberler için
+// başlık ve kategoriye göre tarayıcıda üretilen yerel alternatif görsel.
+function fallbackImage(item) {
+  const category = String(item.category || item.district || "Gaziantep");
+  const title = String(item.title || "Gaziantep gündemi").slice(0, 92);
+  const palettes = {
+    "Gaziantep":["#102b46","#287b86"], "Araban":["#183b50","#78945c"],
+    "Spor":["#102f50","#287d65"], "Asayiş":["#182b45","#56677d"],
+    "Siyaset":["#292c4d","#9b4554"], "Ekonomi":["#163b4a","#4b7b83"],
+    "Eğitim":["#263a62","#6585a8"], "Kültür-Sanat":["#49314e","#a56b58"],
+    "Sağlık":["#16434a","#4a8e91"], "Dünya":["#1c3557","#526b91"],
+    "Türkiye":["#3b263d","#9d4355"]
+  };
+  const colors = palettes[category] || palettes["Gaziantep"];
+  const safe = value => value.replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient></defs>
+    <rect width="1200" height="675" fill="url(#g)"/>
+    <circle cx="1010" cy="110" r="240" fill="#fff" opacity=".055"/><circle cx="1050" cy="560" r="310" fill="#fff" opacity=".045"/>
+    <path d="M0 520 Q260 420 500 520 T1200 500 V675 H0Z" fill="#071827" opacity=".28"/>
+    <text x="72" y="105" fill="#fff" opacity=".75" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="5">MEDYANTEP</text>
+    <rect x="72" y="145" width="8" height="58" rx="4" fill="#e52b45"/>
+    <text x="105" y="184" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="700">${safe(category.toLocaleUpperCase("tr"))}</text>
+    <foreignObject x="72" y="265" width="1050" height="245"><div xmlns="http://www.w3.org/1999/xhtml" style="color:#fff;font:700 48px/1.22 Arial,sans-serif;text-shadow:0 2px 8px #102030">${safe(title)}</div></foreignObject>
+    <text x="72" y="610" fill="#fff" opacity=".72" font-family="Arial,sans-serif" font-size="22">GAZİANTEP'İN HABER MERKEZİ</text>
+  </svg>`;
+  return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+}
 function dateText(value) {
   if (!value) return "Güncel";
   const date = new Date(value);
@@ -115,16 +143,17 @@ function makeCard(item) {
   const card = document.createElement("article");
   card.className = "news-card";
   const thumb = document.createElement("div");
-  thumb.className = "thumb" + (item.image_url ? "" : " no-image");
-  if (item.image_url) {
-    const img = document.createElement("img");
-    img.src = safeLink(item.image_url);
-    img.alt = item.title || "Haber görseli";
-    img.loading = "lazy";
-    img.referrerPolicy = "strict-origin-when-cross-origin";
-    img.onerror = () => { img.remove(); thumb.classList.add("no-image"); };
-    thumb.appendChild(img);
-  }
+  thumb.className = "thumb";
+  const img = document.createElement("img");
+  img.alt = item.title || "Haber görseli";
+  img.loading = "lazy";
+  img.onerror = () => {
+    if (img.dataset.fallbackApplied) return;
+    img.dataset.fallbackApplied = "1";
+    img.src = fallbackImage(item);
+  };
+  img.src = safeLink(item.image_url) || fallbackImage(item);
+  thumb.appendChild(img);
   const body = document.createElement("div");
   body.className = "card-body";
   const category = document.createElement("span");
@@ -208,14 +237,15 @@ function render() {
 function setHero(item) {
   if (!item) return;
   hero.replaceChildren();
-  if (safeLink(item.image_url)) {
-    const img = document.createElement("img");
-    img.src = safeLink(item.image_url);
-    img.alt = "";
-    img.referrerPolicy = "strict-origin-when-cross-origin";
-    img.onerror = () => img.remove();
-    hero.appendChild(img);
-  }
+  const heroImage = document.createElement("img");
+  heroImage.alt = "";
+  heroImage.onerror = () => {
+    if (heroImage.dataset.fallbackApplied) return;
+    heroImage.dataset.fallbackApplied = "1";
+    heroImage.src = fallbackImage(item);
+  };
+  heroImage.src = safeLink(item.image_url) || fallbackImage(item);
+  hero.appendChild(heroImage);
   const copy = document.createElement("div");
   copy.className = "hero-copy";
   const tag = document.createElement("span");
