@@ -25,6 +25,49 @@ def valid_image(url):
         pass
     return ""
 
+
+def get_page_image(link):
+    link = valid_image(link)
+    if not link:
+        return ""
+
+    try:
+        request = Request(
+            link,
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
+
+        with urlopen(request, timeout=8) as response:
+            page_url = response.geturl()
+            page = response.read(1500000).decode(
+                "utf-8", errors="replace"
+            )
+
+        tags = re.findall(r"<meta\b[^>]*>", page, re.I)
+
+        for tag in tags:
+            prop = re.search(
+                r"""(?:property|name)\s*=\s*["'](?:og:image|og:image:url|twitter:image)["']""",
+                tag, re.I
+            )
+            match = re.search(
+                r"""content\s*=\s*["']([^"']+)["']""",
+                tag, re.I
+            )
+
+            if prop and match:
+                image = valid_image(
+                    urljoin(page_url, unescape(match.group(1)))
+                )
+                if image:
+                    return image
+
+    except Exception as error:
+        print("Görsel alınamadı:", link, error)
+
+    return ""
+
+
 def get_image(entry):
     for key in ("media_content", "media_thumbnail"):
         for media in entry.get(key, []) or []:
@@ -39,16 +82,27 @@ def get_image(entry):
         if url:
             return url
 
-    html = entry.get("summary", "") or ""
-    match = re.search(
-        r'<img[^>]+src=["\']([^"\']+)["\']',
-        html,
-        re.I
-    )
-    if match:
-        return valid_image(match.group(1))
+    html_parts = [
+        entry.get("summary", "") or "",
+        entry.get("description", "") or ""
+    ]
 
-    return ""
+    for block in entry.get("content", []) or []:
+        html_parts.append(block.get("value", "") or "")
+
+    for html_text in html_parts:
+        match = re.search(
+            r"""<img[^>]+src=["']([^"']+)["']""",
+            html_text,
+            re.I
+        )
+        if match:
+            image = valid_image(match.group(1))
+            if image:
+                return image
+
+    return get_page_image(entry.get("link", ""))
+
 
 def get_category(title, default):
     title = title.lower()
