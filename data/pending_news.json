@@ -3747,5 +3747,41 @@
     "date": "Wed, 30 Dec 2026 19:33:55 GMT",
     "status": "pending",
     "collected_at": "2026-12-30T20:10:41.444521+00:00"
+  },
+  {
+    "id": "b76a50abb370b22f5372",
+    "title": "ASCE GYO'nun (ASGYO) Gaziantep'teki arsaları için değerleme raporu hazırlandı - Borsatek",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04UWdSRWhROUZhaTBHVV9NeXlqQldTdnpEUnhOSHZRZjA1ekRfS1k3U1RIanljdThGamd2ay1tNVJ0Z01uaGFFT05lNUNUNzFCMDRrUlJTOGZGSE5xYTlCdk1SU3ptUjJnMVJxLWpEbmgxV3c?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 13:10:41 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:32:22.314751+00:00"
+  },
+  {
+    "id": "ee1d526a650c29c535d1",
+    "title": "Gaziantep Valisi Tuncay Akkoyun Karkamış Belediyesini Ziyaret Etti - Tek Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzAxSUVVdlBiSlJGRVgyRzg5NXZWYkE2SXd3N3BwRC1kRGgyc0NaRTY5bVZSdERMbktSMzRBQ25OZjJGOXR6ZkNIclQ1T1ROQkNpRm52bEwxNV91cjhDeHFLTUJvVWlGQkZwTWtSejZEUGZUM3BUX0kzSzE4amxhNTIybm9ZRFVpVFl4Z2h6b2Y?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "Karkamış",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 20:14:31 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:32:22.317939+00:00"
+  },
+  {
+    "id": "afecade2651e6e2e6c51",
+    "title": "İletişim Başkanı Duran: \"Türkiye, uluslararası alanda yoğun bir yılı geride bıraktı\" - Manşet İzmir",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMzJYRDlvLXVKQlNwSGEwaFdsMWlaanZPaWJ3VmJIbmVpQVBCLWZ4M2tZcjQ2THhMYUZ5eXdRc3YtRHo3WHJiSHhhWVRsV01pVTlsRUFqV0plMFFuVkpUeVFSbm1ZTFRwWGZaWTVnbjZPUVY2QVQzd0pHN2d2LWQtRU5uYjNFcHcweDRiNXdQelgyRE1QRVJiUHdRcjY1NUhfdG9XaEo3QmdwdzU4NTdHal83ZzY0V2VP?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 13:58:20 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:32:23.288714+00:00"
   }
 ]
