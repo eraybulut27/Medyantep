@@ -1,28 +1,31 @@
-from urllib.parse import urljoin
+
+from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 from html import unescape
+from datetime import datetime, timezone, timedelta
 import json
 import os
 import hashlib
 import feedparser
 import re
-from datetime import datetime, timezone, timedelta
-from urllib.parse import urlparse
 
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 
 os.makedirs("data", exist_ok=True)
 
+
 def valid_image(url):
     if not url:
         return ""
+
     try:
-        p = urlparse(url)
-        if p.scheme in ("http", "https") and p.netloc:
+        parsed = urlparse(url)
+        if parsed.scheme in ("http", "https") and parsed.netloc:
             return url
     except Exception:
         pass
+
     return ""
 
 
@@ -50,6 +53,7 @@ def get_page_image(link):
                 r"""(?:property|name)\s*=\s*["'](?:og:image|og:image:url|twitter:image)["']""",
                 tag, re.I
             )
+
             match = re.search(
                 r"""content\s*=\s*["']([^"']+)["']""",
                 tag, re.I
@@ -59,11 +63,12 @@ def get_page_image(link):
                 image = valid_image(
                     urljoin(page_url, unescape(match.group(1)))
                 )
+
                 if image:
                     return image
 
     except Exception as error:
-        print("Görsel alınamadı:", link, error)
+        print("Görsel alınamadı:", error)
 
     return ""
 
@@ -71,16 +76,16 @@ def get_page_image(link):
 def get_image(entry):
     for key in ("media_content", "media_thumbnail"):
         for media in entry.get(key, []) or []:
-            url = valid_image(media.get("url"))
-            if url:
-                return url
+            image = valid_image(media.get("url"))
+            if image:
+                return image
 
     for enclosure in entry.get("enclosures", []) or []:
-        url = valid_image(
+        image = valid_image(
             enclosure.get("href") or enclosure.get("url")
         )
-        if url:
-            return url
+        if image:
+            return image
 
     html_parts = [
         entry.get("summary", "") or "",
@@ -93,17 +98,15 @@ def get_image(entry):
     for html_text in html_parts:
         match = re.search(
             r"""<img[^>]+src=["']([^"']+)["']""",
-            html_text,
-            re.I
+            html_text, re.I
         )
+
         if match:
             image = valid_image(match.group(1))
             if image:
                 return image
 
     return get_page_image(entry.get("link", ""))
-
-
 
 
 DISTRICTS = {
@@ -118,6 +121,7 @@ DISTRICTS = {
     "Karkamış": ["karkamış", "karkamis"]
 }
 
+
 def get_district(title, default=""):
     title = str(title or "").casefold()
 
@@ -127,92 +131,131 @@ def get_district(title, default=""):
 
     default = str(default or "").casefold()
 
-    for district, words in DISTRICTS.items():
+    for district in DISTRICTS:
         if default == district.casefold():
             return district
 
     return ""
 
+
 def get_category(title, default=""):
     title = str(title or "").casefold()
 
     rules = {
-        "Spor": ["spor", "futbol", "maç", "transfer",
-                 "gaziantep fk", "basketbol", "şampiyon"],
-        "Asayiş": ["kaza", "tutuklandı", "gözaltı",
-                   "operasyon", "yangın", "hırsızlık",
-                   "polis", "jandarma", "firari"],
-        "Siyaset": ["siyaset", "parti", "milletvekili",
-                    "belediye başkanı", "seçim", "istifa"],
-        "Ekonomi": ["ekonomi", "sanayi", "ticaret",
-                    "ihracat", "enflasyon", "yatırım"],
-        "Eğitim": ["eğitim", "okul", "üniversite",
-                   "öğrenci", "öğretmen", "sınav"],
-        "Kültür-Sanat": ["kültür", "sanat", "festival",
-                         "konser", "tiyatro", "müze"],
-        "Dünya": ["israil", "filistin", "ukrayna",
-                  "rusya", "abd", "avrupa"],
-        "Türkiye": ["tbmm", "cumhurbaşkanı",
-                    "bakanlık", "yargıtay"]
+        "Spor": [
+            "spor", "futbol", "maç", "transfer",
+            "gaziantep fk", "basketbol", "şampiyon"
+        ],
+        "Asayiş": [
+            "kaza", "tutuklandı", "gözaltı",
+            "operasyon", "yangın", "hırsızlık",
+            "polis", "jandarma", "firari"
+        ],
+        "Siyaset": [
+            "siyaset", "parti", "milletvekili",
+            "belediye başkanı", "seçim", "istifa"
+        ],
+        "Ekonomi": [
+            "ekonomi", "sanayi", "ticaret",
+            "ihracat", "enflasyon", "yatırım"
+        ],
+        "Eğitim": [
+            "eğitim", "okul", "üniversite",
+            "öğrenci", "öğretmen", "sınav"
+        ],
+        "Kültür-Sanat": [
+            "kültür", "sanat", "festival",
+            "konser", "tiyatro", "müze"
+        ],
+        "Dünya": [
+            "israil", "filistin", "ukrayna",
+            "rusya", "abd", "avrupa"
+        ],
+        "Türkiye": [
+            "tbmm", "cumhurbaşkanı",
+            "bakanlık", "yargıtay"
+        ]
     }
 
     for category, words in rules.items():
         if any(word in title for word in words):
             return category
 
-    if default in ["Gaziantep", "Asayiş", "Siyaset",
-                   "Ekonomi", "Spor", "Eğitim",
-                   "Kültür-Sanat", "Türkiye", "Dünya"]:
+    allowed = [
+        "Gaziantep", "Asayiş", "Siyaset",
+        "Ekonomi", "Spor", "Eğitim",
+        "Kültür-Sanat", "Türkiye", "Dünya"
+    ]
+
+    if default in allowed:
         return default
 
     return "Gaziantep"
 
-with open(CONFIG, "r", encoding="utf-8") as file:
-    config = json.load(file)
 
-feeds = config.get("beslemeler", [])
+def main():
 
+    with open(CONFIG, "r", encoding="utf-8") as file:
+        config = json.load(file)
 
-if os.path.exists(OUTPUT):
-    with open(OUTPUT, "r", encoding="utf-8") as file:
-        news = json.load(file)
-else:
-    news = []
+    feeds = config.get("beslemeler", [])
 
-known = {item["id"]: item for item in news if item.get("id")}
+    if os.path.exists(OUTPUT):
+        with open(OUTPUT, "r", encoding="utf-8") as file:
+            news = json.load(file)
+    else:
+        news = []
 
-# Mevcut haberleri yeni kategori sistemine göre düzenle
-for item in news:
-    item["category"] = get_category(
-        item.get("title", ""),
-        item.get("category", "Gaziantep")
-    )
-    item["district"] = get_district(
-        item.get("title", ""),
-        item.get("district", "")
-    )
-for source in feeds:
-    url = source.get("url", "")
+    known = {
+        item["id"]: item
+        for item in news
+        if item.get("id")
+    }
 
-    if not url:
-        continue
+    for item in news:
+        item["category"] = get_category(
+            item.get("title", ""),
+            item.get("category", "Gaziantep")
+        )
 
-    
+        item["district"] = get_district(
+            item.get("title", ""),
+            item.get("district", "")
+        )
+
+    for source in feeds:
+
+        url = source.get("url", "")
+
+        if not url:
+            continue
+
         try:
             feed = feedparser.parse(url)
 
             for entry in feed.entries:
+
                 link = entry.get("link", "")
                 title = entry.get("title", "")
 
                 if not link or not title:
                     continue
 
-                published = entry.get("published_parsed") or entry.get("updated_parsed")
+                published = (
+                    entry.get("published_parsed")
+                    or entry.get("updated_parsed")
+                )
 
                 if published:
-                    published_at = datetime(*published[:6], tzinfo=timezone.utc)
-                    if published_at < datetime.now(timezone.utc) - timedelta(days=7):
+                    published_at = datetime(
+                        *published[:6],
+                        tzinfo=timezone.utc
+                    )
+
+                    if published_at < (
+                        datetime.now(timezone.utc)
+                        - timedelta(days=7)
+                    ):
                         continue
 
                 news_id = hashlib.sha256(
@@ -220,13 +263,14 @@ for source in feeds:
                 ).hexdigest()[:16]
 
                 image = get_image(entry)
-                print("GÖRSEL:", title[:70], image or "BULUNAMADI")
+
                 category = get_category(
                     title,
                     source.get("category", "Gaziantep")
                 )
 
                 if news_id in known:
+
                     item = known[news_id]
 
                     if image and not item.get("image_url"):
@@ -240,6 +284,7 @@ for source in feeds:
                     "link": link,
                     "source": source.get("name", "RSS"),
                     "category": category,
+                    "district": get_district(title),
                     "image_url": image,
                     "date": entry.get("published", ""),
                     "status": "approved",
@@ -251,9 +296,26 @@ for source in feeds:
                 news.append(item)
                 known[news_id] = item
 
+                print("HABER:", title)
+                print("GÖRSEL:", image or "BULUNAMADI")
+
         except Exception as error:
             print("Kaynak okunamadı:", url, error)
-with open(OUTPUT, "w", encoding="utf-8") as file:
-    json.dump(news, file, ensure_ascii=False, indent=2)
+
+    with open(OUTPUT, "w", encoding="utf-8") as file:
+        json.dump(
+            news,
+            file,
+            ensure_ascii=False,
+            indent=2
+        )
+
+    print("Toplam haber:", len(news))
+    print("Haber toplama tamamlandı.")
+
+
+if __name__ == "__main__":
+    main()
+
 
 
