@@ -16,9 +16,10 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 20
-MAX_FALLBACK_LOOKUPS = 12
+MAX_FALLBACK_LOOKUPS = 4
 FEED_IMAGE_LOOKUP_LIMIT = 10
-USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
+USER_AGENT = "MedyantepBot/1.2 (news image lookup; contact: medyantep.com.tr)"
+_FALLBACK_RATE_LIMITED = False
 
 
 def clean(value):
@@ -311,8 +312,12 @@ def get_article_image(article_url):
     return ""
 
 
-def get_fallback_image(title, category="Gaziantep"):
-    """Find a relevant, reusable Public Domain/CC0 image on Wikimedia Commons."""
+def get_fallback_image(title, category="Gaziantep", used_images=None):
+    """Find a relevant, reusable Public Domain/CC0 image without reusing images."""
+    global _FALLBACK_RATE_LIMITED
+    if _FALLBACK_RATE_LIMITED:
+        return ""
+    used_images = used_images or set()
     category_terms = {
         "Gaziantep": "Gaziantep city Turkey", "Araban": "Araban Gaziantep Turkey",
         "Spor": "football soccer stadium", "Asayiş": "police emergency services Turkey",
@@ -327,14 +332,20 @@ def get_fallback_image(title, category="Gaziantep"):
     category_query = category_terms.get(category, "Turkey news")
     if category_query not in queries:
         queries.append(category_query)
+
     for search_text in queries:
-        params = ("action=query&generator=search&gsrnamespace=6&gsrlimit=10"
+        if _FALLBACK_RATE_LIMITED:
+            break
+        params = ("action=query&generator=search&gsrnamespace=6&gsrlimit=20"
                   "&gsrsearch=" + quote("filetype:bitmap " + search_text) +
                   "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1200&format=json")
         try:
-            raw, _ = fetch_url("https://commons.wikimedia.org/w/api.php?" + params, timeout=12, limit=1500000)
+            # Wikimedia rate limits burst traffic; space requests apart.
+            time.sleep(3)
+            raw, _ = fetch_url("https://commons.wikimedia.org/w/api.php?" + params, timeout=15, limit=2000000)
             payload = json.loads(raw.decode("utf-8", errors="replace"))
             pages = (payload.get("query") or {}).get("pages") or {}
+            candidates = []
             for page in pages.values():
                 page_title = str(page.get("title", "")).casefold()
                 if any(term in page_title for term in ("logo", "icon", "map", "flag", "coat of arms", "screenshot")):
@@ -346,14 +357,21 @@ def get_fallback_image(title, category="Gaziantep"):
                 metadata = info.get("extmetadata") or {}
                 license_name = clean((metadata.get("LicenseShortName") or {}).get("value", "")).casefold()
                 usage_terms = clean((metadata.get("UsageTerms") or {}).get("value", "")).casefold()
-                # Yalnızca atıf zorunluluğu olmayan Public Domain/CC0 görselleri kullan.
                 if not (license_name in ("cc0", "public domain", "pd", "pdm") or
                         "public domain" in usage_terms or "cc0" in usage_terms):
                     continue
                 image = usable_image_url(info.get("thumburl") or info.get("url"))
-                if image:
-                    print("ALTERNATIF GORSEL:", search_text, "|", page.get("title", ""))
-                    return image
+                if image and image not in used_images and image not in candidates:
+                    candidates.append(image)
+            if candidates:
+                print("ALTERNATIF GORSEL:", search_text, "|", len(candidates), "benzersiz uygun gorsel")
+                return candidates[0]
+        except HTTPError as error:
+            if error.code == 429:
+                _FALLBACK_RATE_LIMITED = True
+                print("Wikimedia istek siniri (429); bu calistirmada alternatif arama durduruldu.")
+                return ""
+            print("ALTERNATIF GORSEL ARAMASI HATASI:", str(error)[:160])
         except Exception as error:
             print("ALTERNATIF GORSEL ARAMASI HATASI:", str(error)[:160])
     return ""
@@ -529,7 +547,7 @@ def main():
                 # Kaynakta fotoğraf yoksa başlığa, ardından kategoriye uygun
                 # Public Domain/CC0 alternatif görsel bul.
                 if not image_url and fallback_lookups < MAX_FALLBACK_LOOKUPS:
-                    fallback = get_fallback_image(title, get_category(title, source.get("category", "Gaziantep")))
+                    fallback = get_fallback_image(title, get_category(title, source.get("category", "Gaziantep")), set(image_usage))
                     fallback_lookups += 1
                     if fallback and image_usage.get(fallback, 0) == 0:
                         image_url = fallback
@@ -606,7 +624,7 @@ def main():
                 pass
         image_url = get_article_image(item["link"])
         if not image_url:
-            image_url = get_fallback_image(item.get("title", ""), item.get("category", "Gaziantep"))
+            image_url = get_fallback_image(item.get("title", ""), item.get("category", "Gaziantep"), set(image_usage))
         image_lookups += 1
         item["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
         item["image_attempts"] = int(item.get("image_attempts") or 0) + 1
