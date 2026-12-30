@@ -1528,7 +1528,9 @@
     "date": "Wed, 30 Dec 2026 12:54:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:38.886986+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:39:48.763111+00:00",
+    "image_attempts": 1
   },
   {
     "id": "cd65afa1f651af9165ed",
@@ -1541,7 +1543,9 @@
     "date": "Wed, 30 Dec 2026 12:59:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:39.135657+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:39:51.048009+00:00",
+    "image_attempts": 1
   },
   {
     "id": "23bbd65774cefac0e59f",
@@ -1554,7 +1558,9 @@
     "date": "Wed, 30 Dec 2026 11:10:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:39.422776+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:39:53.339591+00:00",
+    "image_attempts": 1
   },
   {
     "id": "eb1c7d782f160e252349",
@@ -1567,7 +1573,9 @@
     "date": "Tue, 29 Dec 2026 12:37:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:39.677639+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:39:55.676265+00:00",
+    "image_attempts": 1
   },
   {
     "id": "64652fbfe114c6676867",
@@ -1697,7 +1705,9 @@
     "date": "Wed, 30 Dec 2026 07:25:10 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:43.116755+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T20:39:46.466413+00:00",
+    "image_attempts": 1
   },
   {
     "id": "d67e1d2d23a465244fff",
@@ -2490,7 +2500,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:00:00 GMT",
     "status": "pending",
-    "collected_at": "2026-12-30T19:20:51.258623+00:00"
+    "collected_at": "2026-12-30T19:20:51.258623+00:00",
+    "image_last_attempt": "2026-12-30T20:39:57.962477+00:00",
+    "image_attempts": 1
   },
   {
     "id": "4ca17670e6bd561336d8",
@@ -2610,7 +2622,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:58:06 GMT",
     "status": "pending",
-    "collected_at": "2026-12-30T19:53:10.004526+00:00"
+    "collected_at": "2026-12-30T19:53:10.004526+00:00",
+    "image_last_attempt": "2026-12-30T20:40:00.320607+00:00",
+    "image_attempts": 1
   },
   {
     "id": "7b1a60f4ff52f81b8b34",
@@ -2658,7 +2672,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:28:00 GMT",
     "status": "pending",
-    "collected_at": "2026-12-30T19:59:44.001924+00:00"
+    "collected_at": "2026-12-30T19:59:44.001924+00:00",
+    "image_last_attempt": "2026-12-30T20:39:44.141986+00:00",
+    "image_attempts": 1
   },
   {
     "id": "2916b83ec3bb5dad6bcd",
@@ -4267,5 +4283,17 @@
     "date": "Sun, 27 Dec 2026 22:00:00 +0300",
     "status": "pending",
     "collected_at": "2026-12-30T20:36:01.385417+00:00"
+  },
+  {
+    "id": "fa685eef853357418bbc",
+    "title": "'Sözlerim bağlamından koparıldı' dedi: Ahmet Türk o ifadelerine açıklık getirdi - Cumhuriyet",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1FPVWxfQ2lzZy1kck43Ry1ia3BXTG4wQllNUnZSaFlJeGFTX2FSZEQwWXI2dEI0X05aazhlM3ZyMXM5aUh4ck1NVGczTFB1UkNWMzNFNjhub2ljOWZjQmJIVjFBcG5FaGp0WjFGR3hjVEJieEgzOXJGeGJ2WkRzQUF3QUN1NHQzS1Q2Yk1nek9UN29Eb2o0VHh5SEtqa3FYRTl0Q1dkVXdHdHZjUnR1bVZGMmx4Sm5yamNGOWtHMA?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "date": "Tue, 29 Dec 2026 20:12:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:40:03.924248+00:00"
   }
 ]
