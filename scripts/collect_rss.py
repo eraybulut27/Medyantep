@@ -6,7 +6,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 from urllib.request import Request, urlopen
 
 import feedparser
@@ -48,7 +48,7 @@ def usable_image_url(value):
     path = urlparse(image).path.lower()
     # Google News RSS proxy images are often the same generic thumbnail
     # for unrelated stories; do not publish them as article photographs.
-    if host in ("news.google.com", "lh3.googleusercontent.com", "googleusercontent.com"):
+    if host == "news.google.com":
         return ""
     if any(word in path for word in ("/logo", "/avatar", "/icon", "/sprite", "placeholder", "default-image")):
         return ""
