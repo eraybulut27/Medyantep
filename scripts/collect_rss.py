@@ -15,7 +15,7 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
-MAX_IMAGE_LOOKUPS = 20
+MAX_IMAGE_LOOKUPS = 40
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
@@ -349,10 +349,16 @@ def main():
                         and image_lookups < MAX_IMAGE_LOOKUPS and retry_allowed):
                     image_url = get_article_image(link)
                     image_lookups += 1
+                    attempt_time = datetime.now(timezone.utc).isoformat()
                     if old:
-                        old["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
+                        old["image_last_attempt"] = attempt_time
                         old["image_attempts"] = int(old.get("image_attempts") or 0) + 1
                         updated += 1
+                    else:
+                        # Yeni haberlerde de başarısız denemeyi kaydet;
+                        # böylece aynı haber her 30 dakikada yeniden denenmez.
+                        entry["_medyantep_image_last_attempt"] = attempt_time
+                        entry["_medyantep_image_attempts"] = 1
                     time.sleep(1.0)
 
                 # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
@@ -408,6 +414,33 @@ def main():
             )):
                 failed_dns_hosts.add(host)
             print("RSS KAYNAGI HATASI:", name, "|", str(error)[:220])
+
+    # RSS akışlarında artık görünmeyen eski haberlerin görsellerini de
+    # bağımsız olarak tamamla. Önce en uzun süredir denenmemiş kayıtlar işlenir.
+    backfill_candidates = sorted(
+        (item for item in news if not item.get("image_url") and item.get("link")),
+        key=lambda item: str(item.get("image_last_attempt") or "")
+    )
+    for item in backfill_candidates:
+        if image_lookups >= MAX_IMAGE_LOOKUPS:
+            break
+        last_attempt = str(item.get("image_last_attempt") or "")
+        if last_attempt:
+            try:
+                attempted_at = datetime.fromisoformat(last_attempt.replace("Z", "+00:00"))
+                if datetime.now(timezone.utc) - attempted_at < timedelta(hours=6):
+                    continue
+            except ValueError:
+                pass
+        image_url = get_article_image(item["link"])
+        image_lookups += 1
+        item["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
+        item["image_attempts"] = int(item.get("image_attempts") or 0) + 1
+        if image_url and image_usage.get(image_url, 0) == 0:
+            item["image_url"] = image_url
+            image_usage[image_url] = 1
+            updated += 1
+        time.sleep(1.0)
 
     if successful_feeds == 0:
         raise RuntimeError("Hicbir RSS kaynagi okunamadi. Mevcut haber dosyasi korunuyor.")
