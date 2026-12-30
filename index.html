@@ -314,7 +314,17 @@ async function loadNews() {
     if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
     allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
     setHero(allNews[0]);
-    document.getElementById("ticker").textContent = allNews[0]?.title || "Gaziantep ve ilçelerinden gelişmeler Medyantep'te.";
+    function updateBreakingTicker(){
+ const track=document.getElementById("tickerTrack");
+ if(!track)return;
+ const headlines=allNews.slice(0,12).map(item=>String(item.title||"Medyantep'ten güncel haberler"));
+ if(!headlines.length)headlines.push("Gaziantep ve ilçelerinden gelişmeler Medyantep'te.");
+ track.replaceChildren();
+ for(let repeat=0;repeat<2;repeat++){
+  for(const headline of headlines){const item=document.createElement("span");item.textContent=headline;track.appendChild(item);}
+ }
+}
+updateBreakingTicker();
     render();
   } catch (error) {
     grid.innerHTML = "";
