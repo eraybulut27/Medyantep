@@ -26,6 +26,44 @@ def clean(value):
     return re.sub(r"\s+", " ", value).strip()
 
 
+def title_words(value):
+    title = clean(value).lower().replace("’", "'").replace("‘", "'")
+    title = re.sub(r"\\s[-|–]\\s[^-|–]+$", "", title)
+    words = re.sub(r"[^a-z0-9çğıöşü]+", " ", title).split()
+    ignored = {"gaziantep", "gaziantepte", "gaziantep'te", "son", "dakika", "haber", "haberi", "haberleri"}
+    return {word for word in words if len(word) > 2 and word not in ignored}
+
+
+def title_similarity(first, second):
+    a = title_words(first)
+    b = title_words(second)
+    union = a | b
+    return len(a & b) / len(union) if union else 0.0
+
+
+def deduplicate_news(items):
+    # En yeni kaydi koru; ayni kaynaktaki yakin basliklari ve farkli
+    # kaynaklardaki neredeyse ayni basliklari tek habere indir.
+    ordered = sorted(
+        items,
+        key=lambda item: str(item.get("date") or item.get("collected_at") or ""),
+        reverse=True
+    )
+    unique = []
+    for item in ordered:
+        source = clean(item.get("source")).casefold()
+        duplicate = False
+        for existing in unique:
+            same_source = source == clean(existing.get("source")).casefold()
+            threshold = 0.40 if same_source else 0.88
+            if title_similarity(item.get("title"), existing.get("title")) >= threshold:
+                duplicate = True
+                break
+        if not duplicate:
+            unique.append(item)
+    return unique
+
+
 def valid_url(value):
     try:
         parsed = urlparse(str(value or "").strip())
@@ -454,6 +492,10 @@ def main():
 
     if successful_feeds == 0:
         raise RuntimeError("Hicbir RSS kaynagi okunamadi. Mevcut haber dosyasi korunuyor.")
+
+    before_deduplication = len(news)
+    news = deduplicate_news(news)
+    print("Tekrarlanan haber temizligi:", before_deduplication - len(news))
 
     temp_path = OUTPUT + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as file:
