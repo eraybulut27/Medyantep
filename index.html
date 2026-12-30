@@ -31,6 +31,23 @@ main{padding:22px 0 40px}.hero{display:grid;grid-template-columns:2fr 1fr;gap:16
 footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding:32px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row p{font-size:12px;color:#c3ccda;line-height:1.7}.footer-nav{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#dce3ed}.copyright{border-top:1px solid #ffffff20;padding-top:15px;margin-top:20px;color:#aeb9c9;font-size:11px}
 @media(max-width:760px){.top{align-items:flex-start;flex-direction:column;padding:16px 0;gap:12px}.logo{font-size:29px}.search{width:100%}.hero{grid-template-columns:1fr}.hero-main{min-height:270px;padding:20px}.side{grid-template-columns:1fr 1fr}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.thumb{height:135px}.card-body{padding:11px}.news-card h3{font-size:13px}.section-head h2{font-size:17px}}
 @media(max-width:420px){.side{grid-template-columns:1fr}.news-grid{grid-template-columns:1fr 1fr}.thumb{height:115px}.news-card h3{font-size:12px}.meta{font-size:10px}}
+
+.livebar{background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 8px #10243a08}
+.livebar-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px;padding:10px 0}
+.market-wrap{min-width:0;overflow:hidden}.market-label{font-size:10px;font-weight:900;color:var(--red);letter-spacing:.7px;margin-bottom:5px}
+.market-tape{display:flex;gap:22px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;font-size:12px;font-weight:700}
+.market-tape::-webkit-scrollbar{display:none}.market-item{display:inline-flex;gap:6px;align-items:center;color:var(--ink)}
+.weather-box{display:flex;align-items:center;gap:10px;border-left:1px solid var(--line);padding-left:16px;min-width:185px}
+.weather-icon{font-size:25px}.weather-city{font-size:10px;color:var(--muted);font-weight:700}.weather-temp{font-size:19px;font-weight:900;color:var(--navy)}.weather-desc{font-size:10px;color:var(--muted);white-space:pre-line}
+.ad-slot{display:flex;align-items:center;justify-content:center;position:relative;background:#fff;border:1px dashed #cbd3df;border-radius:8px;color:#8993a2;min-height:92px;margin:18px auto;text-align:center;overflow:hidden}
+.ad-slot small{position:absolute;top:5px;right:8px;font-size:9px;letter-spacing:.5px;color:#a0a8b4}.ad-slot strong{font-size:12px;font-weight:600}
+.ad-top{max-width:970px;min-height:90px}.ad-mid{max-width:970px;min-height:110px;margin:24px auto}
+.ticker-track{display:inline-flex;gap:34px;min-width:max-content;animation:newsTicker 42s linear infinite}
+.breaking .wrap{overflow:hidden;white-space:nowrap}.breaking:hover .ticker-track{animation-play-state:paused}
+.ticker-track span:before{content:"●";font-size:8px;color:#ffe2a4;margin-right:9px}
+@keyframes newsTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:760px){.livebar-inner{grid-template-columns:1fr;gap:8px}.weather-box{border-left:0;border-top:1px solid var(--line);padding:8px 0 0;min-width:0}.market-tape{gap:16px}.ad-top{min-height:70px;margin:12px auto}.ad-mid{min-height:80px}}
+
 </style>
 </head>
 <body>
@@ -55,8 +72,12 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
     <a href="#haberler" data-category="Gündem">Gündem</a>
   </div></nav>
 </header>
-<div class="breaking"><div class="wrap"><b>SON HABERLER</b><span id="ticker">Gaziantep ve ilçelerinden gelişmeler Medyantep'te.</span></div></div>
-<main class="wrap">
+<div class="breaking"><div class="wrap"><b>SON DAKİKA</b><span class="ticker-track" id="tickerTrack"><span id="ticker">Gaziantep ve ilçelerinden gelişmeler Medyantep'te.</span></span></div></div>
+<section class="livebar" aria-label="Canlı piyasa ve hava durumu"><div class="wrap livebar-inner">
+<div class="market-wrap"><div class="market-label">PİYASALAR · GÜNCEL VERİ</div><div class="market-tape" id="marketTape"><span class="market-item">Piyasa verileri yükleniyor…</span></div></div>
+<div class="weather-box" aria-live="polite"><span class="weather-icon" id="weatherIcon">🌤️</span><div><div class="weather-city">GAZİANTEP HAVA DURUMU</div><div class="weather-temp" id="weatherTemp">--°</div><div class="weather-desc" id="weatherDesc">Veri bekleniyor</div></div><div class="weather-desc" id="weatherExtra"></div></div>
+</div></section>
+<main class="wrap"><div class="ad-slot ad-top" aria-label="Üst reklam alanı"><small>REKLAM</small><strong>970 × 90 · Reklam alanı</strong></div>
   <section class="hero" aria-label="Öne çıkan haber">
     <article class="hero-main" id="heroCard"><div class="hero-copy"><span class="hero-kicker">MEDYANTEP</span><h1>Gaziantep'in haber gündemi</h1><p>Şehrin ve ilçelerinin nabzını tutuyoruz.</p></div></article>
     <div class="side">
@@ -64,6 +85,7 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
       <article class="side-card"><span class="category">MEDYANTEP</span><h2>Doğru kaynak, açık haber</h2><p>Haberlerin kaynağını görüntüleyin; gelişmeleri kaynağından takip edin.</p></article>
     </div>
   </section>
+  <div class="ad-slot ad-mid" aria-label="Haberler üstü reklam alanı"><small>REKLAM</small><strong>Haberler arası reklam alanı · 970 × 110</strong></div>
   <section id="haberler">
     <div class="section-head"><h2>SON HABERLER</h2><small id="resultCount">Haberler yükleniyor…</small></div>
     <div class="category-bar" id="categoryBar">
@@ -304,6 +326,31 @@ async function loadNews() {
   }
 }
 document.getElementById("year").textContent = new Date().getFullYear();
+
+async function loadGaziantepWeather() {
+ const temp=document.getElementById("weatherTemp"),desc=document.getElementById("weatherDesc"),extra=document.getElementById("weatherExtra"),icon=document.getElementById("weatherIcon");
+ try {
+  const url="https://api.open-meteo.com/v1/forecast?latitude=37.0662&longitude=37.3833&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Europe%2FIstanbul";
+  const response=await fetch(url,{cache:"no-store"}); if(!response.ok) throw new Error("weather");
+  const c=(await response.json()).current;
+  const labels={0:["Açık","☀️"],1:["Az bulutlu","🌤️"],2:["Parçalı bulutlu","⛅"],3:["Kapalı","☁️"],45:["Sisli","🌫️"],48:["Sisli","🌫️"],51:["Hafif çisenti","🌦️"],53:["Çisenti","🌦️"],55:["Yoğun çisenti","🌧️"],61:["Hafif yağmur","🌧️"],63:["Yağmurlu","🌧️"],65:["Kuvvetli yağmur","🌧️"],71:["Hafif kar","🌨️"],73:["Kar yağışlı","🌨️"],75:["Yoğun kar","❄️"],80:["Sağanak","🌧️"],81:["Sağanak","🌧️"],82:["Kuvvetli sağanak","⛈️"],95:["Gök gürültülü","⛈️"]};
+  const state=labels[c.weather_code]||["Değişken","🌤️"];
+  temp.textContent=Math.round(c.temperature_2m)+"°C";
+  desc.textContent=state[0]+" · Hissedilen "+Math.round(c.apparent_temperature)+"°";
+  extra.textContent="Nem %"+Math.round(c.relative_humidity_2m)+"\nRüzgâr "+Math.round(c.wind_speed_10m)+" km/s";
+  icon.textContent=state[1];
+ } catch(e){desc.textContent="Hava durumu geçici olarak alınamıyor";}
+}
+function loadMarketTape(){
+ const tape=document.getElementById("marketTape");
+ const config={symbols:[{proName:"BIST:XU100",title:"BIST 100"},{proName:"FX_IDC:USDTRY",title:"Dolar/TL"},{proName:"FX_IDC:EURTRY",title:"Euro/TL"},{proName:"TVC:GOLD",title:"Altın"},{proName:"TVC:SILVER",title:"Gümüş"}],showSymbolLogo:true,colorTheme:"light",isTransparent:true,displayMode:"adaptive",locale:"tr"};
+ const frame=document.createElement("iframe");frame.title="Canlı piyasa göstergeleri";frame.loading="lazy";frame.referrerPolicy="origin";frame.style.cssText="width:100%;height:48px;border:0;min-width:300px";
+ frame.src="https://www.tradingview-widget.com/embed-widget/ticker-tape/?locale=tr#"+encodeURIComponent(JSON.stringify(config));tape.replaceChildren(frame);
+}
+
+loadGaziantepWeather();
+setInterval(loadGaziantepWeather,900000);
+loadMarketTape();
 document.getElementById("categoryBar").addEventListener("click", event => {
   const button = event.target.closest("button[data-filter]");
   if (!button) return;
