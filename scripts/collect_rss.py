@@ -393,6 +393,8 @@ def main():
                     "category": get_category(title, source.get("category", "Gaziantep")),
                     "district": get_district(title, source.get("district", "")),
                     "image_url": image_url,
+                    "image_last_attempt": entry.get("_medyantep_image_last_attempt", ""),
+                    "image_attempts": entry.get("_medyantep_image_attempts", 0),
                     "date": entry.get("published") or entry.get("updated") or "",
                     "status": "approved",
                     "collected_at": datetime.now(timezone.utc).isoformat()
