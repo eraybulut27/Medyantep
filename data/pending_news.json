@@ -3699,5 +3699,41 @@
     "date": "Mon, 21 Dec 2026 02:00:00 GMT",
     "status": "pending",
     "collected_at": "2026-12-30T20:01:25.814967+00:00"
+  },
+  {
+    "id": "c31e2848624589582ff0",
+    "title": "Gaziantep FK'da bir yıldız daha ayrılıyor - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT240cS1QODlweUdwQUU2OU4xbHdjdUQ4M1ZsNDZwUXc3aVF0UFhVdHl2NFBBVnlJZE9FMHc1Qy1temJTMkVuZHJJY29PQTJ4Vk5YSkVva2xndXJSTDBMdmx5eDF4NU01OFhScDJpVWdkM1Q3djY1aGRvQWpjZlV6SlJaVEhTTUlnNmNTRzM2T0s?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 19:05:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:07:49.080511+00:00"
+  },
+  {
+    "id": "4ce5f00a02b54d005003",
+    "title": "Gaziantep Büyükşehir Belediyesi Spor Kulübü yüzmede kupa kazandı - Afyon Star Haber",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUW4wTm95STBPdlhNeUduTVFEYnpWT2FEMVkwdjBXOVlxNnI2T1l2eVBWY1g5aEMtV0d6VkdGUUk4U3dZTnBCVVIyQjVwT1ltaTdMSE5QWmdWUTRJRjJ6ZmhnOXg1MG9KRmx4WUZHZFBiRkIyM1A5ZmthT1BUcmFxcnFaYTFXdnI5MFRSZ2JBQTNGNVVad1JNVTJCbWtRbHpQSm1RR2tB?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 09:55:02 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:07:51.268222+00:00"
+  },
+  {
+    "id": "f3fb5787384cad721575",
+    "title": "Müsavat Dervişoğlu: \"Anayasa'da bir vesayet varsa, bu darbe vesayeti olduğu kadar aynı zamanda Recep Tayyip Erdoğan vesayetidir\" - Anka Haber",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUhFX3BoVjdlMzlDa1k4YzZVRDluZDVPSUFmOGdMdk8wdGRHOTdkS21LMEY0cFBKemFMMzNlQjFmaWdQaWpuUnZGTzFfODRqLU1zNDNEaWNlZGdCMGZxQXp5TThsU3NCcUg0aU40TUYxQWlOV01KUzQtc2xkYlF5MTJHRm1sanVwbEQzNURDVmZpQXpYZlRkeUhVcVBmMTc0MG1nenhDM2s5anFPYUdkXy10X2lxN3J4cTlfZVR1SmRYTkN0M3hSbmxrYzd1cWlTaGtDQk9sZXhobW9LSmd5TE9XcHRxUHZtOGNkcW5JOW4tNDQ?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "date": "Wed, 30 Dec 2026 13:19:04 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-30T20:07:54.900601+00:00"
   }
 ]
