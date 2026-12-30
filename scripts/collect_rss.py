@@ -15,7 +15,7 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
-MAX_IMAGE_LOOKUPS = 8
+MAX_IMAGE_LOOKUPS = 20
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
 
@@ -178,7 +178,7 @@ def get_article_image(article_url):
     # Retry once after a longer pause and identify the request as a browser.
     for attempt in range(2):
         try:
-            raw, final_url = fetch_url(article_url, timeout=10, limit=1_500_000)
+            raw, final_url = fetch_url(article_url, timeout=15, limit=2_000_000)
             parser = ImageMetadataParser()
             parser.feed(raw.decode("utf-8", errors="replace"))
             for candidate in parser.images:
@@ -341,7 +341,7 @@ def main():
                 if last_attempt:
                     try:
                         attempted_at = datetime.fromisoformat(last_attempt.replace("Z", "+00:00"))
-                        retry_allowed = datetime.now(timezone.utc) - attempted_at >= timedelta(hours=24)
+                        retry_allowed = datetime.now(timezone.utc) - attempted_at >= timedelta(hours=6)
                     except ValueError:
                         retry_allowed = True
 
@@ -353,7 +353,7 @@ def main():
                         old["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
                         old["image_attempts"] = int(old.get("image_attempts") or 0) + 1
                         updated += 1
-                    time.sleep(2.0)
+                    time.sleep(1.0)
 
                 # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
                 if image_url and image_usage.get(image_url, 0) > 0:
