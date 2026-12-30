@@ -249,7 +249,7 @@ def main():
                     "district": get_district(title, source.get("district", "")),
                     "image_url": image_url,
                     "date": entry.get("published") or entry.get("updated") or "",
-                    "status": "approved",
+                    "status": "pending",
                     "collected_at": datetime.now(timezone.utc).isoformat()
                 }
                 news.append(item)
