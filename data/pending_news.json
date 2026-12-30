@@ -51,7 +51,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 11:37:50 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:45.416979+00:00"
+    "collected_at": "2026-12-30T03:35:45.416979+00:00",
+    "image_last_attempt": "2026-12-30T21:08:36.407800+00:00",
+    "image_attempts": 1
   },
   {
     "id": "70d3fd44d21ace4847b0",
@@ -63,7 +65,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 10:58:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:45.826004+00:00"
+    "collected_at": "2026-12-30T03:35:45.826004+00:00",
+    "image_last_attempt": "2026-12-30T21:08:37.558158+00:00",
+    "image_attempts": 1
   },
   {
     "id": "f1df58672118fff245bb",
@@ -75,7 +79,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 12:04:53 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:46.279529+00:00"
+    "collected_at": "2026-12-30T03:35:46.279529+00:00",
+    "image_last_attempt": "2026-12-30T21:08:38.728685+00:00",
+    "image_attempts": 1
   },
   {
     "id": "51b71926c8a92d49d5b9",
@@ -87,7 +93,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 18:53:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:46.705190+00:00"
+    "collected_at": "2026-12-30T03:35:46.705190+00:00",
+    "image_last_attempt": "2026-12-30T21:08:39.877247+00:00",
+    "image_attempts": 1
   },
   {
     "id": "16efd3363cdc6d6a9313",
@@ -99,7 +107,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 23:19:21 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.126487+00:00"
+    "collected_at": "2026-12-30T03:35:47.126487+00:00",
+    "image_last_attempt": "2026-12-30T21:08:41.068772+00:00",
+    "image_attempts": 1
   },
   {
     "id": "ae7c9b5ed2794b440f95",
@@ -111,7 +121,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 18:53:40 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.126620+00:00"
+    "collected_at": "2026-12-30T03:35:47.126620+00:00",
+    "image_last_attempt": "2026-12-30T21:08:42.216655+00:00",
+    "image_attempts": 1
   },
   {
     "id": "8c060098cae9c0336115",
@@ -124,7 +136,9 @@
     "date": "Tue, 29 Dec 2026 12:46:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.126720+00:00",
-    "updated_at": "2026-12-30T18:36:43.957516+00:00"
+    "updated_at": "2026-12-30T18:36:43.957516+00:00",
+    "image_last_attempt": "2026-12-30T21:07:37.737922+00:00",
+    "image_attempts": 1
   },
   {
     "id": "23b35602c81c2c97d960",
@@ -166,7 +180,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 12:21:24 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.126952+00:00"
+    "collected_at": "2026-12-30T03:35:47.126952+00:00",
+    "image_last_attempt": "2026-12-30T21:08:43.396935+00:00",
+    "image_attempts": 1
   },
   {
     "id": "0c04028f207820dce402",
@@ -178,7 +194,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 12:21:24 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127032+00:00"
+    "collected_at": "2026-12-30T03:35:47.127032+00:00",
+    "image_last_attempt": "2026-12-30T21:08:44.542925+00:00",
+    "image_attempts": 1
   },
   {
     "id": "99c1c932be525f9e96c8",
@@ -190,7 +208,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 12:56:55 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127116+00:00"
+    "collected_at": "2026-12-30T03:35:47.127116+00:00",
+    "image_last_attempt": "2026-12-30T21:08:45.703563+00:00",
+    "image_attempts": 1
   },
   {
     "id": "6ec2a8f60cb92da74a67",
@@ -202,7 +222,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 04:41:47 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127178+00:00"
+    "collected_at": "2026-12-30T03:35:47.127178+00:00",
+    "image_last_attempt": "2026-12-30T21:07:55.083434+00:00",
+    "image_attempts": 1
   },
   {
     "id": "5ce19b75872f76349231",
@@ -214,7 +236,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 12:48:10 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127242+00:00"
+    "collected_at": "2026-12-30T03:35:47.127242+00:00",
+    "image_last_attempt": "2026-12-30T21:08:46.850545+00:00",
+    "image_attempts": 1
   },
   {
     "id": "883714224489d00da9b6",
@@ -226,7 +250,9 @@
     "image_url": "",
     "date": "Sun, 27 Dec 2026 11:28:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127288+00:00"
+    "collected_at": "2026-12-30T03:35:47.127288+00:00",
+    "image_last_attempt": "2026-12-30T21:08:48.012228+00:00",
+    "image_attempts": 1
   },
   {
     "id": "4fe68430edb344ae6d6c",
@@ -238,7 +264,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 03:14:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127373+00:00"
+    "collected_at": "2026-12-30T03:35:47.127373+00:00",
+    "image_last_attempt": "2026-12-30T21:08:49.167108+00:00",
+    "image_attempts": 1
   },
   {
     "id": "a98fbb34101c4afce160",
@@ -251,7 +279,9 @@
     "date": "Mon, 28 Dec 2026 12:47:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127445+00:00",
-    "updated_at": "2026-12-30T18:36:42.853751+00:00"
+    "updated_at": "2026-12-30T18:36:42.853751+00:00",
+    "image_last_attempt": "2026-12-30T21:07:41.213076+00:00",
+    "image_attempts": 1
   },
   {
     "id": "0f3951d9ee1280f237ba",
@@ -263,7 +293,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 11:09:56 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127501+00:00"
+    "collected_at": "2026-12-30T03:35:47.127501+00:00",
+    "image_last_attempt": "2026-12-30T21:08:50.334257+00:00",
+    "image_attempts": 1
   },
   {
     "id": "940e611d7cbf35ba9993",
@@ -275,7 +307,9 @@
     "image_url": "",
     "date": "Sun, 27 Dec 2026 04:33:28 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127557+00:00"
+    "collected_at": "2026-12-30T03:35:47.127557+00:00",
+    "image_last_attempt": "2026-12-30T21:08:51.500080+00:00",
+    "image_attempts": 1
   },
   {
     "id": "b312d8430200250dc08d",
@@ -287,7 +321,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:03:54 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127598+00:00"
+    "collected_at": "2026-12-30T03:35:47.127598+00:00",
+    "image_last_attempt": "2026-12-30T21:08:52.681212+00:00",
+    "image_attempts": 1
   },
   {
     "id": "867a73dd552423d0f462",
@@ -300,7 +336,9 @@
     "date": "Sun, 27 Dec 2026 10:53:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127642+00:00",
-    "updated_at": "2026-12-30T18:36:44.634485+00:00"
+    "updated_at": "2026-12-30T18:36:44.634485+00:00",
+    "image_last_attempt": "2026-12-30T21:08:53.822537+00:00",
+    "image_attempts": 1
   },
   {
     "id": "b636a84b5dbde7953c39",
@@ -313,7 +351,9 @@
     "date": "Tue, 29 Dec 2026 14:35:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127692+00:00",
-    "updated_at": "2026-12-30T18:36:43.636651+00:00"
+    "updated_at": "2026-12-30T18:36:43.636651+00:00",
+    "image_last_attempt": "2026-12-30T21:08:55.019381+00:00",
+    "image_attempts": 1
   },
   {
     "id": "f8314f22829b2b17540f",
@@ -326,7 +366,9 @@
     "date": "Tue, 29 Dec 2026 15:45:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127741+00:00",
-    "updated_at": "2026-12-30T18:36:44.364329+00:00"
+    "updated_at": "2026-12-30T18:36:44.364329+00:00",
+    "image_last_attempt": "2026-12-30T21:08:56.186390+00:00",
+    "image_attempts": 1
   },
   {
     "id": "44610da153dc0a272c12",
@@ -339,7 +381,9 @@
     "date": "Tue, 29 Dec 2026 17:21:10 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127788+00:00",
-    "updated_at": "2026-12-30T18:36:44.897335+00:00"
+    "updated_at": "2026-12-30T18:36:44.897335+00:00",
+    "image_last_attempt": "2026-12-30T21:07:57.403832+00:00",
+    "image_attempts": 1
   },
   {
     "id": "0534e836d7195c6579ec",
@@ -351,7 +395,9 @@
     "image_url": "",
     "date": "Sun, 27 Dec 2026 14:33:09 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127835+00:00"
+    "collected_at": "2026-12-30T03:35:47.127835+00:00",
+    "image_last_attempt": "2026-12-30T21:08:57.349733+00:00",
+    "image_attempts": 1
   },
   {
     "id": "bb068b1535af181620da",
@@ -363,7 +409,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 11:37:50 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.127883+00:00"
+    "collected_at": "2026-12-30T03:35:47.127883+00:00",
+    "image_last_attempt": "2026-12-30T21:08:59.536523+00:00",
+    "image_attempts": 1
   },
   {
     "id": "fb0f4c8c6cf06fc1a937",
@@ -645,7 +693,9 @@
     "image_url": "",
     "date": "Sun, 27 Dec 2026 10:55:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.129002+00:00"
+    "collected_at": "2026-12-30T03:35:47.129002+00:00",
+    "image_last_attempt": "2026-12-30T21:07:45.818665+00:00",
+    "image_attempts": 1
   },
   {
     "id": "b711bfb2bd835499b2fb",
@@ -1592,7 +1642,9 @@
     "date": "Wed, 30 Dec 2026 14:29:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:39.934736+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:51.621086+00:00",
+    "image_attempts": 1
   },
   {
     "id": "cf4dfbed4b1d67ec0634",
@@ -1605,7 +1657,9 @@
     "date": "Wed, 30 Dec 2026 11:06:42 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:40.252541+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:52.778978+00:00",
+    "image_attempts": 1
   },
   {
     "id": "045c3e3e1ba86ef427eb",
@@ -1704,7 +1758,9 @@
     "date": "Mon, 28 Dec 2026 06:24:07 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:42.305006+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:40.067290+00:00",
+    "image_attempts": 1
   },
   {
     "id": "75831f8e9e3b91399607",
@@ -1732,7 +1788,9 @@
     "date": "Wed, 30 Dec 2026 09:20:21 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:43.380783+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:44.672842+00:00",
+    "image_attempts": 1
   },
   {
     "id": "6b8de2dda9ef0866a7ee",
@@ -1745,7 +1803,9 @@
     "date": "Wed, 30 Dec 2026 10:11:01 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.155525+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:46.970103+00:00",
+    "image_attempts": 1
   },
   {
     "id": "78df59e24482438fb43f",
@@ -1758,7 +1818,9 @@
     "date": "Wed, 30 Dec 2026 12:28:03 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.428977+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:49.286504+00:00",
+    "image_attempts": 1
   },
   {
     "id": "ec4522247f7b6e951e51",
@@ -1784,7 +1846,9 @@
     "date": "Wed, 30 Dec 2026 11:49:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.727240+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:50.453691+00:00",
+    "image_attempts": 1
   },
   {
     "id": "d5de0ec93835fd3bf76c",
@@ -1812,7 +1876,9 @@
     "date": "Wed, 30 Dec 2026 08:54:48 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.727534+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:07:53.925454+00:00",
+    "image_attempts": 1
   },
   {
     "id": "c2377772a7f2d1e8c746",
@@ -2536,7 +2602,9 @@
     "status": "approved",
     "collected_at": "2026-12-30T19:20:52.443472+00:00",
     "moderated_at": "2026-12-30T20:53:57.486Z",
-    "moderation_note": "Otomatik yayın ayarı"
+    "moderation_note": "Otomatik yayın ayarı",
+    "image_last_attempt": "2026-12-30T21:07:56.253542+00:00",
+    "image_attempts": 1
   },
   {
     "id": "4824d58e66e13b9393fd",
@@ -2620,7 +2688,9 @@
     "status": "approved",
     "collected_at": "2026-12-30T19:29:06.014678+00:00",
     "moderated_at": "2026-12-30T20:53:57.486Z",
-    "moderation_note": "Otomatik yayın ayarı"
+    "moderation_note": "Otomatik yayın ayarı",
+    "image_last_attempt": "2026-12-30T21:07:38.891992+00:00",
+    "image_attempts": 1
   },
   {
     "id": "d37b1169ad856a152327",
@@ -2634,7 +2704,9 @@
     "status": "approved",
     "collected_at": "2026-12-30T19:29:06.996288+00:00",
     "moderated_at": "2026-12-30T20:53:57.486Z",
-    "moderation_note": "Otomatik yayın ayarı"
+    "moderation_note": "Otomatik yayın ayarı",
+    "image_last_attempt": "2026-12-30T21:07:42.369209+00:00",
+    "image_attempts": 1
   },
   {
     "id": "1bb76d542d0b4128d077",
@@ -2648,7 +2720,9 @@
     "status": "approved",
     "collected_at": "2026-12-30T19:29:07.237805+00:00",
     "moderated_at": "2026-12-30T20:53:57.486Z",
-    "moderation_note": "Otomatik yayın ayarı"
+    "moderation_note": "Otomatik yayın ayarı",
+    "image_last_attempt": "2026-12-30T21:07:43.522948+00:00",
+    "image_attempts": 1
   },
   {
     "id": "b5fe6039efedd7f015e2",
@@ -2678,7 +2752,9 @@
     "status": "approved",
     "collected_at": "2026-12-30T19:53:16.781731+00:00",
     "moderated_at": "2026-12-30T20:53:57.486Z",
-    "moderation_note": "Otomatik yayın ayarı"
+    "moderation_note": "Otomatik yayın ayarı",
+    "image_last_attempt": "2026-12-30T21:07:48.135897+00:00",
+    "image_attempts": 1
   },
   {
     "id": "06fb8484f18f9d5e1261",
@@ -4641,5 +4717,89 @@
     "collected_at": "2026-12-30T20:49:02.145840+00:00",
     "moderated_at": "2026-12-30T20:53:57.487Z",
     "moderation_note": "Otomatik yayın ayarı"
+  },
+  {
+    "id": "b1a1aa02409e8d2c04e3",
+    "title": "Gaziantep Emek ve Demokrasi Platformu, Balıklı Parkı'nda Küba'ya destek verdi - Son Dakika",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdGtGWDM3YnJXRzdYNWE3M0NvU1hzNHNvY1dreUtQTWRHSmhaVXhqNlBieDdhRktscU9lMlpUMTFGS3VjcEdjYXpWUHoxenFUVjFTVVdTSVgyTDM5TjVsLWVOdlYzY05TbWp3QXA5UDMteENVcmpxRnhJSE9WNzBuUm9IY3BIb25RT29mSTN6VXl6a0FpZGhwT9IBlgFBVV95cUxOUm9UNTN2NmVTMVR4TUJxdFFLSGhRZy10ajF5TGNCb0JfQmkwcUFEN3M5LXhRbXdiUXNiRTBGQVJ2RFhTa0VGV2R5cFJtX1JJU1ppSEw3b3JYS0JFM3U4Z05rWHR3dDVyMmVvTkJWQkxoRWlncXhqUERvcFQxMFo1S1VnVnVsWnZRRklLY3dYQUpPNDFRNkE?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "2026-12-30T21:07:35.377840+00:00",
+    "image_attempts": 1,
+    "date": "Wed, 30 Dec 2026 20:42:51 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:07:36.378186+00:00"
+  },
+  {
+    "id": "34d973412e7c916f0ecc",
+    "title": "Gaziantep Emek ve Demokrasi Platformu, ABD'nin Küba politikalarına tepki gösterdi - Haberler",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeU9EMDJqcVJPUzNaNWxCblgyY0ZvTGpOaFVWeVF3dzVuY2tKVWtEbDdrd1B1VXB0QS1LaS16N3dHOGVWWDVFUVJCRjA3VDRNYmU5SzJCRElENEdmbV9CZ2x3MGZhdURwcHdpZXRrSE9HU2U3am5lQVhJYV8xSjFzLUpzLVZwLXJlcEhzMWVQRnl2Vms0ZG0wLUZiR3pwSDDSAZwBQVVfeXFMTnBia3F2TlVRdzQ2ZVhMVGZDd1FYUHU5Zkk4dHU0WjRHZXF1WDhSOE1FbGtxcm14RzIyazJuSU5JZjZmeU9zSjN0SXBPSFJhMzNVYUYtbE5oMEdLOTA4ekNfSlBwbkdkd19vXy1aY0lzbk14SFpmNnpwMFdTdk9fWnpRRkwxV2RDUkNfT1g5OVM5OFdtZ1IyU1ltLVFI?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Dünya",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "2026-12-30T21:07:36.538094+00:00",
+    "image_attempts": 1,
+    "date": "Wed, 30 Dec 2026 20:41:51 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:07:37.538319+00:00"
+  },
+  {
+    "id": "dde77b276a1cde09e24f",
+    "title": "Gaziantep'te vaka sayısı artıyor - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdXVmcHZKNFc3Tkl6X0I3NlJ3TTlSTjd6Y2dXV09lRXlpWlBrdi1kTE8yV0h0cHZqZ1JsZEdVMzRjN2dWNUxvNFBmUFJtNVVSUUc0YlRhT3RRN2RvUnFoV2RrcWhHekVLWVdwR2F5ZGFBT25sbzBkSVlaMmwyX1FXa0lBVzTSAYoBQVVfeXFMUFUxSTFsVDc4bHVtNFpSd0tKNTNFQURJNjhmQS1UQ1JuUG10SU5CWTRPanR6UTgwVzdpZVRVUnJfUm5udU9kaXFFa3dmRXB6UHBta3ZhRlZYdDBkRzJlTXFEc1Nfb05pNkJaM2hPMTBQQW5mcVEteFdNM19PS09wMmN6X3dodnVDMlln?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "date": "Wed, 30 Dec 2026 19:35:00 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:07:58.404576+00:00"
+  },
+  {
+    "id": "4224e4b411c89fdd7eef",
+    "title": "Gaziantep FK’da bir ayrılık daha kapıda - Gaziantep27 Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rZjU5eUoyMGdta2pSbVZ5Q0poX0VVdWlud2N3aEhWZng3MmJMbFlDWUJqU0hFbTNsZThBZmFMLW5WcHdtbDhPR0YxTXlaVnl1ZzJjSmhKQ1VsNkQ0cVhCYlZFcDRoX09uang2ZURyWFFyWHdo?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "date": "Tue, 29 Dec 2026 06:24:00 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:07:58.405839+00:00"
+  },
+  {
+    "id": "da507bea8af4615912f9",
+    "title": "Kocaelispor dev anlaşmayı açıkladı: Gaziantep FK karıştı - Halk TV",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkdVNWMxUDhtbjlHTHM2VGxGQ0FRV0FENGduS1ZJTUU0UTBxNGhuOGg2bVVLQkUwZVQzdFNoMDB3RUk4YUpWY0FGQ2FiWTNlNXd1NUdrSTF0MktpVnJSdzdLcXlQQUM2akx0XzVlSVVIcUFaRDhMcnk3c0V4WEE3WEtHVFpWX2kyZlRCZlpBZjc5NWhsVlE?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "date": "Wed, 30 Dec 2026 20:46:00 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:07:58.407906+00:00"
+  },
+  {
+    "id": "7b142f8f27c5a7969de2",
+    "title": "Yeni yıla girerken skandallar, siyasi kriz ve seçimlerin arka planında Yunanistan-Türkiye ilişkileri - Evrensel",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnF3TFZ2OExXQXA2M2V1VVN5RkN4ZkdFVkV0NEdwYWJMSU5FZW1tVXltLXRodVdqVHhBUHNXSWJEcHl1TEwxRnprMk9RV01DTDZJZ3BlWXQxdU4wbmxNdnNtcDdJUHVLT3lmY3hjQ0ptZW92N1FkeTNZRzhwR2t3N1RLSVB2UU1qYVhHWXpMZGt3ZHE0R3dObE1wZ0dkWlBzWjZjUm96aDM2UDIxUEJ2RkhDbHRpSmc2X3ByeVJHWHNGSTA0Mjk1bFRabU1SeHBxQWc0YQ?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "date": "Tue, 29 Dec 2026 21:09:00 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:07:59.638199+00:00"
   }
 ]
