@@ -16,11 +16,12 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 20
-MAX_FALLBACK_LOOKUPS = 30
+MAX_FALLBACK_LOOKUPS = 12
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
 _OPENVERSE_RATE_LIMITED = False
+_WIKIMEDIA_RATE_LIMITED = False
 
 
 def clean(value):
@@ -509,7 +510,10 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
 
 
 def get_wikimedia_image(title, category="Gaziantep", used_images=None):
-    """Search Wikimedia Commons for a title-specific, reusable image."""
+    """Search Wikimedia Commons conservatively and stop after an API rate limit."""
+    global _WIKIMEDIA_RATE_LIMITED
+    if _WIKIMEDIA_RATE_LIMITED:
+        return ""
     used_images = used_images or set()
     normalized = clean(title).casefold()
     # Entity-aware queries beat broad category searches.
@@ -599,6 +603,15 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
                 print("ALTERNATIF GORSEL (Wikimedia Commons):", query, "|", candidates[0][2])
                 return candidates[0][1]
         print("WIKIMEDIA UYGUN GORSEL BULUNAMADI:", query)
+    except HTTPError as error:
+        if error.code == 429:
+            # Wikimedia bu calistirmada istek siniri uyguladi.
+            # Ayni workflow icinde tekrar tekrar istek gondermeyerek
+            # diger haber kaynaklarinin ve gorsel servislerinin korunmasini sagla.
+            _WIKIMEDIA_RATE_LIMITED = True
+            print("WIKIMEDIA 429: API istek siniri doldu; bu calistirmada Wikimedia aramalari durduruldu.")
+        else:
+            print("WIKIMEDIA GORSEL ARAMASI HATASI:", str(error)[:160])
     except Exception as error:
         print("WIKIMEDIA GORSEL ARAMASI HATASI:", str(error)[:160])
     return ""
