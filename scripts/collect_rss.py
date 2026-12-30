@@ -310,6 +310,54 @@ def get_article_image(article_url):
     return ""
 
 
+def get_fallback_image(title, category="Gaziantep"):
+    """Find a relevant, reusable Public Domain/CC0 image on Wikimedia Commons."""
+    category_terms = {
+        "Gaziantep": "Gaziantep city Turkey", "Araban": "Araban Gaziantep Turkey",
+        "Spor": "football soccer stadium", "Asayiş": "police emergency services Turkey",
+        "Siyaset": "parliament political meeting Turkey", "Ekonomi": "industry factory business Turkey",
+        "Eğitim": "school university students", "Kültür-Sanat": "Turkey culture art museum",
+        "Sağlık": "hospital healthcare", "Dünya": "world international news",
+        "Türkiye": "Turkey city government",
+    }
+    words = [w for w in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", clean(title))
+             if len(w) > 3 and w.casefold() not in {"son", "dakika", "haber", "haberi", "haberleri"}]
+    queries = [" ".join(words[:5])] if words else []
+    category_query = category_terms.get(category, "Turkey news")
+    if category_query not in queries:
+        queries.append(category_query)
+    for search_text in queries:
+        params = ("action=query&generator=search&gsrnamespace=6&gsrlimit=10"
+                  "&gsrsearch=" + quote("filetype:bitmap " + search_text) +
+                  "&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1200&format=json")
+        try:
+            raw, _ = fetch_url("https://commons.wikimedia.org/w/api.php?" + params, timeout=12, limit=1500000)
+            payload = json.loads(raw.decode("utf-8", errors="replace"))
+            pages = (payload.get("query") or {}).get("pages") or {}
+            for page in pages.values():
+                page_title = str(page.get("title", "")).casefold()
+                if any(term in page_title for term in ("logo", "icon", "map", "flag", "coat of arms", "screenshot")):
+                    continue
+                info_list = page.get("imageinfo") or []
+                if not info_list:
+                    continue
+                info = info_list[0]
+                metadata = info.get("extmetadata") or {}
+                license_name = clean((metadata.get("LicenseShortName") or {}).get("value", "")).casefold()
+                usage_terms = clean((metadata.get("UsageTerms") or {}).get("value", "")).casefold()
+                # Yalnızca atıf zorunluluğu olmayan Public Domain/CC0 görselleri kullan.
+                if not (license_name in ("cc0", "public domain", "pd", "pdm") or
+                        "public domain" in usage_terms or "cc0" in usage_terms):
+                    continue
+                image = usable_image_url(info.get("thumburl") or info.get("url"))
+                if image:
+                    print("ALTERNATIF GORSEL:", search_text, "|", page.get("title", ""))
+                    return image
+        except Exception as error:
+            print("ALTERNATIF GORSEL ARAMASI HATASI:", str(error)[:160])
+    return ""
+
+
 def get_category(title, default="Gaziantep"):
     title = clean(title).casefold()
     rules = {
@@ -476,6 +524,14 @@ def main():
                 if image_url and image_usage.get(image_url, 0) > 0:
                     image_url = ""
 
+                # Kaynakta fotoğraf yoksa başlığa, ardından kategoriye uygun
+                # Public Domain/CC0 alternatif görsel bul.
+                if not image_url:
+                    fallback = get_fallback_image(title, get_category(title, source.get("category", "Gaziantep")))
+                    if fallback and image_usage.get(fallback, 0) == 0:
+                        image_url = fallback
+                        image_usage[image_url] = 1
+
                 # Yeni kayitlarda da kullanim sayisini aninda artir.
                 # Aksi halde ayni RSS varsayilan gorseli tek calistirmada
                 # birden fazla habere tekrar atanabilir.
@@ -546,6 +602,8 @@ def main():
             except ValueError:
                 pass
         image_url = get_article_image(item["link"])
+        if not image_url:
+            image_url = get_fallback_image(item.get("title", ""), item.get("category", "Gaziantep"))
         image_lookups += 1
         item["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
         item["image_attempts"] = int(item.get("image_attempts") or 0) + 1
