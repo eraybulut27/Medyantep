@@ -153,6 +153,36 @@ function makeCard(item) {
   card.append(thumb,body);
   return card;
 }
+function titleWords(value) {
+  return String(value || "").toLocaleLowerCase("tr")
+    .replace(/[’‘]/g, "'")
+    .replace(/\\s[-|–]\\s[^-|–]+$/, "")
+    .replace(/[^a-z0-9çğıöşü]+/g, " ")
+    .trim().split(/\\s+/)
+    .filter(word => word.length > 2 &&
+      !["gaziantep", "gaziantepte", "gaziantep'te", "son", "dakika", "haber", "haberi", "haberleri"].includes(word));
+}
+function titleSimilarity(first, second) {
+  const a = new Set(titleWords(first));
+  const b = new Set(titleWords(second));
+  let common = 0;
+  for (const word of a) if (b.has(word)) common++;
+  return common / (a.size + b.size - common || 1);
+}
+function removeDuplicateStories(items) {
+  const newestFirst = [...items].sort((a,b) =>
+    new Date(b.date || b.collected_at || 0) - new Date(a.date || a.collected_at || 0));
+  const unique = [];
+  for (const item of newestFirst) {
+    const duplicate = unique.some(existing => {
+      const sameSource = String(existing.source || "").trim().toLocaleLowerCase("tr") ===
+        String(item.source || "").trim().toLocaleLowerCase("tr");
+      return titleSimilarity(existing.title, item.title) >= (sameSource ? 0.40 : 0.88);
+    });
+    if (!duplicate) unique.push(item);
+  }
+  return unique;
+}
 function render() {
   const filtered = allNews.filter(item => {
     const matchesCategory = activeFilter === "Tümü" ||
@@ -204,8 +234,7 @@ async function loadNews() {
     if (!response.ok) throw new Error("Haber dosyası alınamadı (HTTP " + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
-    allNews = data.filter(item => item && item.status === "approved")
-      .sort((a,b) => new Date(b.date || b.collected_at || 0) - new Date(a.date || a.collected_at || 0));
+    allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
     setHero(allNews[0]);
     document.getElementById("ticker").textContent = allNews[0]?.title || "Gaziantep ve ilçelerinden gelişmeler Medyantep'te.";
     render();
