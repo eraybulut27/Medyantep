@@ -6,7 +6,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from html.parser import HTMLParser
-from urllib.parse import quote, urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse, urlencode
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -279,9 +279,73 @@ def get_publisher_url(entry, article_url):
     return valid_url(article_url)
 
 
+def decode_google_news_url(article_url):
+    """Resolve current Google News RSS tokens to the publisher URL."""
+    parsed = urlparse(valid_url(article_url))
+    if (parsed.hostname or "").lower() != "news.google.com":
+        return valid_url(article_url)
+    match = re.search(r"/(?:rss/)?articles/([^/?]+)|/__i/rss/rd/articles/([^/?]+)", parsed.path)
+    if not match:
+        return valid_url(article_url)
+    article_id = match.group(1) or match.group(2)
+    page_url = "https://news.google.com/rss/articles/" + article_id
+    try:
+        raw, _ = fetch_url(page_url, timeout=15, limit=2_000_000)
+        html = raw.decode("utf-8", errors="replace")
+        signature = re.search(r'data-n-a-sg="([^"]+)"', html)
+        timestamp = re.search(r'data-n-a-ts="([^"]+)"', html)
+        if not signature or not timestamp:
+            print("Google News URL cozumlenemedi: imza bulunamadi")
+            return ""
+        inner = json.dumps([
+            "garturlreq",
+            [["X", "X", ["X", "X"], None, None, 1, 1, "TR:tr", None, 1,
+              None, None, None, None, None, 0, 1],
+             "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0],
+            article_id, int(timestamp.group(1)), signature.group(1)
+        ], separators=(",", ":"))
+        body = urlencode({
+            "f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]], separators=(",", ":"))
+        }).encode("utf-8")
+        request = Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data=body,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "Referer": page_url,
+            },
+            method="POST",
+        )
+        with urlopen(request, timeout=20) as response:
+            payload = response.read(2_000_000).decode("utf-8", errors="replace")
+        for line in payload.splitlines():
+            if not line.startswith("[["):
+                continue
+            try:
+                rows = json.loads(line)
+            except ValueError:
+                continue
+            for row in rows:
+                if len(row) > 2 and row[1] == "Fbv4je" and isinstance(row[2], str):
+                    resolved = json.loads(row[2])[1]
+                    if valid_url(resolved):
+                        print("Google News kaynak adresi çözüldü:", urlparse(resolved).hostname)
+                        return resolved
+        print("Google News URL cozumlenemedi: kaynak adresi yanitta yok")
+    except Exception as error:
+        print("Google News URL cozumleme hatasi:", str(error)[:160])
+    return ""
+
+
 def get_article_image(article_url):
-    # Google News RSS links are redirect URLs. Follow the redirect first so
-    # metadata is read from the original publisher page, not the RSS wrapper.
+    # Google News RSS uses signed tokens rather than ordinary HTTP redirects.
+    # Resolve the publisher URL before reading its Open Graph image metadata.
+    parsed = urlparse(valid_url(article_url))
+    if (parsed.hostname or "").lower() == "news.google.com":
+        article_url = decode_google_news_url(article_url)
+        if not article_url:
+            return ""
     # Some publishers rate-limit requests, so keep retries and request volume low.
     for attempt in range(2):
         try:
