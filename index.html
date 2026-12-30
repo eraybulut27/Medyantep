@@ -39,7 +39,7 @@
 .wrap{width:min(1200px,calc(100% - 28px));margin:auto}
 header{background:var(--navy);color:#fff;border-bottom:4px solid var(--red)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
-.logo{font-size:34px;font-weight:900;letter-spacing:-1.5px}.logo span{color:#f04b5b}.tagline{font-size:11px;color:#c4cfdd;letter-spacing:1.5px;margin-top:5px}
+.logo{font-size:34px;font-weight:900;letter-spacing:-1.5px}.logo span{color:#f04b5b}.tagline{font-size:11px;color:#c4cfdd;letter-spacing:1.5px;margin-top:5px}.brand-logo{display:block;width:min(420px,100%);height:auto;max-height:112px;object-fit:contain;object-position:left center}
 .search{display:flex;gap:7px;width:min(390px,50%)}.search input{min-width:0;flex:1;border:0;border-radius:5px;padding:12px;font-size:14px}.search button{border:0;border-radius:5px;padding:0 18px;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
 nav{background:var(--navy2)}.navinner{display:flex;gap:2px;overflow:auto;white-space:nowrap}.navinner a{padding:14px 13px;color:#fff;font-size:13px;font-weight:700}.navinner a:hover,.navinner a.active{background:var(--red)}
 .breaking{background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:11px 0}.breaking b{color:#fff1b7;margin-right:12px}
@@ -81,7 +81,7 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
 <body>
 <header>
   <div class="wrap top">
-    <a href="./" aria-label="Medyantep ana sayfa"><div class="logo">MEDYA<span>NTEP</span></div><div class="tagline">GAZİANTEP'İN HABER MERKEZİ</div></a>
+    <a class="brand-link" href="./" aria-label="Medyantep ana sayfa"><img class="brand-logo" src="./assets/medyantep-logo.svg" alt="Medyantep — Gaziantep’in Haber Merkezi"></a>
     <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Haberlerde ara..." aria-label="Haber ara"><button type="submit">ARA</button></form>
   </div>
   <nav><div class="wrap navinner" id="mainNav">
@@ -135,7 +135,7 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
   </section>
 </main>
 <footer><div class="wrap">
-  <div class="footer-row"><div><div class="logo">MEDYA<span>NTEP</span></div><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
+  <div class="footer-row"><div><img class="brand-logo" src="./assets/medyantep-logo.svg" alt="Medyantep — Gaziantep’in Haber Merkezi" style="width:min(330px,100%);max-height:85px"><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
   <div class="footer-nav"><a href="./">Ana Sayfa</a><a href="mailto:info@medyantep.com.tr">İletişim</a><a href="./admin.html">Editör Paneli</a></div></div>
   <div class="copyright">© <span id="year"></span> Medyantep. Haberlerin kaynak bağlantıları ilgili yayıncılara aittir.</div>
 </div></footer>
