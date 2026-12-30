@@ -16,6 +16,7 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
 MAX_IMAGE_LOOKUPS = 20
+MAX_FALLBACK_LOOKUPS = 12
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.1)"
 
@@ -445,6 +446,7 @@ def main():
     added = updated = successful_feeds = failed_feeds = total_entries = image_lookups = 0
 
     failed_dns_hosts = set()
+    fallback_lookups = 0
     for source in feeds:
         name = clean(source.get("name")) or "RSS"
         feed_url = valid_url(source.get("url"))
@@ -526,8 +528,9 @@ def main():
 
                 # Kaynakta fotoğraf yoksa başlığa, ardından kategoriye uygun
                 # Public Domain/CC0 alternatif görsel bul.
-                if not image_url:
+                if not image_url and fallback_lookups < MAX_FALLBACK_LOOKUPS:
                     fallback = get_fallback_image(title, get_category(title, source.get("category", "Gaziantep")))
+                    fallback_lookups += 1
                     if fallback and image_usage.get(fallback, 0) == 0:
                         image_url = fallback
                         image_usage[image_url] = 1
@@ -630,6 +633,7 @@ def main():
     print("Yeni haber:", added)
     print("Gorsel eklenen/guncellenen kayit:", updated)
     print("Gorsel aramasi:", image_lookups)
+    print("Alternatif gorsel aramasi:", fallback_lookups)
     print("Basarili kaynak:", successful_feeds)
     print("Hatali kaynak:", failed_feeds)
     print("Toplam haber:", len(news))
