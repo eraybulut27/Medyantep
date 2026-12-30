@@ -249,6 +249,12 @@ def main():
                 if image_url and image_usage.get(image_url, 0) > 0:
                     image_url = ""
 
+                # Yeni kayitlarda da kullanim sayisini aninda artir.
+                # Aksi halde ayni RSS varsayilan gorseli tek calistirmada
+                # birden fazla habere tekrar atanabilir.
+                if image_url:
+                    image_usage[image_url] = image_usage.get(image_url, 0) + 1
+
                 if old:
                     changed = False
                     if image_url and not old.get("image_url"):
