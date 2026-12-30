@@ -3,9 +3,15 @@ name: Medyantep Toplu Haber Yayını
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: medyantep-toplu-haber-yayini
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -45,6 +51,7 @@ jobs:
           git config user.name "Medyantep Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/pending_news.json
-          git diff --cached --quiet || git commit -m "Tum haberleri yayinla"
+          git diff --cached --quiet || git commit -m "Otomatik haber yayini"
           git push
+
 
