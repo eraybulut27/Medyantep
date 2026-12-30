@@ -172,6 +172,28 @@ def main():
         raise FileNotFoundError("RSS ayar dosyasi bulunamadi: " + CONFIG)
 
     news = read_existing_news()
+
+    # RSS saglayicilari bazen tum haberler icin ayni varsayilan gorseli verir.
+    # Birden fazla haberde tekrar eden gorselleri mevcut kayitlardan temizle.
+    image_counts = {}
+    for item in news:
+        image = valid_url(item.get("image_url"))
+        if image:
+            image_counts[image] = image_counts.get(image, 0) + 1
+
+    repeated_images = {image for image, count in image_counts.items() if count > 1}
+    cleared_images = 0
+    if repeated_images:
+        for item in news:
+            if valid_url(item.get("image_url")) in repeated_images:
+                item["image_url"] = ""
+                cleared_images += 1
+    image_usage = {
+        valid_url(item.get("image_url")): 1
+        for item in news if valid_url(item.get("image_url"))
+    }
+    print("Tekrarlanan gorsel temizligi:", cleared_images)
+
     known = {str(item.get("id")): item for item in news if item.get("id")}
     feeds = load_feeds()
     if not feeds:
@@ -213,10 +235,19 @@ def main():
                 old = known.get(news_id)
                 image_url = get_image(entry, link)
 
+                # RSS gorseli daha once baska bir haberde kullanildiysa
+                # haber sayfasinin kendi og:image bilgisini dene.
+                if image_url and image_usage.get(image_url, 0) > 0:
+                    image_url = ""
+
                 if not image_url and image_lookups < MAX_IMAGE_LOOKUPS:
                     image_url = get_article_image(link)
                     image_lookups += 1
                     time.sleep(0.12)
+
+                # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
+                if image_url and image_usage.get(image_url, 0) > 0:
+                    image_url = ""
 
                 if old:
                     changed = False
