@@ -703,68 +703,128 @@ document.getElementById("searchInput")
 document.getElementById("year").textContent =
 new Date().getFullYear();
 
+
+function kategoriAdi(kategori) {
+  const k = (kategori || "Gaziantep").toLocaleLowerCase("tr");
+
+  if (k.includes("araban")) return "Araban";
+  if (k.includes("şehitk")) return "Şehitkâmil";
+  if (k.includes("şahin")) return "Şahinbey";
+  if (k.includes("siyaset")) return "Siyaset";
+  if (k.includes("ekonomi")) return "Ekonomi";
+  if (k.includes("spor")) return "Spor";
+  if (k.includes("gündem")) return "Gündem";
+
+  return "Gaziantep";
+}
+
 async function haberleriYukle() {
   const alan = document.getElementById("otomatikHaberler");
-
   alan.innerHTML = "<p>Haberler yükleniyor...</p>";
 
   try {
-    const cevap = await fetch("./data/pending_news.json? t=" + Date.now());
+    const cevap = await fetch("./data/pending_news.json?v=" + Date.now());
 
-    if (!cevap.ok) throw new Error("Haber dosyası bulunamadı");
+    if (!cevap.ok) throw new Error("Haber dosyası okunamadı");
 
     const haberler = await cevap.json();
 
-    const onayli = haberler.filter(h =>
-      h.status === "approved"
-    );
+    const onayli = haberler
+      .filter(h => h.status === "approved")
+      .sort((a, b) =>
+        new Date(b.collected_at || b.date || 0) -
+        new Date(a.collected_at || a.date || 0)
+      );
 
     alan.innerHTML = "";
 
-    if (onayli.length === 0) {
-      alan.innerHTML = "<p>Henüz yayımlanmış haber bulunmuyor.</p>";
+    if (!onayli.length) {
+      alan.textContent = "Henüz haber bulunmuyor.";
       return;
     }
 
+    const gruplar = {};
+
     onayli.forEach(haber => {
-      const kart = document.createElement("article");
-      kart.className = "news-card";
+      const kategori = kategoriAdi(haber.category);
+      if (!gruplar[kategori]) gruplar[kategori] = [];
+      gruplar[kategori].push(haber);
+    });
 
-      const kategori = document.createElement("span");
-      kategori.className = "category";
-      kategori.textContent = haber.category || "GAZİANTEP";
+    Object.entries(gruplar).forEach(([kategori, liste]) => {
+      const bolum = document.createElement("section");
+      bolum.style.marginBottom = "30px";
 
-      const baslik = document.createElement("h3");
-      baslik.textContent = haber.title;
+      const baslik = document.createElement("h2");
+      baslik.className = "section-title";
+      baslik.textContent = kategori.toLocaleUpperCase("tr") + " HABERLERİ";
 
-      const kaynak = document.createElement("p");
-      kaynak.textContent = haber.source || "Medyantep";
+      const grid = document.createElement("div");
+      grid.className = "grid";
 
-      kart.append(kategori, baslik, kaynak);
+      liste.forEach(haber => {
+        const kart = document.createElement("article");
+        kart.className = "news-card";
 
-      if (haber.link) {
-        try {
-          const url = new URL(haber.link);
+        if (haber.image_url) {
+          const img = document.createElement("img");
+          img.src = haber.image_url;
+          img.alt = haber.title || "Haber görseli";
+          img.loading = "lazy";
+          img.style.width = "100%";
+          img.style.height = "190px";
+          img.style.objectFit = "cover";
 
-          if (url.protocol === "https:" || url.protocol === "http:") {
-            const link = document.createElement("a");
-            link.href = url.href;
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-            link.textContent = "Haberi Oku →";
-            kart.appendChild(link);
-          }
-        } catch {}
-      }
+          img.onerror = () => img.remove();
+          kart.appendChild(img);
+        }
 
-      alan.appendChild(kart);
+        const govde = document.createElement("div");
+        govde.style.padding = "14px";
+
+        const etiket = document.createElement("span");
+        etiket.className = "category";
+        etiket.textContent = kategori;
+
+        const h3 = document.createElement("h3");
+        h3.textContent = haber.title || "Haber başlığı";
+
+        const kaynak = document.createElement("p");
+        kaynak.textContent = haber.source || "Medyantep";
+
+        govde.append(etiket, h3, kaynak);
+
+        if (haber.link) {
+          try {
+            const url = new URL(haber.link);
+            if (url.protocol === "https:" || url.protocol === "http:") {
+              const link = document.createElement("a");
+              link.href = url.href;
+              link.target = "_blank";
+              link.rel = "noopener noreferrer";
+              link.className = "news-read";
+              link.textContent = "Haberi Oku →";
+              govde.appendChild(link);
+            }
+          } catch {}
+        }
+
+        kart.appendChild(govde);
+        grid.appendChild(kart);
+      });
+
+      bolum.append(baslik, grid);
+      alan.appendChild(bolum);
     });
 
   } catch (hata) {
-    alan.innerHTML = "<p>Haberler şu anda yüklenemiyor.</p>";
+    alan.textContent = "Haberler yüklenemedi.";
     console.error(hata);
   }
 }
+
+haberleriYukle();
+
 
 haberleriYukle();
 
