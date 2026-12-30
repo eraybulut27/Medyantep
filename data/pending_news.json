@@ -2501,10 +2501,12 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:11:35 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T19:20:46.546621+00:00",
     "image_last_attempt": "2026-12-30T20:35:44.659413+00:00",
-    "image_attempts": 1
+    "image_attempts": 1,
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "a1929625f09d5554da7b",
@@ -2515,10 +2517,12 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T19:20:51.258623+00:00",
     "image_last_attempt": "2026-12-30T20:39:57.962477+00:00",
-    "image_attempts": 1
+    "image_attempts": 1,
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4ca17670e6bd561336d8",
@@ -2529,8 +2533,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 15:35:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:20:52.443472+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:20:52.443472+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4824d58e66e13b9393fd",
@@ -2541,8 +2547,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 12:57:50 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:20:58.699736+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:20:58.699736+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ef28225e06600e5c039a",
@@ -2553,8 +2561,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 15:14:50 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:20:58.699860+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:20:58.699860+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2996a30169410adeed10",
@@ -2565,8 +2575,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 12:31:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:20:58.702604+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:20:58.702604+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "851c80128f14047c8ffb",
@@ -2577,8 +2589,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:42:36 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:20:58.703924+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:20:58.703924+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1476b4d33f07ed7c2a0a",
@@ -2589,8 +2603,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:25:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:20:58.704037+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:20:58.704037+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "d2bf3c32d70fd4ef78b3",
@@ -2601,8 +2617,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:21:23 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:29:06.014678+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:29:06.014678+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "d37b1169ad856a152327",
@@ -2613,8 +2631,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:29:42 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:29:06.996288+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:29:06.996288+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1bb76d542d0b4128d077",
@@ -2625,8 +2645,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 03:50:26 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:29:07.237805+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:29:07.237805+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "b5fe6039efedd7f015e2",
@@ -2637,10 +2659,12 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:58:06 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T19:53:10.004526+00:00",
     "image_last_attempt": "2026-12-30T20:40:00.320607+00:00",
-    "image_attempts": 1
+    "image_attempts": 1,
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "7b1a60f4ff52f81b8b34",
@@ -2651,8 +2675,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:07:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:53:16.781731+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:53:16.781731+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "06fb8484f18f9d5e1261",
@@ -2663,8 +2689,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:57:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:53:19.269056+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:53:19.269056+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "fefe17711dc9282649b5",
@@ -2675,8 +2703,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 16:08:24 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T19:53:19.269773+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T19:53:19.269773+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "13556abeebba8ce13a8b",
@@ -2687,10 +2717,12 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:28:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T19:59:44.001924+00:00",
     "image_last_attempt": "2026-12-30T20:39:44.141986+00:00",
-    "image_attempts": 1
+    "image_attempts": 1,
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2916b83ec3bb5dad6bcd",
@@ -2701,8 +2733,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 18:18:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:24.243973+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:24.243973+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2a505aec863c6a2df21c",
@@ -2713,8 +2747,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:24:03 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.349813+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.349813+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ea5107690b730a4e3dcf",
@@ -2725,8 +2761,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 09:45:51 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.349932+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.349932+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f75029699f9eeb82d14b",
@@ -2737,8 +2775,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 08:18:56 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350024+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350024+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "a5d99ce0c5e5c68b1e4e",
@@ -2749,8 +2789,10 @@
     "district": "",
     "image_url": "",
     "date": "Sun, 27 Dec 2026 19:03:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350115+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350115+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "e8bcf9aae9e2be775a2a",
@@ -2761,8 +2803,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 12:40:20 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350195+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350195+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "42ad9743c056cd346666",
@@ -2773,8 +2817,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 12:15:08 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350282+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350282+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "0b3e736420367973e4ef",
@@ -2785,8 +2831,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 08:45:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350371+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350371+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "40082dec117055a1ef39",
@@ -2797,8 +2845,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:22:51 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350456+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350456+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "975a741440c464c0cfb9",
@@ -2809,8 +2859,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 07:51:14 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350557+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350557+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c9aa7aa4532a3c83e08b",
@@ -2821,8 +2873,10 @@
     "district": "",
     "image_url": "",
     "date": "Fri, 25 Dec 2026 14:58:09 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350647+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350647+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ec17bff95ccbdcdb851e",
@@ -2833,8 +2887,10 @@
     "district": "",
     "image_url": "",
     "date": "Thu, 24 Dec 2026 19:06:48 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350729+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350729+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "597f5d3ac911acf9b6b9",
@@ -2845,8 +2901,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 16:33:34 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350810+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350810+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "6a12076d88e9a441195f",
@@ -2857,8 +2915,10 @@
     "district": "",
     "image_url": "",
     "date": "Sat, 26 Dec 2026 21:42:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350892+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350892+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ed91737640156be97f23",
@@ -2869,8 +2929,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 14:00:34 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.350974+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.350974+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c6f49a4f5be4af7a40d8",
@@ -2881,8 +2943,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 08:19:42 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351059+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351059+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "7ed6f2237369a11171cb",
@@ -2893,8 +2957,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 12:11:16 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351141+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351141+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ec14c5daf6098be9a804",
@@ -2905,8 +2971,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 17:47:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351224+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351224+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2663a62b385fe4c6ffa0",
@@ -2917,8 +2985,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 08:39:38 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351305+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351305+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1cbbb8585ac55cfbb0de",
@@ -2929,8 +2999,10 @@
     "district": "",
     "image_url": "",
     "date": "Sat, 26 Dec 2026 14:33:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351390+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351390+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "d2d44cf1935ffc459d88",
@@ -2941,8 +3013,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 23 Dec 2026 09:45:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351470+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351470+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "b4926c9c82ec5761e572",
@@ -2953,8 +3027,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 23 Dec 2026 09:19:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351570+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351570+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "0b7916d5d7bedcf96fe2",
@@ -2965,8 +3041,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 23 Dec 2026 11:46:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351655+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351655+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "07731fc0e2e55c4e9fd4",
@@ -2977,8 +3055,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 15:28:19 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351740+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351740+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f401501427c27adee3cd",
@@ -2989,8 +3069,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 23 Dec 2026 12:00:34 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351817+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351817+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "19939d7b8d65bef29aef",
@@ -3001,8 +3083,10 @@
     "district": "",
     "image_url": "",
     "date": "Sat, 26 Dec 2026 04:35:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351898+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351898+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "9dc90b73ca6678c038c7",
@@ -3013,8 +3097,10 @@
     "district": "",
     "image_url": "",
     "date": "Thu, 24 Dec 2026 11:56:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.351983+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.351983+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "716ee160e5eb8f3a5093",
@@ -3025,8 +3111,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 23 Dec 2026 11:30:26 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.352103+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.352103+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "efc66d0610b03e2a8168",
@@ -3037,8 +3125,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 21 Dec 2026 07:52:48 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.352223+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.352223+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c2223bd4885c8f5fd528",
@@ -3049,8 +3139,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 22 Dec 2026 22:45:47 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.352398+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.352398+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ae6cc4269efc29afce06",
@@ -3061,8 +3153,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 21 Dec 2026 09:41:07 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.352481+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.352481+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "a535a02d9ddb90d452e7",
@@ -3073,8 +3167,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 22 Dec 2026 10:23:05 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.352805+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.352805+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "91086008c0daa13244fd",
@@ -3085,8 +3181,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 07:15:55 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810053+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810053+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4f3ce6bca8e6c8acc9d8",
@@ -3097,8 +3195,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 18:14:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810168+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810168+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "e39c4f12d8f877bcc5d7",
@@ -3109,8 +3209,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 18:15:57 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810262+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810262+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "43859274b0fb58cc6ccd",
@@ -3121,8 +3223,10 @@
     "district": "",
     "image_url": "",
     "date": "Sun, 27 Dec 2026 15:17:14 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810349+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810349+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2b5fce1916d33d3eb418",
@@ -3133,8 +3237,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:30:57 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810429+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810429+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "d94c7b6daf76b13644f2",
@@ -3145,8 +3251,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:19:28 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810520+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810520+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1ebce4b6e5ceb0e9c550",
@@ -3157,8 +3265,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:26:43 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810615+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810615+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4be9f7647f30f55d4c22",
@@ -3169,8 +3279,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 14:11:56 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810699+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810699+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "db9a985571e819114574",
@@ -3181,8 +3293,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 28 Dec 2026 08:33:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810795+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810795+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2b50bf26daf700d59521",
@@ -3193,8 +3307,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 03:00:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810875+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810875+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "177235640f0cb1e19ba1",
@@ -3205,8 +3321,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:30:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.810957+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.810957+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "899a9071dffa521f01f3",
@@ -3217,8 +3335,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 28 Dec 2026 20:55:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811039+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811039+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "24852ceb40fcd9bf51a2",
@@ -3229,8 +3349,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 12:10:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811199+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811199+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2fedc6887607e3710438",
@@ -3241,8 +3363,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:26:28 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811278+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811278+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ebd581add977c33bbbe9",
@@ -3253,8 +3377,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:11:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811361+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811361+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4b324af2e4b9cc18a19b",
@@ -3265,8 +3391,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 17:58:25 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811439+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811439+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "9297ebfe418f305bfd55",
@@ -3277,8 +3405,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:10:56 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811536+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811536+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ee3a951eaaa8c70f9b85",
@@ -3289,8 +3419,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 09:05:23 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811625+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811625+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "bf3a0431a5942675f75d",
@@ -3301,8 +3433,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 14:41:57 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811711+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811711+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "bf60e57386f07acf9b48",
@@ -3313,8 +3447,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 18:19:47 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811792+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811792+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "298457b286e8caceea41",
@@ -3325,8 +3461,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 07:53:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811870+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811870+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "dabab095174ea2fdae97",
@@ -3337,8 +3475,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:43:47 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.811954+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.811954+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "3da9afd5b4685e0f2b0e",
@@ -3349,8 +3489,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 08:05:44 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812032+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812032+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "e3d3f8a874f55ba0c036",
@@ -3361,8 +3503,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:03:32 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812112+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812112+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "8f1040de89127068a0d2",
@@ -3373,8 +3517,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 28 Dec 2026 18:05:18 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812191+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812191+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "606137d59ab7cc52660f",
@@ -3385,8 +3531,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 09:13:18 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812267+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812267+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "610988384772a46fbccc",
@@ -3397,8 +3545,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 12:59:14 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812350+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812350+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "542ade3dd16a1ed10def",
@@ -3409,8 +3559,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 09:13:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812428+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812428+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "14c751e4df4154b7adf2",
@@ -3421,8 +3573,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:22:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812529+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812529+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "46ca16269d6633012ade",
@@ -3433,8 +3587,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 28 Dec 2026 18:10:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812616+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812616+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4b602f683e3c87f377be",
@@ -3445,8 +3601,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 04:37:58 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812694+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812694+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4200bb6188af2e88b16c",
@@ -3457,8 +3615,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:59:57 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812768+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812768+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "0ff5e3494c00678bf9d3",
@@ -3469,8 +3629,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:33:03 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812849+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812849+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ba21f36c1d48bb797e80",
@@ -3481,8 +3643,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 07:25:16 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.812931+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.812931+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "65741fd702a9ce0d54dd",
@@ -3493,8 +3657,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:32:05 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813014+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813014+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ab83444e832cef7a059b",
@@ -3505,8 +3671,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:30:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813097+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813097+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "8d884f7b89f748eea853",
@@ -3517,8 +3685,10 @@
     "district": "",
     "image_url": "",
     "date": "Sat, 26 Dec 2026 12:59:26 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813169+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813169+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "abd38db8e0803e139083",
@@ -3529,8 +3699,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 07:51:42 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813246+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813246+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2b1cc2affc6573567c6c",
@@ -3541,8 +3713,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 09:58:08 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813334+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813334+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "40d6436a53b9f0d5902a",
@@ -3553,8 +3727,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:48:55 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813422+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813422+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "e4ff15a53bd3eb907d89",
@@ -3565,8 +3741,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 11:00:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813518+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813518+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "22a79799982108dedaad",
@@ -3577,8 +3755,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 11:02:33 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813612+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813612+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "9fcc2d2765c211f234f5",
@@ -3589,8 +3769,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 13:38:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813698+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813698+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "a91e4aa430b05ab5168e",
@@ -3601,8 +3783,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 10:21:01 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813838+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813838+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "d7d18c13c2b48423c25f",
@@ -3613,8 +3797,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 21:13:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813916+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813916+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "86842a91da1b92e868d6",
@@ -3625,8 +3811,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 18:54:52 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.813998+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.813998+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "b41e5152782702a16816",
@@ -3637,8 +3825,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 21:21:17 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814083+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814083+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "824fdcf562f148df82d1",
@@ -3649,8 +3839,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:03:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814188+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814188+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c39235d66dd37b67ba91",
@@ -3661,8 +3853,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 08:23:07 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814263+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814263+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "277c26c27936cc9f036e",
@@ -3673,8 +3867,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 19:41:16 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814360+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814360+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "df46b233c9b2b2df0d45",
@@ -3685,8 +3881,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 18:25:02 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814469+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814469+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "e81c6a89c5ffaa1eaa28",
@@ -3697,8 +3895,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 08:52:09 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814615+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814615+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f2edcd3e8a56f32868f5",
@@ -3709,8 +3909,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 08:15:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814703+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814703+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2c07ee6ac549a6149f85",
@@ -3721,8 +3923,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 23 Dec 2026 16:11:22 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814785+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814785+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4c08c2d8edda7047af2d",
@@ -3733,8 +3937,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 11:01:20 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814867+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814867+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4c756bed7d4369f67a25",
@@ -3745,8 +3951,10 @@
     "district": "",
     "image_url": "",
     "date": "Mon, 21 Dec 2026 02:00:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:01:25.814967+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:01:25.814967+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c31e2848624589582ff0",
@@ -3757,8 +3965,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:05:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:07:49.080511+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:07:49.080511+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "4ce5f00a02b54d005003",
@@ -3769,8 +3979,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 09:55:02 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:07:51.268222+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:07:51.268222+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f3fb5787384cad721575",
@@ -3781,8 +3993,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:19:04 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:07:54.900601+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:07:54.900601+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "983f62ed4afebe5bce24",
@@ -3793,8 +4007,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:33:55 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:10:41.444521+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:10:41.444521+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "b76a50abb370b22f5372",
@@ -3805,8 +4021,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:10:41 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:32:22.314751+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:32:22.314751+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ee1d526a650c29c535d1",
@@ -3817,8 +4035,10 @@
     "district": "Karkamış",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 20:14:31 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:32:22.317939+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:32:22.317939+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "afecade2651e6e2e6c51",
@@ -3829,8 +4049,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 13:58:20 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:32:23.288714+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:32:23.288714+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c9037b267c7b4a249076",
@@ -3841,8 +4063,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:34:28 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:00.913079+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:00.913079+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "6fb1357a8a2939983d5f",
@@ -3853,8 +4077,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/ilbank-altyapi-3012.webp",
     "date": "Wed, 30 Dec 2026 16:51:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170379+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170379+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "25e998bc2df1d22a678f",
@@ -3865,8 +4091,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/aw865414-01.jpg",
     "date": "Wed, 30 Dec 2026 15:49:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170458+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170458+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "628a36caba4dad795f5b",
@@ -3877,8 +4105,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/turizm-istihdam-3012.webp",
     "date": "Wed, 30 Dec 2026 15:49:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170527+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170527+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f83041e5783e1e30e651",
@@ -3889,8 +4119,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/osb-376-sanayi-3012.webp",
     "date": "Wed, 30 Dec 2026 15:48:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170590+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170590+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "7c36b2fd981661e8caf6",
@@ -3901,8 +4133,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/ebeyan-gecici-vergi-3012.webp",
     "date": "Wed, 30 Dec 2026 15:47:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170665+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170665+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f86e97297a7489a372bb",
@@ -3913,8 +4147,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/3y1a4986-1600.jpg",
     "date": "Wed, 30 Dec 2026 15:26:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170731+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170731+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "11d8b138e12f0ec99ba6",
@@ -3925,8 +4161,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 15:25:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170899+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170899+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "91b710af109731446ffd",
@@ -3937,8 +4175,10 @@
     "district": "Şahinbey",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/20261230aw865446-01.jpg",
     "date": "Wed, 30 Dec 2026 14:55:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.170966+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.170966+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "aeee6c8e3181ae104a4d",
@@ -3949,8 +4189,10 @@
     "district": "Şehitkamil",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/sehitkamil-fiyat-denetim-3012-169.jpg",
     "date": "Wed, 30 Dec 2026 14:34:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171026+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171026+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "c86a7b465cb77659f2b4",
@@ -3961,8 +4203,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/kapak.jpg",
     "date": "Wed, 30 Dec 2026 14:25:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171085+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171085+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ee9eab17a7153367c1de",
@@ -3973,8 +4217,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/aw861548-01.webp",
     "date": "Wed, 30 Dec 2026 13:11:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171136+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171136+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "25f52ccbafdfdd6ab7b5",
@@ -3985,8 +4231,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/gaziantep-buyuksehir-yuzme-takimi.jpg",
     "date": "Wed, 30 Dec 2026 12:29:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171192+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171192+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "83d0e483ad9828f2a2a2",
@@ -3997,8 +4245,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/20261230aw865208-01.webp",
     "date": "Wed, 30 Dec 2026 11:49:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171245+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171245+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ac3990a0607db9cb782f",
@@ -4009,8 +4259,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/burc-31-aralik-2026-persembe-kapak.jpg",
     "date": "Wed, 30 Dec 2026 11:33:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171298+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171298+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ca2bacfb4844d171cca6",
@@ -4021,8 +4273,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/hava-31-aralik.jpg",
     "date": "Wed, 30 Dec 2026 11:01:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171361+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171361+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "a52332b3bf473489cfa7",
@@ -4033,8 +4287,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/aw865124-01.webp",
     "date": "Wed, 30 Dec 2026 10:57:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171419+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171419+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1208b3b55c9fcf5adcc5",
@@ -4045,8 +4301,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/hal-market-30aralik-2026-patlican-kapak.jpg",
     "date": "Wed, 30 Dec 2026 10:56:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171478+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171478+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "7f9ce2e1b221a80245f2",
@@ -4057,8 +4315,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/gumruk-musavirligi-indirim-2027-kapak.jpg",
     "date": "Wed, 30 Dec 2026 02:02:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171538+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171538+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "b1715e6ed9efbdd70e27",
@@ -4069,8 +4329,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/saglik-bakanligi-29061-personel-kapak.jpg",
     "date": "Wed, 30 Dec 2026 02:01:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171594+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171594+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "7a387a75b5d580d2b9de",
@@ -4081,8 +4343,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/154/uploads/2026/12/30/large/rg-30aralik-2027-tarifeler-kapak.jpg",
     "date": "Wed, 30 Dec 2026 02:00:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.171664+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.171664+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "722d2a632b2a23519176",
@@ -4093,8 +4357,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/img-2691.jpeg",
     "date": "Tue, 29 Dec 2026 20:21:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384527+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384527+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "6ed530ec0d0080e7fc91",
@@ -4105,8 +4371,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/ekran-resmi-2026-12-29-1792327456.png",
     "date": "Tue, 29 Dec 2026 14:13:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384594+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384594+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "738f964b713107ab4cf5",
@@ -4117,8 +4385,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/15.jpeg",
     "date": "Tue, 29 Dec 2026 14:08:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384664+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384664+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "fbdd68a519f60bd8fa96",
@@ -4129,8 +4399,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/29/large/mailgoogle-1798542313.webp",
     "date": "Tue, 29 Dec 2026 14:04:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384716+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384716+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "242da257b70dfe5a9c31",
@@ -4141,8 +4413,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/dev-adamlarda-ara-yok.webp",
     "date": "Mon, 28 Dec 2026 20:05:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384766+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384766+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "fa90e573335f1f28c70a",
@@ -4153,8 +4427,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ozmen-demirel-ile-gorusecek.jpg",
     "date": "Mon, 28 Dec 2026 19:45:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384817+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384817+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "b4a92a2db281518a9855",
@@ -4165,8 +4441,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/kozlowski-yeni-takimini-belli-etti.webp",
     "date": "Mon, 28 Dec 2026 19:10:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384870+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384870+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2a984e2e6932277f9d09",
@@ -4177,8 +4455,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/volkan-group-durdurulamiyor.jpeg",
     "date": "Mon, 28 Dec 2026 18:55:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384920+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384920+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "0be9339d98a615a6562b",
@@ -4189,8 +4469,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ardanin-isi-kuluplere-kaldi.jpg",
     "date": "Mon, 28 Dec 2026 18:20:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.384969+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.384969+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "ae8a076394e47c8b4708",
@@ -4201,8 +4483,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ulrich-melekeye-de-ilgi-var.jpg",
     "date": "Mon, 28 Dec 2026 18:00:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385018+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385018+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "cd401c20ec7c64665e9e",
@@ -4213,8 +4497,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/ekran-resmi-2026-12-28-1793733721.png",
     "date": "Mon, 28 Dec 2026 14:54:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385069+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385069+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "2f8a11b71c5c7623060b",
@@ -4225,8 +4511,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1798458644.jpg",
     "date": "Mon, 28 Dec 2026 14:50:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385120+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385120+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "9131609812d9ca0f8aa6",
@@ -4237,8 +4525,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1794311984.webp",
     "date": "Mon, 28 Dec 2026 14:46:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385168+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385168+00:00",
+    "moderated_at": "2026-12-30T20:53:57.486Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "18853a930f008cc68214",
@@ -4249,8 +4539,10 @@
     "district": "Şahinbey",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1798458048.jpg",
     "date": "Mon, 28 Dec 2026 14:40:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385221+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385221+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "5451f6bacd6c03ccafe0",
@@ -4261,8 +4553,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/mailgoogle-1798445070.jpg",
     "date": "Mon, 28 Dec 2026 11:04:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385274+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385274+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1330bcc906f8c8773426",
@@ -4273,8 +4567,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/28/large/cf0a0e5b-49fd-4a3a-96c0-69d9feb30eae-1798444315.jpg",
     "date": "Mon, 28 Dec 2026 10:51:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385326+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385326+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "f785385ffac8c8446b88",
@@ -4285,8 +4581,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/27/large/img-2665.jpeg",
     "date": "Sun, 27 Dec 2026 22:00:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385372+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385372+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "eead7b2fd3b7060f2f3e",
@@ -4297,8 +4595,10 @@
     "district": "",
     "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/27/large/img-2669.jpeg",
     "date": "Sun, 27 Dec 2026 22:00:00 +0300",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:36:01.385417+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:36:01.385417+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "fa685eef853357418bbc",
@@ -4309,8 +4609,10 @@
     "district": "",
     "image_url": "",
     "date": "Tue, 29 Dec 2026 20:12:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:40:03.924248+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:40:03.924248+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "1e6fe8746f3135126d5d",
@@ -4321,8 +4623,10 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 20:41:14 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:49:00.740185+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:49:00.740185+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   },
   {
     "id": "9856a57539d618674b1b",
@@ -4333,7 +4637,9 @@
     "district": "",
     "image_url": "",
     "date": "Wed, 30 Dec 2026 19:13:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-30T20:49:02.145840+00:00"
+    "status": "approved",
+    "collected_at": "2026-12-30T20:49:02.145840+00:00",
+    "moderated_at": "2026-12-30T20:53:57.487Z",
+    "moderation_note": "Otomatik yayın ayarı"
   }
 ]
