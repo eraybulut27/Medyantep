@@ -207,7 +207,7 @@ def main():
             total_entries += len(entries)
             source_added = 0
 
-                    for entry in entries:
+            for entry in entries:
             title = clean(entry.get("title"))
             link = valid_url(entry.get("link"))
 
