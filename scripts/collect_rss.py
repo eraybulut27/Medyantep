@@ -175,22 +175,23 @@ def get_image(entry, article_url):
 
 
 def get_article_image(article_url):
-    # Google News redirect pages frequently rate-limit automated article fetches
-    # and do not reliably expose the publisher's original image.
-    article_host = (urlparse(article_url).hostname or "").lower()
-    if article_host == "news.google.com" or article_host.endswith(".google.com"):
-        return ""
-
-    # Publishers may rate-limit rapid article-page requests (HTTP 429).
-    # Retry once after a longer pause and identify the request as a browser.
+    # Google News RSS links are redirect URLs. Follow the redirect first so
+    # metadata is read from the original publisher page, not the RSS wrapper.
+    # Some publishers rate-limit requests, so keep retries and request volume low.
     for attempt in range(2):
         try:
-            raw, final_url = fetch_url(article_url, timeout=15, limit=2_000_000)
+            raw, final_url = fetch_url(article_url, timeout=20, limit=3_000_000)
+            final_host = (urlparse(final_url).hostname or "").lower()
+            if final_host == "news.google.com" or final_host.endswith(".google.com"):
+                print("Yayinci adresine yonlendirme tamamlanamadi:", final_host)
+                return ""
             parser = ImageMetadataParser()
             parser.feed(raw.decode("utf-8", errors="replace"))
             for candidate in parser.images:
                 image = usable_image_url(urljoin(final_url, unescape(candidate)))
-                if image and not any(word in image.lower() for word in ("logo", "avatar", "icon", "sprite")):
+                image_host = (urlparse(image).hostname or "").lower()
+                if (image and image_host and
+                        not any(word in image.lower() for word in ("logo", "avatar", "icon", "sprite"))):
                     return image
             return ""
         except HTTPError as error:
