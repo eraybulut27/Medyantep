@@ -110,7 +110,6 @@ function safeLink(value) {
 // başlık ve kategoriye göre tarayıcıda üretilen yerel alternatif görsel.
 function fallbackImage(item) {
   const category = String(item.category || item.district || "Gaziantep");
-  const title = String(item.title || "Gaziantep gündemi").slice(0, 92);
   const palettes = {
     "Gaziantep":["#102b46","#287b86"], "Araban":["#183b50","#78945c"],
     "Spor":["#102f50","#287d65"], "Asayiş":["#182b45","#56677d"],
@@ -120,17 +119,18 @@ function fallbackImage(item) {
     "Türkiye":["#3b263d","#9d4355"]
   };
   const colors = palettes[category] || palettes["Gaziantep"];
-  const safe = value => value.replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+  // Metin içermeyen soyut arka plan: başlıklar HTML katmanında bir kez gösterilir.
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
-    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient></defs>
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient>
+      <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    </defs>
     <rect width="1200" height="675" fill="url(#g)"/>
-    <circle cx="1010" cy="110" r="240" fill="#fff" opacity=".055"/><circle cx="1050" cy="560" r="310" fill="#fff" opacity=".045"/>
-    <path d="M0 520 Q260 420 500 520 T1200 500 V675 H0Z" fill="#071827" opacity=".28"/>
-    <text x="72" y="105" fill="#fff" opacity=".75" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="5">MEDYANTEP</text>
-    <rect x="72" y="145" width="8" height="58" rx="4" fill="#e52b45"/>
-    <text x="105" y="184" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="700">${safe(category.toLocaleUpperCase("tr"))}</text>
-    <foreignObject x="72" y="265" width="1050" height="245"><div xmlns="http://www.w3.org/1999/xhtml" style="color:#fff;font:700 48px/1.22 Arial,sans-serif;text-shadow:0 2px 8px #102030">${safe(title)}</div></foreignObject>
-    <text x="72" y="610" fill="#fff" opacity=".72" font-family="Arial,sans-serif" font-size="22">GAZİANTEP'İN HABER MERKEZİ</text>
+    <circle cx="1030" cy="100" r="260" fill="#fff" opacity=".055"/>
+    <circle cx="1040" cy="560" r="330" fill="#071827" opacity=".16"/>
+    <path d="M0 520 Q260 390 520 520 T1200 490 V675 H0Z" fill="url(#h)"/>
+    <path d="M0 580 Q280 470 560 580 T1200 550" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="3"/>
+    <path d="M850 0 L1200 0 L1200 675 L1040 675 Q1130 330 850 0Z" fill="#fff" opacity=".035"/>
   </svg>`;
   return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
 }
