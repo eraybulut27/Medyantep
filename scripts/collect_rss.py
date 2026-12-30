@@ -217,18 +217,33 @@ def main():
                 if published and published < cutoff:
                     continue
 
-                news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
-                image_url = get_image(entry, link)
+                                news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
 
-                if not image_url and image_lookups < MAX_ARTICLE_IMAGE_LOOKUPS:
-                    image_url = get_article_image(link)
+                is_google_news = urlparse(link).netloc.lower() in {
+                    "news.google.com", "www.news.google.com"
+                }
+
+                article_image_url = ""
+
+                if is_google_news and image_lookups < MAX_ARTICLE_IMAGE_LOOKUPS:
+                    article_image_url = get_article_image(link)
                     image_lookups += 1
                     time.sleep(0.15)
+
+                image_url = article_image_url
+
+                if not image_url and not is_google_news:
+                    image_url = get_image(entry, link)
 
                 if news_id in known:
                     old = known[news_id]
                     changed = False
-                    if image_url and not old.get("image_url"):
+
+                    if article_image_url and article_image_url != old.get("image_url"):
+                        old["image_url"] = article_image_url
+                        changed = True
+
+                    elif image_url and not old.get("image_url"):
                         old["image_url"] = image_url
                         changed = True
                     district = get_district(title, source.get("district", ""))
