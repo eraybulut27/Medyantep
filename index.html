@@ -108,7 +108,7 @@ function safeLink(value) {
 }
 // Kaynak fotoğrafı bulunmayan veya uzaktan yüklenemeyen haberler için
 // başlık ve kategoriye göre tarayıcıda üretilen yerel alternatif görsel.
-function fallbackImage(item) {
+function fallbackImage(item, includeTitle = true) {
   const category = String(item.category || item.district || "Gaziantep");
   const palettes = {
     "Gaziantep":["#102b46","#287b86"], "Araban":["#183b50","#78945c"],
@@ -119,18 +119,44 @@ function fallbackImage(item) {
     "Türkiye":["#3b263d","#9d4355"]
   };
   const colors = palettes[category] || palettes["Gaziantep"];
-  // Metin içermeyen soyut arka plan: başlıklar HTML katmanında bir kez gösterilir.
+  const xml = value => String(value || "").replace(/[&<>"']/g, ch => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"
+  }[ch]));
+  const headline = xml(item.title || "Gaziantep'ten güncel haberler");
+  const label = xml(category.toLocaleUpperCase("tr"));
+  const words = headline.split(/\s+/);
+  const lines = [];
+  let line = "";
+  for (const word of words) {
+    const next = line ? line + " " + word : word;
+    if (next.length > 39 && line) {
+      lines.push(line);
+      line = word;
+    } else {
+      line = next;
+    }
+    if (lines.length === 3) break;
+  }
+  if (line && lines.length < 3) lines.push(line);
+  const titleMarkup = includeTitle
+    ? lines.map((part, index) => '<text x="76" y="' + (420 + index * 55) + '" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">' + part + '</text>').join("")
+    : "";
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${colors[0]}"/><stop offset="1" stop-color="${colors[1]}"/></linearGradient>
-      <linearGradient id="h" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#071827" stop-opacity="0"/><stop offset="1" stop-color="#071827" stop-opacity=".88"/></linearGradient>
     </defs>
     <rect width="1200" height="675" fill="url(#g)"/>
-    <circle cx="1030" cy="100" r="260" fill="#fff" opacity=".055"/>
-    <circle cx="1040" cy="560" r="330" fill="#071827" opacity=".16"/>
-    <path d="M0 520 Q260 390 520 520 T1200 490 V675 H0Z" fill="url(#h)"/>
-    <path d="M0 580 Q280 470 560 580 T1200 550" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="3"/>
-    <path d="M850 0 L1200 0 L1200 675 L1040 675 Q1130 330 850 0Z" fill="#fff" opacity=".035"/>
+    <circle cx="1030" cy="110" r="265" fill="#fff" opacity=".07"/>
+    <circle cx="1050" cy="560" r="330" fill="#071827" opacity=".18"/>
+    <path d="M0 520 Q260 390 520 520 T1200 490 V675 H0Z" fill="#fff" opacity=".07"/>
+    <path d="M0 580 Q280 470 560 580 T1200 550" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="3"/>
+    <rect width="1200" height="675" fill="url(#shade)"/>
+    <text x="76" y="105" fill="#fff" opacity=".78" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="5">MEDYANTEP</text>
+    <rect x="76" y="145" width="8" height="38" rx="4" fill="#ef5262"/>
+    <text x="105" y="173" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" letter-spacing="2">${label}</text>
+    ${titleMarkup}
+    <text x="76" y="620" fill="#fff" opacity=".7" font-family="Arial,Helvetica,sans-serif" font-size="18">GAZİANTEP'İN HABER MERKEZİ</text>
   </svg>`;
   return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
 }
@@ -242,7 +268,7 @@ function setHero(item) {
   heroImage.onerror = () => {
     if (heroImage.dataset.fallbackApplied) return;
     heroImage.dataset.fallbackApplied = "1";
-    heroImage.src = fallbackImage(item);
+    heroImage.src = fallbackImage(item, false);
   };
   heroImage.src = safeLink(item.image_url) || fallbackImage(item);
   hero.appendChild(heroImage);
