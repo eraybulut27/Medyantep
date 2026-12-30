@@ -20,6 +20,7 @@ MAX_FALLBACK_LOOKUPS = 12
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
+_OPENVERSE_RATE_LIMITED = False
 
 
 def clean(value):
@@ -377,7 +378,10 @@ def get_article_image(article_url):
 
 
 def get_fallback_image(title, category="Gaziantep", used_images=None):
-    """Find a relevant CC0/public-domain image; broaden to category if title is too specific."""
+    """Find a relevant CC0/public-domain image; stop immediately when API rate-limits us."""
+    global _OPENVERSE_RATE_LIMITED
+    if _OPENVERSE_RATE_LIMITED:
+        return ""
     used_images = used_images or set()
     category_terms = {
         "Gaziantep": "Gaziantep Turkey city",
@@ -410,6 +414,8 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
     if category in ("Gaziantep", "Araban"):
         queries.append("Turkey city street architecture")
     for query in queries:
+        if _OPENVERSE_RATE_LIMITED:
+            break
         params = (
             "q=" + quote(query)
             + "&license=cc0,pdm"
@@ -491,6 +497,10 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
                 return image
             print("ALTERNATIF GORSEL BULUNAMADI (Openverse):", query)
         except HTTPError as error:
+            if error.code == 429:
+                _OPENVERSE_RATE_LIMITED = True
+                print("OPENVERSE 429: API istek siniri doldu; bu calistirmada diger alternatif aramalar durduruldu.")
+                break
             print("OPENVERSE GORSEL ARAMASI HATASI:", str(error)[:160])
         except Exception as error:
             print("OPENVERSE GORSEL ARAMASI HATASI:", str(error)[:160])
