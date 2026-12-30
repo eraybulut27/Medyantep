@@ -208,7 +208,7 @@ function safeLink(value) {
   }
   const lines = [];
   let line = "";
-  for (const word of title.split(/\\s+/)) {
+  for (const word of title.split(/\s+/)) {
    const next = line ? line + " " + word : word;
    if (next.length > 43 && line) { lines.push(line); line = word; }
    else line = next;
