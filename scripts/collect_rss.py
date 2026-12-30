@@ -310,9 +310,27 @@ def main():
                 # Backfill missing images on existing stories as well as
                 # newly collected stories. The per-run cap and delay limit
                 # requests to publishers and reduce HTTP 429 responses.
-                if not image_url and (not old or not old.get("image_url")) and image_lookups < MAX_IMAGE_LOOKUPS:
+                # Rotate through missing-image stories instead of retrying
+                # the same first eight Google News links on every run.
+                last_attempt = ""
+                if old:
+                    last_attempt = str(old.get("image_last_attempt") or "")
+                retry_allowed = True
+                if last_attempt:
+                    try:
+                        attempted_at = datetime.fromisoformat(last_attempt.replace("Z", "+00:00"))
+                        retry_allowed = datetime.now(timezone.utc) - attempted_at >= timedelta(hours=24)
+                    except ValueError:
+                        retry_allowed = True
+
+                if (not image_url and (not old or not old.get("image_url"))
+                        and image_lookups < MAX_IMAGE_LOOKUPS and retry_allowed):
                     image_url = get_article_image(link)
                     image_lookups += 1
+                    if old:
+                        old["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
+                        old["image_attempts"] = int(old.get("image_attempts") or 0) + 1
+                        updated += 1
                     time.sleep(2.0)
 
                 # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
