@@ -1,4 +1,3 @@
-
 {
   "settings": {
     "mode": "automatic",
@@ -25,6 +24,21 @@
       "name": "Türkiye Siyaset",
       "url": "https://news.google.com/rss/search?q=Türkiye+siyaset&hl=tr&gl=TR&ceid=TR:tr",
       "category": "Siyaset"
+    },
+    {
+      "name": "Gaziantep Haberci",
+      "url": "https://www.gaziantepinhabercisi.com/rss.xml",
+      "category": "Gaziantep"
+    },
+    {
+      "name": "Gaziantep Pusula",
+      "url": "https://www.gazianteppusula.com/rss.xml",
+      "category": "Gaziantep"
+    },
+    {
+      "name": "Gaziantep De Olay",
+      "url": "https://gaziantepdeolay.com/rss",
+      "category": "Gaziantep"
     }
   ]
 }
