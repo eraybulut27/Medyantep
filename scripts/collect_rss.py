@@ -104,23 +104,73 @@ def get_image(entry):
     return get_page_image(entry.get("link", ""))
 
 
-def get_category(title, default):
-    title = title.lower()
 
-    rules = {
+def get_category(title, default):
+    title = str(title or "").casefold()
+
+    # Gaziantep ilçeleri
+    districts = {
         "Araban": ["araban"],
-        "Şehitkâmil": ["şehitkâmil", "şehitkamil"],
+        "Şehitkâmil": ["şehitkamil", "şehitkâmil"],
         "Şahinbey": ["şahinbey"],
-        "Spor": ["spor", "futbol", "maç", "transfer"],
-        "Ekonomi": ["ekonomi", "sanayi", "ticaret", "ihracat"],
-        "Siyaset": ["siyaset", "parti", "milletvekili", "bakan"]
+        "Nizip": ["nizip"],
+        "İslahiye": ["islahiye"],
+        "Nurdağı": ["nurdağı", "nurdagi"],
+        "Oğuzeli": ["oğuzeli", "oguzeli"],
+        "Yavuzeli": ["yavuzeli"],
+        "Karkamış": ["karkamış", "karkamis"]
+    }
+
+    for category, words in districts.items():
+        if any(word in title for word in words):
+            return category
+
+    # Haber kategorileri
+    rules = {
+        "Asayiş": [
+            "kaza", "tutuklandı", "gözaltı", "operasyon",
+            "yangın", "hırsızlık", "polis", "jandarma",
+            "yaralandı", "hayatını kaybetti"
+        ],
+        "Spor": [
+            "spor", "futbol", "maç", "transfer",
+            "gaziantep fk", "şampiyon", "lig", "basketbol"
+        ],
+        "Ekonomi": [
+            "ekonomi", "sanayi", "ticaret", "ihracat",
+            "enflasyon", "yatırım", "zam", "fiyat"
+        ],
+        "Eğitim": [
+            "eğitim", "okul", "üniversite", "öğrenci",
+            "öğretmen", "sınav", "yks", "lgs"
+        ],
+        "Kültür ve Sanat": [
+            "kültür", "sanat", "festival", "konser",
+            "tiyatro", "sergi", "müze"
+        ],
+        "Siyaset": [
+            "siyaset", "parti", "milletvekili", "bakan",
+            "belediye başkanı", "seçim", "istifa", "aday"
+        ],
+        "Dünya": [
+            "uluslararası", "israil", "filistin",
+            "ukrayna", "rusya", "abd", "avrupa"
+        ],
+        "Türkiye": [
+            "tbmm", "cumhurbaşkanı", "bakanlık",
+            "resmî gazete", "yargıtay"
+        ]
     }
 
     for category, words in rules.items():
         if any(word in title for word in words):
             return category
 
-    return default or "Gaziantep"
+    if default:
+        return default
+
+    return "Gaziantep"
+
 
 with open(CONFIG, "r", encoding="utf-8") as file:
     config = json.load(file)
