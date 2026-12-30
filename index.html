@@ -161,7 +161,7 @@ function safeLink(value) {
  function fallbackImage(item, includeTitle = true) {
   const title = String(item.title || "");
   const category = String(item.category || item.district || "Gaziantep");
-  const normalized = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+  const normalized = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const has = (...words) => words.some(word => normalized.includes(word));
   const parties = [
    {keys:["iyi parti","iyi parti'den","iyi partiden"],name:"İYİ PARTİ",short:"İYİ",color:"#00a6a6"},
@@ -172,7 +172,7 @@ function safeLink(value) {
    {keys:["zafer partisi"],name:"ZAFER PARTİSİ",short:"ZAFER",color:"#243b70"},
    {keys:["anahtar parti"],name:"ANAHTAR PARTİ",short:"ANAHTAR",color:"#d1a52b"}
   ];
-  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\\u0300-\\u036f]/g,""))));
+  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\u0300-\u036f]/g,""))));
   let kind = "local";
   if (party) kind = "party";
   else if (has("kaza","carpis","carpti","devrildi","zincirleme","trafik")) kind = "crash";
