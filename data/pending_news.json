@@ -1294,7 +1294,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 03:25:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130889+00:00"
+    "collected_at": "2026-12-30T03:35:47.130889+00:00",
+    "image_last_attempt": "2026-12-30T21:32:54.169679+00:00",
+    "image_attempts": 1
   },
   {
     "id": "2e7fcda56973edcd3bd6",
@@ -1306,7 +1308,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 01:38:30 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130937+00:00"
+    "collected_at": "2026-12-30T03:35:47.130937+00:00",
+    "image_last_attempt": "2026-12-30T21:32:56.311551+00:00",
+    "image_attempts": 1
   },
   {
     "id": "36eec5ae29f2e0784317",
@@ -1318,7 +1322,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 00:01:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130983+00:00"
+    "collected_at": "2026-12-30T03:35:47.130983+00:00",
+    "image_last_attempt": "2026-12-30T21:32:58.458793+00:00",
+    "image_attempts": 1
   },
   {
     "id": "0ce3b01f662006d67ece",
@@ -1330,7 +1336,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 02:03:20 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.131030+00:00"
+    "collected_at": "2026-12-30T03:35:47.131030+00:00",
+    "image_last_attempt": "2026-12-30T21:33:00.631144+00:00",
+    "image_attempts": 1
   },
   {
     "id": "0cc9c9cd5097f44cc9b6",
@@ -1342,7 +1350,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 02:03:20 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.131075+00:00"
+    "collected_at": "2026-12-30T03:35:47.131075+00:00",
+    "image_last_attempt": "2026-12-30T21:33:02.824621+00:00",
+    "image_attempts": 1
   },
   {
     "id": "e38795d23dac2ac2058c",
@@ -1354,7 +1364,9 @@
     "image_url": "",
     "date": "Wed, 30 Dec 2026 01:44:07 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.131131+00:00"
+    "collected_at": "2026-12-30T03:35:47.131131+00:00",
+    "image_last_attempt": "2026-12-30T21:33:05.025002+00:00",
+    "image_attempts": 1
   },
   {
     "id": "dd038b3abd6960fb8714",
@@ -2296,7 +2308,9 @@
     "date": "Wed, 30 Dec 2026 10:40:49 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.730837+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:31:49.870065+00:00",
+    "image_attempts": 1
   },
   {
     "id": "1601be39255fbc7b3738",
@@ -2337,7 +2351,9 @@
     "date": "Wed, 30 Dec 2026 07:28:59 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.731355+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:31:52.019301+00:00",
+    "image_attempts": 1
   },
   {
     "id": "08616053d44f004dee14",
@@ -2365,7 +2381,9 @@
     "date": "Wed, 30 Dec 2026 10:50:25 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.731543+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:32:09.701034+00:00",
+    "image_attempts": 1
   },
   {
     "id": "84ec8fe887afeee527c9",
@@ -2391,7 +2409,9 @@
     "date": "Wed, 30 Dec 2026 07:39:11 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.731738+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:32:11.890448+00:00",
+    "image_attempts": 1
   },
   {
     "id": "c0519b6f8f7318ee8102",
@@ -4982,8 +5002,8 @@
     "category": "Gaziantep",
     "district": "",
     "image_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
+    "image_last_attempt": "2026-12-30T21:32:14.048128+00:00",
+    "image_attempts": 1,
     "date": "Wed, 30 Dec 2026 08:19:26 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T21:12:22.403624+00:00"
@@ -5029,5 +5049,19 @@
     "date": "Wed, 30 Dec 2026 21:13:26 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T21:26:53.409279+00:00"
+  },
+  {
+    "id": "39fa393f6d48d13e13ad",
+    "title": "Asce Gayrimenkul (ASGYO), Gaziantep'teki arsasının değerleme raporunu paylaştı - Borsatek",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TaU1OckNnXzI1WUdEWjg3dWkwdW52UkxnRHFVYl9rcENLZ05UcHRZY1U5aGFoYXJaUktHcmhjSGJjQTFWdFAyV3I4amsyWnh5VVp4SWRwUjh3ZV95dmZFdVhvdnlUNGNya0VJN3dVM2F3dnFN?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "2026-12-30T21:31:47.717765+00:00",
+    "image_attempts": 1,
+    "date": "Wed, 30 Dec 2026 21:23:27 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:31:49.718050+00:00"
   }
 ]
