@@ -14,7 +14,7 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 7
-MAX_ARTICLE_IMAGE_LOOKUPS = 8
+MAX_ARTICLE_IMAGE_LOOKUPS = 20
 USER_AGENT = "Mozilla/5.0 (compatible; MedyantepNewsBot/1.0)"
 
 
