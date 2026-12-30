@@ -635,7 +635,7 @@ def main():
         if last_attempt:
             try:
                 attempted_at = datetime.fromisoformat(last_attempt.replace("Z", "+00:00"))
-                if datetime.now(timezone.utc) - attempted_at < timedelta(hours=6):
+                if datetime.now(timezone.utc) - attempted_at < timedelta(minutes=30):
                     continue
             except ValueError:
                 pass
