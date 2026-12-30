@@ -46,7 +46,7 @@ def deduplicate_news(items):
     # kaynaklardaki neredeyse ayni basliklari tek habere indir.
     ordered = sorted(
         items,
-        key=lambda item: str(item.get("date") or item.get("collected_at") or ""),
+        key=lambda item: str(item.get("collected_at") or item.get("date") or ""),
         reverse=True
     )
     unique = []
