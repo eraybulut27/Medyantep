@@ -1,60 +1,16 @@
-
 name: Medyantep Toplu Haber Yayını
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/15 * * * *"
 
 permissions:
-  contents: write
-
-concurrency:
-  group: medyantep-toplu-haber-yayini
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  publish:
+  publication-guard:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Tum haberleri yayinla
+      - name: Otomatik toplu yayını durdur
         run: |
-          python - <<'PY'
-          import json
-          from datetime import datetime, timezone
-
-          path = "data/pending_news.json"
-
-          with open(path, encoding="utf-8") as f:
-              news = json.load(f)
-
-          count = 0
-          now = datetime.now(timezone.utc).isoformat()
-
-          for item in news:
-              if item.get("status") == "pending":
-                  item["status"] = "approved"
-                  item["moderated_at"] = now
-                  count += 1
-
-          with open(path, "w", encoding="utf-8") as f:
-              json.dump(news, f, ensure_ascii=False, indent=2)
-              f.write("\n")
-
-          print("Yayina alinan haber:", count)
-          PY
-
-      - name: GitHub'a kaydet
-        run: |
-          git config user.name "Medyantep Bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/pending_news.json
-          git diff --cached --quiet || git commit -m "Otomatik haber yayini"
-          git push
-
-
-
-
-
+          echo "Toplu otomatik onay devre dışı."
+          echo "Haberler yalnızca editörün tek tek onayından sonra yayımlanır."
