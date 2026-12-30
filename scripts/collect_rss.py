@@ -105,77 +105,73 @@ def get_image(entry):
 
 
 
-def get_category(title, default):
+
+DISTRICTS = {
+    "Araban": ["araban"],
+    "Şahinbey": ["şahinbey"],
+    "Şehitkâmil": ["şehitkamil", "şehitkâmil"],
+    "Nizip": ["nizip"],
+    "İslahiye": ["islahiye"],
+    "Nurdağı": ["nurdağı", "nurdagi"],
+    "Oğuzeli": ["oğuzeli", "oguzeli"],
+    "Yavuzeli": ["yavuzeli"],
+    "Karkamış": ["karkamış", "karkamis"]
+}
+
+def get_district(title, default=""):
     title = str(title or "").casefold()
 
-    # Gaziantep ilçeleri
-    districts = {
-        "Araban": ["araban"],
-        "Şehitkâmil": ["şehitkamil", "şehitkâmil"],
-        "Şahinbey": ["şahinbey"],
-        "Nizip": ["nizip"],
-        "İslahiye": ["islahiye"],
-        "Nurdağı": ["nurdağı", "nurdagi"],
-        "Oğuzeli": ["oğuzeli", "oguzeli"],
-        "Yavuzeli": ["yavuzeli"],
-        "Karkamış": ["karkamış", "karkamis"]
-    }
-
-    for category, words in districts.items():
+    for district, words in DISTRICTS.items():
         if any(word in title for word in words):
-            return category
+            return district
 
-    # Haber kategorileri
+    default = str(default or "").casefold()
+
+    for district, words in DISTRICTS.items():
+        if default == district.casefold():
+            return district
+
+    return ""
+
+def get_category(title, default=""):
+    title = str(title or "").casefold()
+
     rules = {
-        "Asayiş": [
-            "kaza", "tutuklandı", "gözaltı", "operasyon",
-            "yangın", "hırsızlık", "polis", "jandarma",
-            "yaralandı", "hayatını kaybetti"
-        ],
-        "Spor": [
-            "spor", "futbol", "maç", "transfer",
-            "gaziantep fk", "şampiyon", "lig", "basketbol"
-        ],
-        "Ekonomi": [
-            "ekonomi", "sanayi", "ticaret", "ihracat",
-            "enflasyon", "yatırım", "zam", "fiyat"
-        ],
-        "Eğitim": [
-            "eğitim", "okul", "üniversite", "öğrenci",
-            "öğretmen", "sınav", "yks", "lgs"
-        ],
-        "Kültür ve Sanat": [
-            "kültür", "sanat", "festival", "konser",
-            "tiyatro", "sergi", "müze"
-        ],
-        "Siyaset": [
-            "siyaset", "parti", "milletvekili", "bakan",
-            "belediye başkanı", "seçim", "istifa", "aday"
-        ],
-        "Dünya": [
-            "uluslararası", "israil", "filistin",
-            "ukrayna", "rusya", "abd", "avrupa"
-        ],
-        "Türkiye": [
-            "tbmm", "cumhurbaşkanı", "bakanlık",
-            "resmî gazete", "yargıtay"
-        ]
+        "Spor": ["spor", "futbol", "maç", "transfer",
+                 "gaziantep fk", "basketbol", "şampiyon"],
+        "Asayiş": ["kaza", "tutuklandı", "gözaltı",
+                   "operasyon", "yangın", "hırsızlık",
+                   "polis", "jandarma", "firari"],
+        "Siyaset": ["siyaset", "parti", "milletvekili",
+                    "belediye başkanı", "seçim", "istifa"],
+        "Ekonomi": ["ekonomi", "sanayi", "ticaret",
+                    "ihracat", "enflasyon", "yatırım"],
+        "Eğitim": ["eğitim", "okul", "üniversite",
+                   "öğrenci", "öğretmen", "sınav"],
+        "Kültür-Sanat": ["kültür", "sanat", "festival",
+                         "konser", "tiyatro", "müze"],
+        "Dünya": ["israil", "filistin", "ukrayna",
+                  "rusya", "abd", "avrupa"],
+        "Türkiye": ["tbmm", "cumhurbaşkanı",
+                    "bakanlık", "yargıtay"]
     }
 
     for category, words in rules.items():
         if any(word in title for word in words):
             return category
 
-    if default:
+    if default in ["Gaziantep", "Asayiş", "Siyaset",
+                   "Ekonomi", "Spor", "Eğitim",
+                   "Kültür-Sanat", "Türkiye", "Dünya"]:
         return default
 
     return "Gaziantep"
-
 
 with open(CONFIG, "r", encoding="utf-8") as file:
     config = json.load(file)
 
 feeds = config.get("beslemeler", [])
+
 
 if os.path.exists(OUTPUT):
     with open(OUTPUT, "r", encoding="utf-8") as file:
@@ -191,7 +187,10 @@ for item in news:
         item.get("title", ""),
         item.get("category", "Gaziantep")
     )
-
+    item["district"] = get_district(
+        item.get("title", ""),
+        item.get("district", "")
+    )
 for source in feeds:
     url = source.get("url", "")
 
