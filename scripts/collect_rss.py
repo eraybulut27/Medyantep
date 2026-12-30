@@ -40,6 +40,21 @@ def fetch_url(url, timeout=15, limit=2_000_000):
         return response.read(limit), response.geturl()
 
 
+def usable_image_url(value):
+    image = valid_url(value)
+    if not image:
+        return ""
+    host = urlparse(image).netloc.lower()
+    path = urlparse(image).path.lower()
+    # Google News RSS proxy images are often the same generic thumbnail
+    # for unrelated stories; do not publish them as article photographs.
+    if host in ("news.google.com", "lh3.googleusercontent.com", "googleusercontent.com"):
+        return ""
+    if any(word in path for word in ("/logo", "/avatar", "/icon", "/sprite", "placeholder", "default-image")):
+        return ""
+    return image
+
+
 class ImageMetadataParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -77,12 +92,12 @@ def read_existing_news():
 def get_image(entry, article_url):
     for key in ("media_content", "media_thumbnail"):
         for media in entry.get(key, []) or []:
-            image = valid_url(media.get("url"))
+            image = usable_image_url(media.get("url"))
             if image:
                 return image
 
     for enclosure in entry.get("enclosures", []) or []:
-        image = valid_url(enclosure.get("href") or enclosure.get("url"))
+        image = usable_image_url(enclosure.get("href") or enclosure.get("url"))
         mime = str(enclosure.get("type", "")).lower()
         if image and (not mime or mime.startswith("image/")):
             return image
@@ -96,7 +111,7 @@ def get_image(entry, article_url):
         except Exception:
             pass
         for candidate in parser.images:
-            image = valid_url(urljoin(article_url, unescape(candidate)))
+            image = usable_image_url(urljoin(article_url, unescape(candidate)))
             if image:
                 return image
     return ""
@@ -108,7 +123,7 @@ def get_article_image(article_url):
         parser = ImageMetadataParser()
         parser.feed(raw.decode("utf-8", errors="replace"))
         for candidate in parser.images:
-            image = valid_url(urljoin(final_url, unescape(candidate)))
+            image = usable_image_url(urljoin(final_url, unescape(candidate)))
             if image and not any(word in image.lower() for word in ("logo", "avatar", "icon", "sprite")):
                 return image
     except Exception as error:
