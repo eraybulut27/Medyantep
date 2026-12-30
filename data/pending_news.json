@@ -1210,7 +1210,9 @@
     "image_url": "",
     "date": "Fri, 25 Dec 2026 12:36:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130605+00:00"
+    "collected_at": "2026-12-30T03:35:47.130605+00:00",
+    "image_last_attempt": "2026-12-30T21:27:37.175081+00:00",
+    "image_attempts": 1
   },
   {
     "id": "bbfc1d17ff844c33c254",
@@ -1222,7 +1224,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 11:32:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130656+00:00"
+    "collected_at": "2026-12-30T03:35:47.130656+00:00",
+    "image_last_attempt": "2026-12-30T21:27:39.175306+00:00",
+    "image_attempts": 1
   },
   {
     "id": "d5dc1650f236399b126e",
@@ -1234,7 +1238,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 14:00:00 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130706+00:00"
+    "collected_at": "2026-12-30T03:35:47.130706+00:00",
+    "image_last_attempt": "2026-12-30T21:27:41.175511+00:00",
+    "image_attempts": 1
   },
   {
     "id": "af675473c85405723c31",
@@ -1246,7 +1252,9 @@
     "image_url": "",
     "date": "Mon, 28 Dec 2026 10:47:57 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130753+00:00"
+    "collected_at": "2026-12-30T03:35:47.130753+00:00",
+    "image_last_attempt": "2026-12-30T21:27:43.175707+00:00",
+    "image_attempts": 1
   },
   {
     "id": "caa86c4efdd8c8f37450",
@@ -1258,7 +1266,9 @@
     "image_url": "",
     "date": "Tue, 29 Dec 2026 18:23:41 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130792+00:00"
+    "collected_at": "2026-12-30T03:35:47.130792+00:00",
+    "image_last_attempt": "2026-12-30T21:27:45.175920+00:00",
+    "image_attempts": 1
   },
   {
     "id": "20ad20ef508cd3093fc6",
@@ -1270,7 +1280,9 @@
     "image_url": "",
     "date": "Mon, 28 Dec 2026 09:04:32 GMT",
     "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.130843+00:00"
+    "collected_at": "2026-12-30T03:35:47.130843+00:00",
+    "image_last_attempt": "2026-12-30T21:27:47.176129+00:00",
+    "image_attempts": 1
   },
   {
     "id": "98e0478ca4905f2704ed",
@@ -2269,7 +2281,9 @@
     "date": "Wed, 30 Dec 2026 10:24:25 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.730681+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:26:55.412281+00:00",
+    "image_attempts": 1
   },
   {
     "id": "55f5b3f8a1755f578606",
@@ -2295,7 +2309,9 @@
     "date": "Wed, 30 Dec 2026 08:14:38 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.731080+00:00",
-    "moderated_at": "2026-12-30T18:38:21.517719+00:00"
+    "moderated_at": "2026-12-30T18:38:21.517719+00:00",
+    "image_last_attempt": "2026-12-30T21:26:53.411893+00:00",
+    "image_attempts": 1
   },
   {
     "id": "2c5ea9bba365db961a60",
@@ -4938,8 +4954,8 @@
     "category": "Spor",
     "district": "",
     "image_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
+    "image_last_attempt": "2026-12-30T21:26:57.412657+00:00",
+    "image_attempts": 1,
     "date": "Wed, 30 Dec 2026 20:46:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T21:07:58.407906+00:00"
@@ -4971,5 +4987,47 @@
     "date": "Wed, 30 Dec 2026 08:19:26 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T21:12:22.403624+00:00"
+  },
+  {
+    "id": "c646535505df6e59bdf4",
+    "title": "Asce Gayrimenkul (ASGYO), Gaziantep'teki arsasının değerleme raporunu paylaştı - Borsatek",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FTFVrVWRDLWJOejI4UXVGMk1RWWN5Tm10Y0JnMjRyN3Jja09hOXNobC00c3lBLUlPWUlBNEV0bk4tU3BIdFNPQlNhbW5MU21FbFh2c01CSS1lLWtFRzZwRndFZVQ0djNqQS0zYk1fTTg1QnM?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "2026-12-30T21:26:47.407900+00:00",
+    "image_attempts": 1,
+    "date": "Wed, 30 Dec 2026 21:16:49 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:26:49.408118+00:00"
+  },
+  {
+    "id": "54c4d335a8d0ce532c0f",
+    "title": "Asce Gayrimenkul, Gaziantep’teki tarlasının değerleme raporunu paylaştı - Borsatek",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xek9zclkyQi10U1QtZ29KT241TW54Z295WkRlU21PQXNWMm5ZRFJhUFlReWE4V2VEY0llWmh6b1NhSV9CME5QU3IzLXNLcG1RV3N3UXlYay1NTnBuRUdydjY2aFFJY0FQTzVrYlBNenJsY0lQ?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "2026-12-30T21:26:49.408534+00:00",
+    "image_attempts": 1,
+    "date": "Wed, 30 Dec 2026 21:20:14 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:26:51.408742+00:00"
+  },
+  {
+    "id": "bf25923030220354cbb1",
+    "title": "Asce Gayrimenkul, Gaziantep’teki arazilerinin değerleme raporunu paylaştı - Borsatek",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oNFRaMW41V3NJLTl1b2hDa0RucjlFM0RvMDExZ3pwV2x6QzBfT1llNldON1RUOU5hX0xHYUNGUDVlcGt6c3doa2wwQUFBakhlN0ZNLVBKYjVxaGxqbHpOcXdZMHZDLWVhcGxSM2wyaVhaQllp?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "image_last_attempt": "2026-12-30T21:26:51.409050+00:00",
+    "image_attempts": 1,
+    "date": "Wed, 30 Dec 2026 21:13:26 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T21:26:53.409279+00:00"
   }
 ]
