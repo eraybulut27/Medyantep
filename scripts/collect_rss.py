@@ -1,5 +1,6 @@
 import hashlib
 import json
+from email.utils import parsedate_to_datetime
 import os
 import re
 import time
@@ -14,7 +15,8 @@ import feedparser
 
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
-MAX_AGE_DAYS = 10
+ARCHIVE_OUTPUT = "data/news_archive.json"
+MAX_AGE_DAYS = 7
 MAX_IMAGE_LOOKUPS = 35
 MAX_FALLBACK_LOOKUPS = 35
 FEED_IMAGE_LOOKUP_LIMIT = 10
@@ -249,6 +251,41 @@ class ImageMetadataParser(HTMLParser):
                     collect_image(child)
 
         collect(payload)
+
+
+def parse_news_datetime(value):
+    if not value:
+        return None
+    try:
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        try:
+            parsed = parsedate_to_datetime(str(value))
+        except (TypeError, ValueError, OverflowError):
+            return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc)
+
+
+def read_json_list(path):
+    if not os.path.exists(path):
+        return []
+    try:
+        with open(path, "r", encoding="utf-8") as file:
+            data = json.load(file)
+        return [item for item in data if isinstance(item, dict)] if isinstance(data, list) else []
+    except (OSError, json.JSONDecodeError) as error:
+        print("UYARI: JSON dosyasi okunamadi:", path, error)
+        return []
+
+
+def write_json_atomic(path, data):
+    temp_path = path + ".tmp"
+    with open(temp_path, "w", encoding="utf-8") as file:
+        json.dump(data, file, ensure_ascii=False, indent=2)
+        file.write("\n")
+    os.replace(temp_path, path)
 
 
 def read_existing_news():
@@ -1068,6 +1105,40 @@ def main():
     news = deduplicate_news(news)
     print("Tekrarlanan haber temizligi:", before_deduplication - len(news))
 
+    # Yedi gunden eski haberleri aktif akistan cikar; kalici arsivde sakla.
+    retention_cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    active_news = []
+    expired_news = []
+    for item in news:
+        story_time = parse_news_datetime(item.get("date")) or parse_news_datetime(item.get("collected_at"))
+        if story_time and story_time < retention_cutoff:
+            expired_news.append(item)
+        else:
+            active_news.append(item)
+
+    archived = read_json_list(ARCHIVE_OUTPUT)
+    archive_by_id = {
+        str(item.get("id") or item.get("link") or hashlib.sha256(
+            clean(item.get("title")).encode("utf-8")
+        ).hexdigest()): item
+        for item in archived
+    }
+    for item in expired_news:
+        key = str(item.get("id") or item.get("link") or hashlib.sha256(
+            clean(item.get("title")).encode("utf-8")
+        ).hexdigest())
+        archive_by_id[key] = item
+    archived = sorted(
+        archive_by_id.values(),
+        key=lambda item: str(item.get("date") or item.get("collected_at") or ""),
+        reverse=True
+    )
+    write_json_atomic(ARCHIVE_OUTPUT, archived)
+    news = active_news
+    print("7 gunluk aktif haber:", len(news))
+    print("Arsivde saklanan eski haber:", len(expired_news))
+    print("Toplam arsiv kaydi:", len(archived))
+
     # Son dakika bandı için ayrı, yalnızca başlık/link içeren akış.
     # Bu kayıtlar ana haber havuzuna veya editör onay kuyruğuna girmez.
     breaking_unique = {}
@@ -1106,11 +1177,7 @@ def main():
     os.replace(breaking_temp, "data/breaking_news.json")
     print("Son dakika bandi kaydi:", len(breaking_payload))
 
-    temp_path = OUTPUT + ".tmp"
-    with open(temp_path, "w", encoding="utf-8") as file:
-        json.dump(news, file, ensure_ascii=False, indent=2)
-        file.write("\n")
-    os.replace(temp_path, OUTPUT)
+    write_json_atomic(OUTPUT, news)
 
     print("RSS kaydi:", total_entries)
     print("Yeni haber:", added)
