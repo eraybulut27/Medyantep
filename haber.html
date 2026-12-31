@@ -26,6 +26,7 @@ h1{font-size:clamp(26px,5vw,42px);line-height:1.18;margin:0;color:var(--navy)}
 const target=document.getElementById("story");
 const id=new URLSearchParams(location.search).get("id");
 const safe=(value)=>{try{const u=new URL(value);return u.protocol==="https:"?u.href:""}catch(e){return ""}};
+const imageFor=(item)=>{const original=safe(item.image_url);return item.id==="manual-issue-1"&&(!original||original.endsWith("/eray-bulut-kose.jpg"))?"https://github.com/user-attachments/assets/879307bd-54df-44b4-842b-cae77008c8e3":original};
 function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node}
 async function load(){
  try{
@@ -41,7 +42,7 @@ async function load(){
   target.append(el("h1","",item.title||"Medyantep haberi"));
   target.append(el("div","date",new Date(item.date||item.collected_at||Date.now()).toLocaleDateString("tr-TR")));
   if(item.summary)target.append(el("p","spot",item.summary));
-  const image=safe(item.image_url);
+  const image=imageFor(item);
   if(image){const img=el("img","cover");img.src=image;img.alt=item.title||"Haber fotoğrafı";target.append(img)}
   target.append(el("div","article",item.content||item.description||""));
   target.append(el("div","source","Kaynak: "+(item.source||"Medyantep Editör")));
