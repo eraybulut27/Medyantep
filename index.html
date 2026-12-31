@@ -121,6 +121,8 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
 .league-table-wrap{max-height:410px;overflow:auto}.league-table{width:100%;border-collapse:collapse;font-size:10px}.league-table th{position:sticky;top:0;background:#f5f7fa;color:#788396;text-align:center;font-size:9px;padding:9px 5px;border-bottom:1px solid #e7ebf0}.league-table th:nth-child(2){text-align:left}.league-table td{padding:8px 5px;text-align:center;border-bottom:1px solid #edf0f4;font-variant-numeric:tabular-nums}.league-table td:nth-child(2){text-align:left;font-weight:700}.league-table tr:last-child td{border-bottom:0}.league-table tr:nth-child(-n+3) td:first-child{color:#15966b;font-weight:900}.league-team{display:flex;align-items:center;gap:6px;min-width:0}.league-team img{width:18px;height:18px;object-fit:contain;flex:none}.league-team span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.league-points{font-weight:900;color:#172b45}.league-loading{padding:18px!important;color:#7a8797!important;text-align:center!important}.league-foot{display:flex;justify-content:space-between;gap:8px;padding:9px 11px;background:#f6f8fb;color:#8993a1;font-size:9px}.league-foot a{color:#b32337;font-weight:800}
 @media(max-width:760px){.sports-hub{margin-top:22px;padding:11px;border-radius:13px}.sports-hub-layout{grid-template-columns:1fr;gap:11px;padding-top:11px}.sports-feature{min-height:205px;aspect-ratio:16/10}.sports-mini-rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:7px}.sports-mini-card span{font-size:9px;padding:6px;min-height:48px}.league-table-wrap{max-height:330px}.league-panel-head{padding:10px 11px}.league-table td{padding:7px 5px}.sports-hub-heading p{max-width:260px;line-height:1.4}}
 @media(max-width:390px){.sports-mini-rail{grid-template-columns:repeat(2,minmax(0,1fr))}.sports-mini-card:nth-child(n+5){display:none}.sports-feature{min-height:180px}}
+/* Hafif ilk çizim: kartlar ekrana yaklaştıkça çizilir, görseller ana iş parçacığını bekletmez. */
+.news-card{content-visibility:auto;contain-intrinsic-size:300px 360px}
 </style>
 </head>
 <body>
@@ -365,6 +367,8 @@ function makeCard(item) {
   const img = document.createElement("img");
   img.alt = item.title || "Haber görseli";
   img.loading = "lazy";
+  img.decoding = "async";
+  img.fetchPriority = "low";
   img.onerror = () => {
     if (img.dataset.fallbackApplied) return;
     img.dataset.fallbackApplied = "1";
@@ -786,7 +790,7 @@ async function fetchJsonWithTimeout(url, timeoutMs = 12000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const response = await fetch(url, {cache:"no-store", signal:controller.signal});
+    const response = await fetch(url, {cache:"default", signal:controller.signal});
     if (!response.ok) throw new Error("HTTP " + response.status);
     return await response.json();
   } finally {
@@ -808,7 +812,7 @@ function applyNewsData(data) {
   restartHeroTimer();
   refreshBreakingHero();
   if (!window.medyantepBreakingRefresh) {
-    window.medyantepBreakingRefresh = setInterval(refreshBreakingHero, 120000);
+    window.medyantepBreakingRefresh = setInterval(() => { if (!document.hidden) refreshBreakingHero(); }, 300000);
   }
   renderCornerColumns();
   renderVideoNews();
@@ -861,9 +865,9 @@ async function loadNews() {
 
     let data = null, lastError = null;
     const url = "./data/pending_news.json?v=" + Math.floor(Date.now() / 60000);
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = 0; attempt < 1; attempt++) {
       try {
-        const result = await fetchJsonWithTimeout(url, 12000);
+        const result = await fetchJsonWithTimeout(url, 7000);
         if (!Array.isArray(result)) throw new Error("Haber verisi liste biçiminde değil.");
         data = result;
         loadedFromNetwork = true;
@@ -871,7 +875,6 @@ async function loadNews() {
       } catch (error) {
         lastError = error;
         console.warn("Haber verisi yükleme denemesi " + (attempt + 1) + "/3 başarısız:", error);
-        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 700 * (attempt + 1)));
       }
     }
 
@@ -891,7 +894,7 @@ async function loadNews() {
         window.medyantepNewsRetry = setTimeout(() => {
           window.medyantepNewsRetry = null;
           loadNews();
-        }, 30000);
+        }, 15000);
       }
       console.warn("Canlı haber bağlantısı başarısız; kayıtlı haberler gösteriliyor:", lastError);
     } else {
@@ -911,14 +914,14 @@ async function loadNews() {
       window.medyantepNewsRetry = setTimeout(() => {
         window.medyantepNewsRetry = null;
         loadNews();
-      }, 30000);
+      }, 15000);
     }
   } finally {
     window.medyantepNewsLoading = false;
   }
 }
 if (!window.medyantepTickerRefresh) {
-  window.medyantepTickerRefresh = setInterval(updateBreakingTicker, 120000);
+  window.medyantepTickerRefresh = setInterval(() => { if (!document.hidden) updateBreakingTicker(); }, 300000);
 }
 document.getElementById("year").textContent = new Date().getFullYear();
 loadDailyHoroscope();
@@ -969,7 +972,7 @@ document.getElementById("searchForm").addEventListener("submit", event => {
   render();
 });
 loadNews();
-if (!window.medyantepNewsRefresh) window.medyantepNewsRefresh = setInterval(loadNews, 120000);
+if (!window.medyantepNewsRefresh) window.medyantepNewsRefresh = setInterval(() => { if (!document.hidden) loadNews(); }, 300000);
 </script>
 </body>
 </html>
