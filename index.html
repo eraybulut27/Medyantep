@@ -795,7 +795,12 @@ async function fetchJsonWithTimeout(url, timeoutMs = 12000) {
 }
 function applyNewsData(data) {
   if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
-  allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
+  const activeCutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
+  allNews = removeDuplicateStories(data.filter(item => {
+    if (!item || item.status !== "approved") return false;
+    const publishedAt = Date.parse(item.date || "") || Date.parse(item.collected_at || "");
+    return !Number.isFinite(publishedAt) || publishedAt >= activeCutoff;
+  }));
   featuredNews = balancedHomepageNews(allNews.filter(item => item.manual !== true), 12, 3);
   if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);
   currentHeroIndex = Math.min(currentHeroIndex, Math.max(featuredNews.length - 1, 0));
