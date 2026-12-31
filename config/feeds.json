@@ -6,6 +6,13 @@
   },
   "beslemeler": [
     {
+      "name": "Gaziantep Oluşum - Yerel Haberler",
+      "url": "https://news.google.com/rss/search?q=site%3Agaziantepolusum.com+Gaziantep&hl=tr&gl=TR&ceid=TR%3Atr",
+      "category": "Gaziantep",
+      "district": "",
+      "gaziantep_only": true
+    },
+    {
       "name": "Gaziantep Haberleri",
       "url": "https://news.google.com/rss/search?q=Gaziantep&hl=tr&gl=TR&ceid=TR:tr",
       "category": "Gaziantep"
