@@ -1,5 +1,820 @@
 [
   {
+    "id": "bb4ee662ccef2d633c99",
+    "title": "Derya Bakbak’ın acı günü",
+    "link": "https://www.gazianteppusula.com/haber/29430768/derya-bakbakin-aci-gunu",
+    "source": "Gaziantep Pusula",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "https://static.daktilo.com/sites/1152/uploads/2026/12/31/large/ekran-resmi-2026-12-31-1796911089.png",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 14:45:00 +0300",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:29.340495+00:00",
+    "trend_sources": [
+      "Gaziantep Pusula"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "504263dc7595b9186585",
+    "title": "Yurttaş partilerden umudunu kesiyor... Ankette dikkat çeken sonuçlar: 'Türkiye'nin sorunlarını hangi siyasi parti çözebilir?' - Cumhuriyet",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWFl5cEljQ0Y0dXp6TWxUNzVXcDRpMDVZTjBxQjZsWjRRVXV4WDZBa3YxdWx4cmdqYnF4N1J6dU9QR21JMndpTmVrSFdpMnQ1dVpQQzQyVThjTVV6R0RBMHhhNi02M0VtVTNLYXFFUG1vRjhDUlVvaW8yQUFSdlVUYmlkdmNPRjJvMDZqT0lQWHd1aWw0Q2ZFdzhCekFacnVhVlRBdWNFeEY2SHlmVXEyQzEtTElsVU01UGxpVDBwMk94QkpXS09pQm5RMmZTYzZ0X3lVc1k1dDBzZWVXcDlqZEdpY1FlcWFxalJhQjI0U24ydURKNEtN?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 24 Dec 2026 11:02:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.963998+00:00",
+    "trend_sources": [
+      "Türkiye Siyaset"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "30cdffac70e19d559266",
+    "title": "Özgür Özel'den Tunç Soyer'e ziyaret: 'Onunla birlikte olacağız' - Cumhuriyet",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE1jd2NWRThQZTBnMkxBMVl2X3R3dEhoWFI4ejR1ODhFSFd0R05UZWdLM3Rpb21GdTlWN0s5WE83emFiYmhUOElSZEZhNmtJTk1XQVMtdk5vVTJCanNveEpyV3hSaV9yMjd5NnhLM1hxTXU4MHRuTC12VDdNdS1FeVVvQlBpb1BKclpsRGxuMFpUMEdqNlprakZFbW1BWnhWN3FXR2VJT2I1Zw?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Wed, 30 Dec 2026 13:22:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.961073+00:00",
+    "trend_sources": [
+      "Türkiye Siyaset"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "1ef02a111b5f67077573",
+    "title": "Erdoğan'dan 2027 mesajı: Ekonomi, dış politika ve Terörsüz Türkiye vurgusu - Manşet Haber",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMjZPNUdxLWJxcWJKeF8xeTc2ZVBZWS0tU3dLaS1SU09iSXBkeGZVejA3N21rTFZGSkNGUHdVX0Y0bHZqenV0b05ocUFxRXR1Z3FFOTc1U19yREhjdExPdncyRm56amJLby05OGFUWEN0RzhLTENWQW1HRzlxUEFIenRNazRTUC1PbElRS2ZPckVBeldmVlk2dVdDSU13eWUyVm9KU0RYbVJLLWVrR09n?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Ekonomi",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:37:57 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.959189+00:00",
+    "trend_sources": [
+      "Türkiye Siyaset"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "9425b6f38691b4c1d3e0",
+    "title": "NewsPaper - Kanal B",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlhHNjJ6WW5sYnNlaUdLbDJCaEpnZ0MtaEI4ZHp3SklFclo2bWxiNWV1S01LeHdGUElFWFBjbDh3TEEyaHo5WC11X0loZ2ZlWEkzM2hqUjBKWVhaMnZEbGtjaFd0RDJELXZUcDl5ZktFZmJBMnhCNEd2TlRaYmsyTUhqRTE2VmJWcTA4d1ZuQkRLbGV0S25R?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 11:19:38 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.957657+00:00",
+    "trend_sources": [
+      "Türkiye Siyaset"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "8902839a3e7b386148e5",
+    "title": "Başdanışman Uçum'dan 'süreç' yazısı: 2027’de önemli ilerlemeler bekleniyor - Gazete Oksijen",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEVnUkFFMzBwUUNnTU5rNnEtZG51a0FwM1VWeGVCTjA0Sjl1alZVSUxTRDRGa3ZtV0VfeTh2V0tYOVhFanZOQTZ3ZksxandhXzVOTDR6Q1NBSGF2MlFHX0o5TElLNzlUeTRHZ1NYMEljUHRvdlB2bUU5VmFOUmdFQ2RaVi1VSm9UWjRZMjVFRzRuM1JMWGNHU0YySC1ka2FXbzZvZ1J0NkVVaU83Tnp3?oc=5",
+    "source": "Türkiye Siyaset",
+    "category": "Siyaset",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 07:34:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.957096+00:00",
+    "trend_sources": [
+      "Türkiye Siyaset"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "466e57f0a055fa386d68",
+    "title": "2027’de Türkiye ekonomisi (2) - Borsa Gundem",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GLUwzSzhnYll6ZnVqanJJalo2a2tLSFlZQjQwSjZkVTVEUlpDVkg2MXhFVzZSdldRU1VGYTdaU2tlNi12ZnhadEdwMndLWE5OTmNUbE9VaGRqTzdIZmlubEpiVEF2bEJW?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Ekonomi",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 04:44:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.395011+00:00",
+    "trend_sources": [
+      "Türkiye Gündemi"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "ed34f97b23a1eccc53dd",
+    "title": "Erdoğan: Terörsüz Türkiye sürecinde önemli mesafeler katettik - Adliye Haber",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVRaR0FlblY0cWhjdk4yM3huUFFfMm9fckw1U2l5Q3FhVThiSGwyME52bjVEOXExcWRoUGtsWkNfWWtacW80RmNUUVJVOWM4cktaYmo0b0xHc1l4SHlHWW5CUTY0VEgzMXNkSmozTGRSSVJEaml1VFVLbzdod0RpT3pQbjlyVjB6UXdjUkNLUk1mQk1pYjdR?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:26:37 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.394850+00:00",
+    "trend_sources": [
+      "Türkiye Gündemi"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "0e13b0a215362f8a8ae4",
+    "title": "Patronlar Dünyası'nın 2026 yılında Türk ve dünya basınında gündem yaratan özel haberleri - Patronlar Dünyası",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWNwbERoYTI0SEg1QXNmLVFobU1YbHZyZzBDSWQ5ZlNvY0UyZlRqamNVZW4zSEp3ZDlKeHFpekNOSGhFZjB6VjJSMFdLTWpEOGVsMUhHM1pRbnBfY2J4Q2dBU2l4NHIza0J1dExkbURfTktxMzRENWI5bGptVTIwenRmcnM2WDhDQ244OGQ2czZIbXZXU2ZhcjhnTkJpcGJtMUZVWlczM1dWYmREbGJFUUtleWk2QmpuQXB5Ug?oc=5",
+    "source": "Türkiye Gündemi",
+    "category": "Gündem",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:00:30 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:28.394522+00:00",
+    "trend_sources": [
+      "Türkiye Gündemi"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "18c4da573082096f0878",
+    "title": "Altun’dan, Gaziantep’in Kurtuluşunun 105. yıldönümü mesajı - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0ktOHp2Nm92QmNnYkh4SFpsaHFXYU9xY0VjVzVwdDJ5YW1BV3Qzc3Q2cXJ5SFNPRnNQYTlDbjlQX3ROOERKckJZRXFpRGNEUGdpRXR4QkluQjBaRThoc1NlemlaN2loYzZGcDVnY3pNVlByTVNscE5PaUp1QjNsY2xnZFlTdGp4SUFQNnhQTFJMbVVzbElkcGJoMmZwcW9JVUlLTjhVZkNLbXpf?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 24 Dec 2026 09:52:33 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.887616+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "4f77ced87c194f95206c",
+    "title": "Araban Ziraat Odası Başkanı Hasan Altun Serbest - BESNİ GÜNCEL",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzNpSk1OTmdQZmw2MXdfNGt4dXp1NGIwNDhHZ0pkZG1CSGM1bzBGX080Vk1TaWthSkY5NC1MWk96ZUpQcVBFb2RZVnRhdTk1a2ZXTnB6c1Y2dzhTNDZGaXdyd2ZKMnNPUHE5bDRNcVZ5VWMwSzdDUEF0Ymc5NkQwag?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "Araban",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Tue, 22 Dec 2026 11:49:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.887157+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "17fe6839252174541f7d",
+    "title": "Mehmet Kaya’dan Kaymakam Bilir’e hayırlı olsun ziyareti - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0hEZzJLb19wdk9uRE1Cb2pZSUtjQzZJQWpIRFhrbDZUZ2pvdm4yZlpWV3Mza1Y1NTlyYzNKcWxVWmsxbmFZZllMVlgtcE1rU1BuTnZOZS0xRjV4anNZY1VjamFiZUhrd2FuOW9SYmdmaWdLaEZZZm5SWlpQSFRNd0JZaHFyRUhnSmlrQS03T1VsanozaFUxcmdrNTFzcUQ4RXZjNXlXZ3FaNWc?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Fri, 25 Dec 2026 07:01:34 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.886907+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "41ad61fb5b6f4acfe3fa",
+    "title": "Altun’dan Arabanlı çiftçilere ÇKS uyarısı - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjRkSDVZd3c5QkFxZWFmVUY0aTMzZ0wtWjlwYjNUdlBBUVY2dXFlLUg4ZGduSkEzMGE4MUQ1R3MtZlFPc2oyM1Bjbmx4UngwbklnX09oVjRKbWZoRFlodkJTZWNEdV9BVzM1T1QzTXNpZGhsYVV2U2ltUTJfU0QtWUFlNVJ0UEU5M0NIOUtQUmZXQU5GNTVKNnV3?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "Araban",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Mon, 28 Dec 2026 07:57:20 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.886474+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "7a9e230ba52700508e92",
+    "title": "Atilla Sarıkaya’dan yeni yıl mesajı - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaU9lUDZwSVFkRDlpM0tCTmZ0RUpnelROT0RYM1R2SHlkRnZ6TkQwSGJDenpPUDlPMk5nWTBSNXBvUGJla2xvVFJGeXpUVk5sMTQ1aUc2NEFvd2daMmZBbEVPLXBFd2hSbUltNFZFQW1oMC01bEI5M0lORk5PMnVNZlZaSzBUVF9UWVRncFZxSmdEQQ?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 08:38:22 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.886054+00:00",
+    "trend_sources": [
+      "Araban Haberleri",
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 2
+  },
+  {
+    "id": "3fb8d67b866aa34ce669",
+    "title": "Araban'da yılbaşı tedbirleri toplantısı yapıldı - Habertürk",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGl3cEpaRUxGWmZfb1Z4MkJPZEM4am5NeVBqU3NCQl9rX0lvS3lkR1hZMUtTTV9pX1hySGhrdWJZWVpDMmhrWDdFSEVJNlJaVWlCMnNMLTRyQzVvQzBTTE5UejFDSXZUTVlMLWNHQnBPMjh5ZW1VVkU1dmlCam1OeGx0RkN1eFpnV05CcTVQNjBlcElMVUtvQU9DTUFhYUVQMmhNNFBvS0RueFB2b2l4VkVzSQ?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "Araban",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Wed, 30 Dec 2026 08:00:23 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.885744+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "2424c51bf9867895f9ae",
+    "title": "Gaziantep'in Araban ilçesinde 300 fidan dikildi - Habertürk",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmVLLUZuTmk0ZW5PcFM4elBfSGlRZGNwQ0pYRkhWNDdpZlU0dVNsbk5SNzJOb082MWc1TnJoVmYwSV94bjlGVjVsSTlUeE5pZlJpUERlYWktZGFKaHUtakJCaEZUWUxNYXBfbDRPVWdWNXhOODRIdHZ2N0JWMlh6dE9VbW5IQ093WG85M3Qyb251QQ?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "Araban",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Sat, 26 Dec 2026 10:50:20 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.885275+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "941473aa6dafdd191d80",
+    "title": "Kahramanmaraş ve Gaziantep’te 2 Milyon Fidan Toprakla Buluştu - Aksu TV Haber",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVR1R1lrc2pIRHcxUy00ek9hZ3FKTVpZMWpWS2Q1cEFleXJlWEt1TjZFT3Z4VlJUaUhwdzVnNnc0aC1IXzVwbDBXMkRibjVtQUM3S3NlZURqQXZCUTdrYk1sVnVPVWFVVVZaakwyOUt2WG93RzNJUGtMZWd5S1BtM1RDMHJnUGNkQllfU2kxeEVCZw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 10:24:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.259526+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "15454800502370f4ceab",
+    "title": "Gaziantep ve Kahramanmaraş’ta 2026’da yaklaşık 2 milyon fidan dikildi - Yeşil Afşin Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTBudjQzYzRPWTlLMWNmalhTWjZyS1ZlN010RWVXSjREemFFeURzWGktUzcyUlExRlpidmRvRjZaS1NzZ3FtLVlneG43X2l1RUVoaEZPUUoxMndPRVdQOElHVDZtejlVbGdaa3ZiRG9ITFdFNUEtS2pnZHlhTkNXTHZYWGxlVTZ2SXYySVc2eTMzRFZoRWxvOWNB?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 11:01:05 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.259110+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "e1b001c23ed46f6b8a97",
+    "title": "Mauro Icardi'den Gaziantep FK başkanına: Stadyumun girişine heykelimi dikmeli - Yeniçağ Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbGZuZlVxMmMzMjVGbWhvTE1mM0Jzd2FLYndKeGE1TkVJSEN2cGpMWTR1R1A4OVFQRy1ZenA4bmN3WTl5UFo5ajV2SFNGLWk4a2tMWm9UVkx4QnhjZlFvZDgxODhNeElHWDRDOTVTUF9JOHhxT1Y2VDlqWThNYVVON3pPQUpFY3A4MDJ4RkN2WHJ2bTl2UVR0NnZ6c1cyUHdhUjZXX3FXcVVnUVNTWkk3ZGxMRjB0SmktOWhDYQ?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 07:29:18 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.257626+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "b9fc9a4072483a65d5a0",
+    "title": "Gaziantep'te akademisyen üniversitenin bahçesinde ölü bulundu - KARAR",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3JDdlBTalQtVWFLMklRMm03MlNXUmwwb1pPSUxTZ2IyT3Jja0FWUUxDQWFTZmRPLW1EUEZGVlI5SmQyaWVVTXhGVlgyTXFEMXh6UkZVWkc2aHZRWDNsZ0dRbF8wUWstZnoxbFlqNFJLNzNpalFKaEh2X0dDWnBOaDktLS1OV01adWlKdEE4ZTB5bGtEUDlEWktSbVQ4a2pHOXVYNWR5cFpadw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Eğitim",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Tue, 29 Dec 2026 12:44:41 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.256433+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "33d48d82df64b614f141",
+    "title": "Gaziantep FK’ye transfer olacak mı? Mauro Icardi sessizliğini bozdu: “Başkan heykelimi diksin” - tv100 Haber",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS2xucnRMLXlsdHRPV05UN2V5MXFHYnZHbFktVHZFVDZJMVZRWGdEUFVVSEk4Y01peWhHR3k0TWFKV284X2tQMWhtU0pYNFpsUG9WUGdxdVBudE9WQzhRR01ZM2NYUmtZNlpTM2pybjZ1UjNaUHk5Y0trSzdTdUNsM1c3eGJqYU43SF82VFJENEhzekkzSk00aExCZ1lwQmNTRXBBYmpCV0ZaZE9WX1JLVjlKTmxsdC1hUE1WSmtSbWJLRm1LSnM2czFsUzJjU3JRRUZUQ3RR?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 05:21:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.256277+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "44610da153dc0a272c12",
+    "title": "Gaziantep FK'dan Icardi açıklaması: Süper Lig'e dönüş iddialarına yanıt - İnternet Haber",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVhyS2ZBeXJzQ1ZMbHZnQzlXNjhnRlNaQVkzc0pmSEZtcUh2Q1J6Q0hZLUkyZDYwb3UycmhQNjh0Qjh6UDl0bk55LVlHXzgxeEpfblFzVG5yZTBFdFp6T0lVc2c4XzJ4aGYyQUZYUkkzdmFMSGVURGVPOEpnbjFrY0xDQTRUdVp6ZktZa1NNQ2V4ZVVXZVlSbl9CNHNMZTFwS3RobjVLUFZEWlZPOFZGTg?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Tue, 29 Dec 2026 17:21:10 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.256118+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "f4440ac61e1b5f8cbf96",
+    "title": "Asce Gayrimenkul shared the valuation report for its land in Gaziantep - Borsatek",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RX3ZKY3AySjRhcEZjX25fWGZXR1V2R2ZSZTRHNEZCNmdQWmxZdXFZNV9WOG5SdDA5a1BoeGEyWUNjZHBSOXlpY0tia1FtYV9Qc255M1VjbEQyY19EbzRhVUdwMUxFY2ZWajlQdTdDaFdEZ3prTGZ5OA?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Wed, 30 Dec 2026 13:43:51 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.255438+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "0adb4e21fdb61f31f72e",
+    "title": "Şehitkamil’de gıda işletmelerinde yılbaşı denetimleri - Gaziantep - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGxTUE0tamVpemlnNEpRQlZoWUQwTk1ZVC1tcEZiYjVBVHVXaGkxUy1hczJoVHJQSGx3LVNtZ1Q1OU1WMDVJSEY2UVZNT1dYWkplQ0I2RFU2VGpTN2pWSExEeTM3UFVoRGZNT2JNcjNDODM3NFM2bURuY25JbWF6NENzVW51cTBWNndUdG95dTdPNVBKUEQ1UFRHNVkySW5ZVFplYm5B0gFXQVVfeXFMTjVGU0xhd3ZGV1pONzVLTWlmV1NPSTFKYlBESl9ZdWNKTXZxU3R5Tmx3YzVuejB0aklhM21OQnVkeS1nc1dMNzcxQTB2ZjI5b1ZNWFlWQTA0?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "Şehitkamil",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:22:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.254082+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "7c1d44e78f3c4ea69889",
+    "title": "Medıcal Poınt Gaziantep Hastanesi, 2027 yılını coşkuyla karşıladı - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3l5Qi16cExocXQ5clFTSTBEbWo3dW5leUt6ZDJzR09QZmpBeU5nUzFfSlJ2MVZFMmJZODZfZklrSTBDcVBNc0t5dUVfR1JKdy0tUlRiajd1MkM1YkFzdmMxekFmb0Yxb0tWT29nX00yX0luSU9WeHQ3RnktMTk2cW5hQS02UDZVTUxSS3ozVFdNTmNXY2NWUTFuREhsRUhBSTZCZUV4bDHSAVdBVV95cUxOTHhiTXZYX0FqT1FXZG4tYlcyd2lrcXdOOXBnVkZBdUx3NmJRbFo2M3RZUURUQXlOZUtTWVBJU0NlbGt0am1sUGlKRktGbnlsRnNxcXAtWDQ?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Sağlık",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 08:26:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.253917+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "dce51dffdda716e34963",
+    "title": "Özel Hatem Hastanesi Yönetim Kurulu Başkanı Aytaç’tan yeni yıl mesajı - Gaziantep - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHNmMEszM0RISFJFNVdoM1RUMDlSR2tfbDlVbVdyOVdpQ0pZWkp4T2h2VDVSbURnZzNjTl80XzBCUnpYLTNYTE55MF9sYUkxbGNDUHIwTFdCYWVTcTZ1cEp4STFGVmxsSnRzODZaTWpDeUxMNVBPOWhxM2k3RVhxanNpX0dYUm12VGgwS01waVMtU2FDcVpobEVOV2lPMzVXcm5oUTNBellINnAwVXFkc2c2Y0c4VmRpdzU00gFXQVVfeXFMT0FNUE03RG92YW5jRjFNQ1k1NXRpQk5fLVR5c2IyaWlsN0xCQWUxanZyRzZIeFVpdUp3UmZuRDI3Wk5hSkcya3l5SXloY0FRejNORGVxdTFR?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Sağlık",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 08:17:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.253472+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "95f032c7f9d8c3458d28",
+    "title": "Son Dakika Gaziantep'te işçiler ŞOK yaşadı - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0dBR0tleXl4eUVWb1hFTjFNUkhDbDNpV1dzSUY5czlhVTRUcEI5V3VNNU45LUtDRzc4Ukd3dEV4LVZROGUwWlRaYUxBLUdheUs2Y19tSEZYOEVGN1FibE44Q25uYXBNbG5KYXN3LXlEMXBrekNXVFVCOEw2WWxIcGFGUnZKTFV1WkpsLW5ReEdRd9IBlwFBVV95cUxQaHhhRU9aT2JlclZuSHd0RHZ6SmNHYW1NZ1lEQkJZZFNrYUZFYjREbHUtd29EMXJabjZNbDZla1dnT1RWOTUtQkN1WG1TeXZyZEZrbl9VMEFGM1R3OHJab2FQNEMzWnk4cFV0QUpEQXJ2NzJkMVFpTlJuOGRtRW1ubENMaWFOT1ZPV1dvZmFBQXlBQXZSYnE0?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:15:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.253302+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "80ac2b2dcf1195512281",
+    "title": "Diyet Uzmanı Özge Başkülekçi: \"Yeni yıla sağlıklı başlayın\" - Gaziantep - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3ZsM25aN2hhbE9rekhFb0lIRWhFdzBsbW9qRlM0eDRCbWhicWFFQmFfanJhYTNLbnd5bmx3ZVNRc0dHQjlXbExqcHB2Nkg0ck5wNGlqOUE5ejBSaTRTUG5waXhFN3RscFBjakpaZWk0N3NMUUdnVm9mV2ppWVc1VlFoWFZHbC1aaVFyQksxX0MwMFlqMVd2eUdRR01NbGlQZ1lDOE5ZWmprZDDSAVdBVV95cUxOc0FCNURHYVNzS3hQRkY0bjFaaGZaeGpNNnRtdHlMTFROd0R2ajcwdlRVelVuS1F1Z1I3QnNEeGRBNnB3aG51WWhRRnhTY1ZKMEY5U2hyc2c?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Sağlık",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 08:21:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.252569+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "cd8655225462b516005f",
+    "title": "Mauro Icardi'den Gaziantep FK iddialarına olay yanıt! \"Heykelimi dikmeliler\" - Fotomaç",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdk9MTzNScDFfdFBITVVlaDBvVG5fbzRyTlRXUkpFVHVZaFg0RnVLcFk3bmgtalB0VjFWS2VXZkpwdjllNmdnbGR2UkVWMUY2d1VqU0lvZm1ndkN3NUpGbjJWWlhJazVHZzc1T1JrYkZDOUxacWJxYV9ubnhSSjQ4S3dLR1A1SkJGR3VDZXpUdjZPcGo4NEtaMmtzdXB4ZE5SZTBaaElpc3pBbFdaZjlzSDFncHVuXzVG0gG-AUFVX3lxTFBsY000cVFhdGNzVnhBUkJHU1djRUxTUm5qWEszS21UQUpWZHd4Mjd3b204Q1pZZFVjRl9IVmRiUTJnQmU2NVljbk1xWnhOTEk4TUExWDZYNW1WQXU5TjNMZGZGQzU1RlRIV1ZGbnNUQWxLRDcyYUJXLWltR2x0aEFfaUNpTUgzLTJpMkxmaEl2dDlraHBPU3NEUU5qTjZ2bmlmRUs3UUZxQ2ZCWjdrcVJzclBxNHVlOU03aW5JM3c?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 06:38:32 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.252401+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "222eaafab8b63eeff4e4",
+    "title": "Icardi'den Gaziantep FK transferi iddialarına tepki çeken yanıt: 'Stadın girişine heykelimi dikmeli' - Haber3",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlNaSFZ4allzdFdKbUxyTXREZ3l3dFNOMWgxa2xCSFdzbXRueWplelBDd29jZU1IZW51dExZcjdESGtEU1ZpSjBTd0lrSC1tVnV2X1NKY0FjeUtzRjNWUHJuYkNKOVIycGlqVzZPMUpCNDZuSU03OHBBbk1rZS1rNHc2cDFmbEVGRFZCcGlHMjVtNnVKeHJKVllCSFcxMlM0cUVCcDIxY1ZzT192dE5yNk1zSlpZenhuelpkZGd0ZHlEWVZwbXJ1eUxCWU1kQmRyb0FoQ0Z6TW1OUkJrcEtrb1BUVlUyTS03Ymw2U2VtVGo3SHp3UkxHag?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 06:54:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.251856+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "33c541bc380ed604c974",
+    "title": "Icardi'den Gaziantep FK açıklaması - KARAR",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVWlic2o5THdFY1BEVldpSmZrbklDVnB1UG4yWTBvUW9CZ0pLQTBicEZZWlBrSUc5QUhFdktnX1hldUM2UXRybzVmc1RuM3F1dk9vQ1JlR05ZZ1hXZ2FBN0M2bV8wZl8tMFZJZlhMSEJtYWE4dklNeTJsZzcxLVNxaHAzN1Q?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "2026-12-31T12:00:27.083023+00:00",
+    "fallback_attempts": 1,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 06:25:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:27.250300+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "dc5c8b374e7a6b5ecb87",
+    "title": "Icardi'den olay Gaziantep FK açıklaması: Başkan heykelimi dikmek zorunda! - Habertürk",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRl94RmJVMHo1UURMQ3NrZTlZdnhXdC1KUGhlc1VObkM4dXVsSE1RMDV5aHpaTkl1SzZRRTdvdmw2am9RbDZyMEM1bEJxX1ozY3pBSndEcE1nZjZSVVJIWmh1RFNUdGpuRG9KWUkwNnhJb0ZoRGd5cDMtZHl0OEJwek4tUG0zSzBHdVNyU19jQUtlQTZzZnJIZVpXS2IxSHRwZUJkbWw1VG1KVHBTZjM4?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "2026-12-31T12:00:26.651447+00:00",
+    "fallback_attempts": 1,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 07:56:45 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:26.934535+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "bc3bc7eafb39febd1c73",
+    "title": "Gaziantep'te 4 yeni modern hastane hizmete açıldı, sağlık kapasitesi güçlendi - Haberler",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcHVmRHZMSFRmd1lhWUhsbDNmRXhjNVdQYWU0RHY5d2k0VE4wek83MlZxTGhDNnlObEtwYjNodmFwRDViTG1LZWhlS0RXekpnME5YZFRJaVE3ZFBsLXVoSU1nVnRvYy01UHB3Z1NOcjJkOWlNODF1STl6NWZHLWc4Ym5KT01KQl9KczQyODY5bm4tc2ZnNmxJZi1saTFpbTTSAZsBQVVfeXFMTzFraVdNU2ZtNWdCVzhfRFhjcDNUdVB6Yl8xTnZ0dmNWOFRGQVpoM1d1NUdldXREa3hBdk04WGlCQUIxMFJraEFYVHcxYzFoZzFsWHFsTk1zSG9xX3pRa2VLMzA5NFE4ZlBWOGdxYTkxNG5iNFljVGRXcW1FSGRsbTZPRzZ2enJjZFJVSHF3WWxhMlE1OTV0dVZGV00?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Sağlık",
+    "district": "",
+    "image_url": "https://live.staticflickr.com/7425/12316155713_6088250c6d_b.jpg",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "2026-12-31T12:00:26.180149+00:00",
+    "fallback_attempts": 1,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 08:12:03 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:26.651097+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "5ff781beb8e70227c9b9",
+    "title": "GTO Aralık ayı meclis toplantısı gerçekleştirildi - Gaziantep - Mersin Haber",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0NORURDQlBJVmg5d0FibWJYWWlZdEVXR1o2Q3VrRUN1QTAxeHNlaTJ4ZTJ2X3J4YU1DWGlwTDhPTnQzSTJYZ09TdFpRenVXWUhuNzlDU09sZkpuSTVKOFFUZW12RVkxSFZFTzNQLVJCbGJXaDJ1bXV6TGpsa0FlYlVhRVQ0WU5xaG5SaWFoUlN3R09POGJKd1lKQ2w5ejFKNFHSAVdBVV95cUxNaHhmMVg0Sy1EWHdicUVmajBfZ3A1MnhMMUVvbGFJcHRfUUswc2E2dmVBRnlCbGpVQktHNHVjOWZCMWVZdVFvZk9pSFlJbUx0MjBLRThSekE?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "2026-12-31T12:00:24.914526+00:00",
+    "fallback_attempts": 1,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:09:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:25.417813+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "7eb85bde45ff0fb20ab4",
+    "title": "Gece yarısı açıkladı Mauro Icardi den Gaziantep FK yanıtı - beinsports.com.tr",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2F0VHZLMmpWd2g1MlNDcTNsVUQ3S3RfTlN3ZkhvcTlBYjJ0dy1OOVU0eEoxRHRYUjRETE1mSm8zbmppVmxFOGJUYXZiYUZxNkl4eDc1Sk5yTkVyckFUMTNWT25oTG9aYmVLMm5rTEV5c1JBVVpSRG9CZm9jc3FwRHJUWjJEdFlGVGFMUzhnekRzQdIBogFBVV95cUxQTzFoWktXX3FQS0lnRDZtY09ScFIyMUpPMDBXd21adGpUZXZXdklwcHJESHA3UUtHNm1CX2JsVVlTZEozR0gzSVUtUnhQUW5fN3o2WDVmZ3BmbVdHWjRQRHZ2Wi1Pc3NiaWxjRTg4eDhDQ0tnOHRxYzc1U0JhMFRQcXhSRW03Vmx2UUV0NTZOeU80aGdoelJJZ1pNWEFna3VTcmc?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "https://beinsports.com.tr/svg/layout/live.svg",
+    "video_url": "",
+    "image_last_attempt": "2026-12-31T12:00:15.923389+00:00",
+    "image_attempts": 1,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 09:11:04 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T12:00:17.923663+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "9379f9ba9db47e92f207",
+    "title": "Şahin: \"2027, her yönüyle Gaziantep'in yılı olacak\" - Habertürk",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFZwUkxNS2VLUDZRbngxZW9PblFhNWNPZGpwckF3R2tqRU93bElPcHpQelV3Yk43YWtSUERteTdHX3JCTFJERENfRXBQOWJpV3BYU3ZFZ3hzQVBnZG4ybWNFUHlBQmNpVjVmb1RTQ2kzYk1TV1hWblFnaTNZSGhBalB4RWFQWTBfODVzZm1CdW9fREhCb1RRTVJtUnpzcFVqZWxEY0hEeFZrQktPcVE0Tjhwdw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "2026-12-31T11:59:45.131773+00:00",
+    "image_attempts": 1,
+    "fallback_last_attempt": "2026-12-31T11:59:47.131936+00:00",
+    "fallback_attempts": 1,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 08:32:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T11:59:47.949735+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "b4cad60ce53f81c900b2",
+    "title": "Transfer iddiaları Icardi'yi çileden çıkardı: 'Gaziantep'in başkanı heykelimi dikmeli' - Sözcü Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXRRVVhLRFZnV3NhLWROMmhxRDh6bEFiUXVZa1hrWHJQNnUxR016TGNUWmhzdXFSd0pkU1YxYXltLVh4OFlkZGdyRHR5Q2ZxNDdlTUFVM2JRakFXaWdGNGk5RlhkRWdLaFkwWHN6N25TMVZqV3dWNVRfNUo4d2RtZ3FDTFNRQlNFdVRGN0ZB?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "https://www.sozcu.com.tr/static/web/assets/sy-anasayfa.jpg",
+    "video_url": "",
+    "image_last_attempt": "2026-12-31T11:59:23.026809+00:00",
+    "image_attempts": 1,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Thu, 31 Dec 2026 05:54:00 GMT",
+    "status": "pending",
+    "collected_at": "2026-12-31T11:59:25.027065+00:00",
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
     "id": "3537912c428101a450fa",
     "title": "Fedaioğlu’ndan yeni yıl ve Mekke’nin Fethi mesajı",
     "link": "https://www.gazianteppusula.com/haber/29430092/fedaioglundan-yeni-yil-ve-mekkenin-fethi-mesaji",
@@ -154,50 +969,6 @@
     "trend_score": 1
   },
   {
-    "id": "d947937dd99b2edc1180",
-    "title": "Cumhurbaşkanı Erdoğan’dan 2027 yeni yıl mesajı! Ekonomi ve Terörsüz Türkiye vurgusu - Haberton",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbm5vajFmYTRySnBzUkVJUGZwZF9YbDF5X2xoY1ZhclNLNGM4MC1fSWtJLXc2blFzQVJVbVhvZ2hoY2dYUkJyY3dnTUlNZVNCdUNRelZxWlBscmFnaFQwVms4VGNVS1EyT2tiSTNZMUE2d2tWcGRuUzNsVE5BUFVkbGxkcDBId1ZkNFBsYndHTWNjSm8tRElmajZVNFNJbktQd0NHbjNn?oc=5",
-    "source": "Türkiye Siyaset",
-    "category": "Ekonomi",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 09:04:49 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:40.971485+00:00",
-    "trend_sources": [
-      "Türkiye Siyaset"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "eb9ebc4576ffdd944ac2",
-    "title": "Mehmet Uçum'dan 2027 mesajı! Süreçte önemli ilerlemeler bekleniyor - Manşet Haber",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNGM2WWsxSDNqNjVUOFFMajBDblhjZ0RobENHcl9MQW4zMVpLSlRvYXpzdWRvbnRHNmltUDk2OHpxODhZX2FNaF9wOTk0eXIzbnlCU1FDbEpOR1FZNWhEOElRem14VlVPUkdoVzBXd1lwdUZwUUVGV0R4dllwbjVaZFVXRUp3Q3YzN3JyNDhPb0piMXJFRDREMHZoeUlPSEYtUGZueXBB?oc=5",
-    "source": "Türkiye Siyaset",
-    "category": "Siyaset",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:46:02 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:40.971325+00:00",
-    "trend_sources": [
-      "Türkiye Siyaset"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "71282e293e4b535ba0cd",
     "title": "İmralı’da oluşturulan kurul nasıl çalışacak? - Rudaw",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3JUcTh3UjctdUlDTl9yeERNdDFrTXdJY2o5U0lTSS1MU1hqNW5DX3hNZkhMQTM4ejFMRjhoS0ZZZTg4aFpVRGwxQTl2WG95eFc0WllnZGJmN3EwRGpyNEd2bGg3ZThhYlZqU01hUzJlZUdjaW9RYWZ6a05wR2hPYWFyVTdRMUJOak1RTS00WFVCMUZjWk4wOFdiTW1abUpTa25fejZrbGwxVE1QWU9pQmdOeFJKbmx2cjFWMEVwd0xTbm1qdFhIa1N5S3RaZw?oc=5",
@@ -264,28 +1035,6 @@
     "trend_score": 1
   },
   {
-    "id": "c9615a5a9ec0d4572c94",
-    "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik - Sabah",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnBUNE9ieUd5d1AxMFlVNDdkS0d4cHZLZWZQemVhSk9Pd1JDd01iR2ZoeGNzMExLTVdTZTk4Sm9HS1lwX3NkYWoxWV80Zzh3eEtZS1JXRThDTXBwQzVOZzdra01oUThMNy1NVWJXM2dOZ1VjZVRMcW05LU5aWlNDRjVEUkRaQnEwRm5OdTFTeklqTXkzcG5Nc3FJelQweWctaHk1STVIYkRwMGRGSzNHalpaa3BrOE1feUJyUWhR0gHAAUFVX3lxTE54NXZGbkJFaTVGVGtrTmoteC03RDh4dVRLMy1rcERnLWtLVFNHdzU0b3VNLVRIOFE2WG9mTEU0eW5YTlJuQWZ4c19Sb1Q0bXllN1ZMYTQ0S1BSRlF0RU0zRkdNNlh3YnBaMi1KZ1NzV1RYRjRYU2kxN19acE9rbnZDT3FMTG1iMDFjc1plRWR5M2NGUTN0RU9wRzF5ZUh5bVBnd0JmVnVEODl5VUJ0R2NGbl9vR29ZVUtMUVRvTUZZcQ?oc=5",
-    "source": "Türkiye Gündemi",
-    "category": "Gündem",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 09:02:12 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:40.528106+00:00",
-    "trend_sources": [
-      "Türkiye Gündemi"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "4b2eb018932a57bc25d2",
     "title": "Türkiye onu konuşuyor! Serkan Civa videoları gündem! Çek Mustafa - Samsun Kent Haber",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQThGMF9Lak15TDE1TTJ0clJlNVMza3AtN1V6MlRFa3gzTlV6WVFmeWtyWDZlSVZqdWhsdnBnWnJVZWNvZ0R1MDhyanhkZU42X1FxMi1OdUduSmVFZHlxZ0d6b1JxWUNwZloxNFphdVB1azllWjFjSUh4eHE5OGFQVjg5MUt1cTBoZWN5TEhYdzZzdXZZSWtiTzdVWXhmdTk4aTgtNlFTNA?oc=5",
@@ -308,50 +1057,6 @@
     "trend_score": 1
   },
   {
-    "id": "2b56f4f992781ce549e4",
-    "title": "Araban Ziraat Odası Başkanı Hasan Altun tahliye edildi - Medya Gazete",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYkNZZ2QtU3NmVGhlZWdHRjFFM2haXzBCdVBSVFpYWVd5Tjk4aVhJbUtYMVl5RzhoZWdOaXd4MVhraHJlZHJodW9NN1BNWkxzeF9fZjFwRFV0aHpiaGlHWVEtd2lBcXRIWkM3NFpGOTZrZmh0LXBVVEc1andoQnRtOU5RN1M0Zi1aaWFwSWlVR3pLQQ?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "Araban",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Tue, 22 Dec 2026 11:45:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.985847+00:00",
-    "trend_sources": [
-      "Araban Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "69d2c8d9d204dac2f366",
-    "title": "Kaya’dan Gaziantep’in kurtuluşunun 105’inci yıldönümü mesajı - iha.com.tr",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUxEU1FQX2I4NS1wTVd6c01pSEtJWnBuY0gtN1BnOXhnRlhiZU1mbTNiak04Qmlyb2xsSHQyd2hIWXh1b1VfOGFMMzVLbVVBRjlZTUNiUkpDQUlwMUpJQzdYVkRQVlU2Y3pXQ1FYOGhwbWI4amhzUTUwMDZwR19TVngwNzZGMTJGNFB1NnNRNGhpYnRnQlN5VFp0X2g2T3FqZ2J4Z0E3VTBzWllBUXpHMA?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 24 Dec 2026 07:52:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.985656+00:00",
-    "trend_sources": [
-      "Araban Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "4868f6cd8d8eb1bc9ebf",
     "title": "Araban’da muhtarlar toplantısı gerçekleştirildi - Besni Ekspres",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXdiMG9EV3psSjJIbDhOMEJpWEdLam1BUGtyNGk3RXJZOTRiRGdINUVyU0o1Ulhja2JldHdRRGtRcWsycGpwR24tVnAzUVdMczZ6LXNUazJYdE1SWWQyRXF2ei1GYk1zeVZfWXVoV0w5cWZrYnR0b0lfdUY2UmNjaFp3UFlzd2fSAY8BQVVfeXFMUDl6aVljcTh6UjRVeUF1ZWlac3otQzJSV0c3cnhzb2N2eFpCTHdKZEE5SDluMWE0YXQ4akVqUTgyYUh5cHllNGxBMVp4YktjOHM3YXg1bGNsT1hHLW5MTUVaYTZXeFRkUzkwNGJ3eWlKZFBhNXVIdDRSZkcwaVJXb2p4ZDd2NE02RlZwSGhjQXM?oc=5",
@@ -370,117 +1075,6 @@
     "collected_at": "2026-12-31T11:18:39.985376+00:00",
     "trend_sources": [
       "Araban Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "e8c4e6bae38fd58dc148",
-    "title": "Altun'dan Arabanlı çiftçilere ÇKS uyarısı - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVFOWE9BM0dhZm5UNVBoVFdJaXlVeFNVUkU3YU9vY2lienctYTNxc21yRExjaVBaMUo3VXdSbUJmLVg1cWljZVdrajVDVFplVDFJMHRvdXdTM3ZXR2t4TU82XzlQOUwyUmV2V1RMUGhTaTJTMWkxUTlUMmZDbXFjV2FyUGJIVzU1Q2U4Y1h1ZTJDZG94anprR2VnN2tZSkpEa0NkbjFUX2pSWVk?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "Araban",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Mon, 28 Dec 2026 07:58:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.984344+00:00",
-    "trend_sources": [
-      "Araban Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "adabe2859eb62662e3cd",
-    "title": "Gaziantep'in Araban ilçesinde 300 fidan dikildi - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0FubWdtZXJnVXRIZ2RBQkkxYmw4cENJYWY1Wk1PdGN4WFBrM2dVOVFIMXN1U1g2aElyQVZYSzRWTXRkbFVLcXlidnF4RWMtWm0ta05tRVdXZVlLTHlMWS1adzhBYTVFNlNvb3h6R0dJcjBNR2huWVQxdHdEQWVrT2xiTzRDanJwRzhOcndYd042WjBHcFptNUQtUHpZWEtuRG1NTWVwcFBZMGJGUHQtQnEtMA?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "Araban",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Sat, 26 Dec 2026 08:32:28 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.984167+00:00",
-    "trend_sources": [
-      "Araban Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "32b03dc9a9a59becd744",
-    "title": "Hasan Altun’dan yeni yıl mesajı - İhlas Haber Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTl85eDd6cjlpeDF2bkhmSVN0OXdJYjJFRWc3eUFGdExUbzdqWDNMa2FtZEhUTjNQUTVrNjJ6dWZYbUwxZW5nQ19XQ1RQT3lzZUdFWjJSMjZmekN4Z01aV2xGZV9BbGRTcUdER0gxYmItZ2R0S0tVWkltMXp4OXFDRjlXdmZCaWlkbG1VUQ?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:41:12 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.983616+00:00",
-    "trend_sources": [
-      "Araban Haberleri",
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 2
-  },
-  {
-    "id": "f853bf04e9351bf3e0e3",
-    "title": "Araban'da yılbaşı tedbirleri toplantısı yapıldı - Milliyet",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2x6WlNxdTZYeEZZb1hiMlNxMXNpRDIwSl83WDdvZDBxdlBDVlNzNzRDbzhSY1QzcGJCSGNmdjJ6WlFiT1c0NktDLWdBdWJhQ1FxWlFDbk5IYWdxLTltNGg2Y2RKVUgwR1ZjZGRqYVpKUGxlVzZBbkJFZ3dCM3VsTVNFem5zMzMyMHVHVld1Qm5saDJBalRneXZtQUo3am9uQUlpRno2QWN4YlE?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "Araban",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Wed, 30 Dec 2026 08:00:23 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.983434+00:00",
-    "trend_sources": [
-      "Araban Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "dc2b1d0226c3d25bb246",
-    "title": "Şahin: \"2027, her yönüyle Gaziantep’in yılı olacak\" - İhlas Haber Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVpYdGsxX0xCbFhOS3ZWZ2JNWXA3TFdoV0VIaTdSQlVldmk3Y3NGcTlRdlB4TGV2R3R6b1lIdGM1d2xaQjRQY1JTZjdtVlNaclpBRUtKWXZOUGt3TldELVFmQXp3UjdfZmdOZ2t6akdaUVJ3eThfNDJScVRqQVJzWE92NzhJbGRRbFJUeHhDRUlBTE9BV09zRE9pd1pPRkV4alE?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:32:18 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.528107+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
     ],
     "trend_score": 1
   },
@@ -573,72 +1167,6 @@
     "trend_score": 1
   },
   {
-    "id": "604e6ab83157be435c8c",
-    "title": "Icardi'den Gaziantep FK iddialarına çok konuşulacak yanıt - Aydınlık",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2xHVzgxSk1MMzB1WlBna0QyQWlCYmpwWm9PVG5IS3FRSTNIT1VwZUhwMkV3LWJ3bXJGbVlFb1BMc0Y0WDNLVUlHb29rOFVqdmt3R0dJRl90aXpEUERLNGp3elVLalFCMzZjVzVrcnp2VGxaVWs3VGw5ZkNjTUY0SmpadTFCOGg2MTZrY1lsYmIwdUgzS21tZXA5SzhtUQ?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 06:50:08 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.525813+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "eff894d81d443725de64",
-    "title": "Gaziantep'te üniversite bahçesinde şüpheli olay: Akademisyen ölü bulundu - Mynet",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzdfeDNXOTdWSnc4LTlVejJKcnZ5UmVBbHhybWhTVVhlYjBZZmtGbnU3S2YxUkJ2cmM2Q29MbFRJZGRYQ0VsN0VxeVdvbFF3cVR5MDVJd21abWlsb1NoclowbGdIRzlFREVlMTFOOFYxbS11elpFWl83WlNaa0tMLXhZNWV1S2tweEpBZkIyVm8zanlXRHZHVm8xUnVPNU0wUTBfVlhFcHpCeWQySUZudWdR0gG3AUFVX3lxTE5WY3dlaU1CeWlCbzZVVl9neXNDS1hQNHhscnZESHpHVk1GZW1ZeDEtSFJnSkFuS3hYN0xUcjJkLTdzR3R4VHFVX3c3cnVyRzdndGkyZzQ2NUs5ZTR2S2tiQ0NGVG9aX0NzRVl6Vnp1cTdIM25YTkpHcEpXY2lTaDM4NUE3dzU1TG9HSnFEVksyNDBjOUFmWjVZLV9nakRrRjJySEo5akpqN0ZqQ0xVLU5YeFg0Q2syVQ?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Eğitim",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Tue, 29 Dec 2026 13:35:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.525536+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "331a7df9186ae0f79aca",
-    "title": "Icardi'den Gaziantep FK'ya terbiyesiz açıklama - Gaziantep27 Gazetesi",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvZnA1d2VpdEpOOUFWTkwzVnh3SXJMLXJEc0ROd3RJS0dScFhDWUw0TzRGN3Zjb3llbTFXN3Q4OUhVa1FwblZHYWgydERmczRnYlFyX0pTaWZMZVBvd2duRnpYeXZZbzdwV1ZKX0ZEbFU1YUJ6aW1XV3VNdko?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 06:40:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.525113+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "7062578a893518f94ada",
     "title": "Gaziantep elektrik kesintisi 2, 3 ve 4 Ocak 2027: Hangi mahallelerde elektrik yok, saat kaçta gelecek? - Milli Gazete",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0NISWVRLTJ4QUNnclNDZy1pTU9VZFVFaldyRHN4b3BnQ3QwTnNlcjU1SUstXy1xQk1OTlNIM3ZfZW1Gcjh2NUdUaEVjaE0xN1ozSDJqaXJWVjdkR1lCUnFqeTMtbGVjRld0UFdwalJpSk5hdGdiemp1cDBzZV93WkdibmlMZWdpZ0Rsanhmb3l3T29PSWxkT3l5NFNVVmMyWU02WGlXdTExNTRqRzJVbnFKSUdUdk1DQTNZVlpIZl9mb1liQ2pOaA?oc=5",
@@ -683,28 +1211,6 @@
     "trend_score": 1
   },
   {
-    "id": "c011a5a09b8adfefc7bc",
-    "title": "Icardi'yi çileden çıkardılar! 'Gaziantep'in başkanı heykelimi dikmeli' - Yeni Akit Gazetesi",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFN5VHlXQTdOcUhkNjRkS0ZGZGh1THg0TU1ubElXbDNhWjAxYzVLSUtqakJzZDNsYVpPQzZRd1NSZVBPdS04bk1Oci1DUlVrS2d5QVV5dmM0ejZlbEZuM2NXLWdDSGlEbHNnOXl6ZGgyZkt5RkptRHB5MmpwM2JOLWFrVEU5LXBXVTlfZFlZX0s4X1BkX2xoSDBHcVJzNV84bGdMRHlNTC1WelJZN1V4NnRB?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 06:12:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.523996+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "cf8c586668896946d3ca",
     "title": "AK Parti Gaziantep Milletvekili Derya Bakbak’ın baba acısı - Kent Haber 27",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaU1BdTlGRlhDOTNWSnJlaklnQTZuMVA0WVJfbkZFUXhhZnByTGs3VVVoUk1xQm5vMFFLeTlkS1JFV2ttZXIyczJzUU81UlB5Rl9sM0JUS2hzZGgtSmJITnpxUnMzYzdDTDZSenZab3p1ajNPYU91Z2tDNmR6akFfMW91TnZrdjU2RWRWZEdPWUZxbE5pZlJfd0VKTzBkQ0ZIMGRsY3ZiMk4?oc=5",
@@ -743,94 +1249,6 @@
     "date": "Thu, 31 Dec 2026 02:11:31 GMT",
     "status": "pending",
     "collected_at": "2026-12-31T11:18:39.523657+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "0151d7a6a7e54c7eab47",
-    "title": "Asce Gayrimenkul shared the valuation report for its real estate in Gaziantep - Borsatek",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxNG1sQzNiT05hUmNhajdBSW5wX1BpWXZjRnNzVWV4OVFJSU52Wkt5ckhNY0M2VllRZ1hVd00wcUJRcXRQeXRidmNYdHExQ1lybTJkTlZyRlNLOFZINDBBdk5qRVR0eE5yaVN1TksxS05vUQ?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Wed, 30 Dec 2026 13:43:29 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.523351+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "69c2fe4ee8ea6f9b5966",
-    "title": "Valuation report prepared for Asce Gayrimenkul’s Gaziantep apartment building - Borsatek",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZWnBxVFlvcGUwS2Zid0NPcTFKb0hGN09DUDFtODd4LUhKbEZUa3ZKQ3B4T1dUREwzYzdzSjNQeEViYUhTM1huck40NEstWFRWSnBEWDJEUnFJczFISFNTNlVtZUdoek9XMzRWSzF1Q19TMzBsTjBJOGhiWVM?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Wed, 30 Dec 2026 13:44:33 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.522690+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "09901e5493c9c2a3d9ea",
-    "title": "Mauro Icardi'den gece yarısı Gaziantep FK açıklaması! - webaslan.com",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXZYR3pRTU1fSlcwUkh5MXp1dl8xLXhOVE8wdmt2YXNCY09UR2p1dnJINEJLOTIxbVdrVk8wN2d5ZEF3NzFQT1NycGMtUENvVmdab25rY2NLMmFFNE1Rc3JXbndlSnJhZDhmckdIMmViejZZeUhEVTJJd3RuY2ZFNnMtM2NrbURiLUpDckE5bXdYVUZFU0JsRUhlclJhQmlz?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 04:59:20 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.522132+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "77b9298ceacaef482899",
-    "title": "Süper Lig'e geri mi dönüyor? Gaziantep FK'dan Icardi açıklaması - Haberler",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVTJaYzBBZVBjTzNRdlRZUWkzb2RlN0FwTThLaHpRdW1PZ0pNbkZGOVFYRFhvY1ZSeDdxbFFjUERodHgtRlNKTTZmckZMQVZjdHcxR19BcTJhWVNOeFZoOVk2SG81bXRNMDdiaFJRdHhMTm1rZ0h5R1U2Z1RiV3ZxdTZnakp4MU43M3h3cFozU0pLZkUtaXhWeF9ySlLSAZsBQVVfeXFMUENuRE8tMWlOX0dWVUZvcWx2SnRWTGp3ODJSa0NTME93dmZ6X0d5QjRCVVJaQjUyQWEydU5QM3FQU1plNkE0WFZUNlZLblFMNnNCa01fWjdKQnJ0cUpIQ0I1RmJxdmpMRmR4WWk1Mm9GeHpRSG1JTy0wem1GbnBmTlc5LUI0N181X1RqNjQ5WDE4M1JoUDk4dktwbGs?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Tue, 29 Dec 2026 16:50:37 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.521276+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -903,28 +1321,6 @@
     "trend_score": 1
   },
   {
-    "id": "6a0f42aa8bc5ce736b2b",
-    "title": "Mauro Icardi'den sabaha karşı Gaziantep FK başkanına yanıt: \"Stadın girişine heykelimi dikmeli\" - Mynet",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT0RrNk4tUmpDd2ZjLWRXMWtZeDQ2d25vcnd1OTYzbDM4MjhOWFItMjRDTUplY2NkWE9TZUQwMFo1bnp5WVNOTnR1alhxalNsdS1qWi1SRG5mRUdvWXo2S0FvYTZJN2c5T2NUa0FBemQ3NVJsU0RoYmRZYlNmZGJURlVZcEdrWHdULUlDc1JjYnotNlFqUHMzN3VvOFNwcF9sV2ZVZDVscmdXSUM2RXdSVFVpYkxNdW1CY2ZTVGY1NHdyNUpOTk14UUtocGfSAdIBQVVfeXFMTjJHb3VTQmQ5WTZPYTEzWEtsODZQRzRNd0hfT2VXWTRKVFV4SVpjZklObjRKRzQyVVRXRzRZZ05pSHAwS1EwMF9rN0E2MTFTNWQtSEd4UmR5TUpQRjVxbkw5WERMT0JqWWUyaGc3OGFuYnNSZUhoQkI5SEp4NjVlU0pUZFNJblBNOXQ3V1huNkhJOWdaVENoeDVBYWdBU1QxaVl0eEZCV0VqbVR2Rkg5REp6WTh5TTVnVlNzdThvU0tRNEJrbk1DcUtJbVktb2sxSzBR?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 04:38:28 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.519953+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "4744336b632e736f0979",
     "title": "Gaziantep'te eski bakan partisiz kaldı - Gaziantep Oluşum Gazetesi",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb29FMWtkc2R2TVRDc1hIcF9ta1kyYmlUbmQ4emNaQVJVU1pwTHJDS0NaaFItOUlDREFTRng2bDQ0cGNXVTBCWmlEVXNvMno5UjRrekppdTJUVzM3bzdlckNWZjdFdnlJOTQwYnUtbVE0c3ctUlZ4T2xmNnNSZ0xXNDhYamFBQVNPV19sadIBkgFBVV95cUxORVQ5alVhZ2JzeW51bFRCMnMxeGhxcmFhSmlHUVJjNExycC1USUVxNDAtUVkycnNMN2dMZG9pZ2ZKWGpVSEVNWEZPZUlZTV9NbmZfaVI1M05CWUw3LWNKeDZnWGQ2UE13a0JGeW0wXzB5QjBzZHVwWGhsVjI0MnduMzROQ0RxbUtNNkpfY3ZHb1Fqdw?oc=5",
@@ -947,116 +1343,6 @@
     "trend_score": 1
   },
   {
-    "id": "5d64e58b73e7449850e8",
-    "title": "Gaziantep ve Kahramanmaraş'ta yaklaşık 2 milyon fidan toprakla buluşturuldu - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUtOTmx2N3ZRSmZBeHlMOFQ0U0puTFFBeEphN2NJNXRibkp1b21sbURHNWowMUtjblZmNEtXd2I3WXk4Z19LTVd2Z3RucElXcTRhNllvZzh3ejRDaHc2MXVHQ2stX1A5RTRYQkdzMF9CT1BYSWdFaFlhSHI2eTB5UW5sSXhmcUN2SWhzdFh1bXdhUDViaHF6aG82WlNwdkhsdUctWUJkc1BCa3J3Q2xIbFB6NjZNd3JITDIwdlN3c0I1TTlQbjJ5UG1wVGVfYktFWTZ6QXRNQVZ2M2YyaXc?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 09:52:42 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.517567+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "5ad149b95b4987b8af78",
-    "title": "Atilla Sarıkaya'dan yeni yıl mesajı - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGpoZ0pZbGhhdktibEg5RW5lTWRPOWxKVjlMWHpnV2VxU3pMOFZCSTRVVk9yWkhNVWJiX0JrRXZfQllrSFRld3Ywby1aM3Zfalc5cmQ1My1Ic0FtWVhMdndpc2EwSEw1QWRvSVV1X0dwX0Rid1NySG05dy12VGtSQzIwTXlseU44am1rUFZtSlhnSGNhTTduc3dQQzhfSnV5alow?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "2026-12-31T11:18:38.471424+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:39:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:39.517179+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "ac42babeba52c60a98d0",
-    "title": "Mauro Icardi'den olay Gaziantep FK yanıtı. \"Başkan heykelimi dikmeli\" - NTV Haber",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSE5PcHMtUWRwZG1VZ1pab1cyUng0R1gyRXBwZUplRmN4aFV2c1J4QXV6STJtZVAwNk1vclppU3U5TVN6bmhrQmlYTjVHUFBLQ2ZvQ3YyRThDSXk5SUFaZGdGRjZhYklqRmY1U0p3eWRBSG5pekN2VC1rald4MlB1R1dHeWdfSUdkVFpIN21ISFp0LXZreEpZZGRYd2V1U0hZVEV0ODNTZ3pic3k3a3AyNWxn?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "https://live.staticflickr.com/2944/15156835830_13ce933ee6_b.jpg",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "2026-12-31T11:18:38.095862+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 05:21:27 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:38.285202+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "b648498ea973b065185a",
-    "title": "Icardi’den Gaziantep FK açıklaması: Başkan heykelimi dikmek zorunda - BirGün Gazetesi",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZVBXenBhRXJUeDBnbEZyTk1pa2l0YmVEU19wMXgwbHNQRDFYUFNZUGxRVEd0WXhWN2xMclRRTk1pcmNKUWtLT3FxS09jV3JlRzg3SWxkX0llemV1V0gxc2RBbWNLVlVKbkFCZHFqMG1tOEdlbmhBTU11eFctT2RjLWJIb3BnUEIwR09jZWU1azk0TkZ1bVNkeDZZZFdDUi1uVk1R?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Spor",
-    "district": "",
-    "image_url": "https://live.staticflickr.com/4439/36451343693_1f543f6b81_b.jpg",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "2026-12-31T11:18:36.907577+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:54:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:38.095507+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "5c166a68d6ad10f66951",
-    "title": "Gaziantep'te 2026 Yılında 4 Yeni Hastane Hizmete Açıldı - Mersin Haber",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRENoelFfWjZjUWE2dGIzbXNTOTlaYXk4QU1LXzRWMXBuazJ6N05WX2Q5LVAxWkZMOHZEUk5qWXNBM0J3c2N1WjMwVDZtSE5QbkJ4MzhVeUtvcDVlZi1EbThpZ3RMYXBYWTR2MXJ0N2p6X21XbXNlV0U5RVUzbXNpNFV0Z1dqaGNUblNaZlptRkRkMFJjOFNNRkhLX3lzZlJDaDgzSFdaSU1tclFFcC0tay05SXVZX3ZXZmdmMnd0Um56RWdOUFBPVlZDbC3SAVdBVV95cUxNN0lOSFVBRHJ6UTJaZl80Y1NBYjVzcGZhRXkwVGJQeGhzVzdrS1NFbktha1JZVF9zZzFSVGxvaHh2bGw0SlppVkIxTVdnUUJFWS1aM1ZQU00?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Sağlık",
-    "district": "",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Henrico_Doctors%27_Hospital%2C_Skipwith_Road_entrance.jpg/1280px-Henrico_Doctors%27_Hospital%2C_Skipwith_Road_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "2026-12-31T11:18:35.149555+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:12:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:35.740872+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "f4acc31f09f3b2219860",
     "title": "Gaziantep'te bu gece kar mı geliyor - Gaziantep Oluşum Gazetesi",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMU5JTzM2VGxPY05GRk9ZcGJKcXNtTlh0M1BkQ1JqMU8xNzduYzJBWk5rY1l0U24tVEhRTVVpVHIyM1RXMUJ3R2ZzcW9rUVhLSHdfcFRYMkJNRjEza3Jjbnl0V3gtSmdlb0VxU3cwVmVPekJma1gzd05nZTJma0NkM2hEVF9YQ0900gGOAUFVX3lxTE1PSTFqTnUwTldFYnlWaGtsRkZtNkJmUFh4UjNvRXgwMWNkdDZJZm10LThINlVSUVFiNEdSb3pHNFZaRHptVjVhY2JkaWY4ZzF2SDZsQUpBM2dDa1Z6WkNLV280ZHYwQUdtekhZS1k1eW1jZ3Q2NEV0cTVCbnI4Q1JxRTBhQjczNjFBLUdhc0E?oc=5",
@@ -1065,8 +1351,8 @@
     "district": "",
     "image_url": "",
     "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
+    "image_last_attempt": "2026-12-31T12:00:22.377779+00:00",
+    "image_attempts": 1,
     "fallback_last_attempt": "2026-12-31T11:18:34.038821+00:00",
     "fallback_attempts": 1,
     "fallback_version": "2",
@@ -1095,28 +1381,6 @@
     "date": "Tue, 29 Dec 2026 15:08:12 GMT",
     "status": "pending",
     "collected_at": "2026-12-31T11:18:33.148105+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "23b35602c81c2c97d960",
-    "title": "Gaziantep'te öğretim üyesi, üniversitenin bahçesinde ölü bulundu - NTV Haber",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnB4dkNISURVYkhOZEY4YllEOHg0dUFTajZnVllHQ1dDVG50aG5LWjlUMEFSbGNLX0RjYVU2czJ3VVhSMjRaazhKVURhbmVyTzB1bnZJUzVINld0c25LVnl5djRVS3d3ZHpyVFN0bV9oTkRyMS13Nll0cFIzWUF6NkxvRWFHbmdodTQtNUxySVhkLXF2cVU1RDhCd0k3UWhLVWJTREpKc2lNN2VQSFlMR1pBck0yQmNwUHc?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Eğitim",
-    "district": "",
-    "image_url": "https://images.ntv.com.tr/images/KAZA-877258.jpg?width=398&height=342&format=webp&quality=85",
-    "video_url": "",
-    "image_last_attempt": "2026-12-31T11:18:15.876584+00:00",
-    "image_attempts": 1,
-    "fallback_last_attempt": "",
-    "fallback_attempts": 0,
-    "fallback_version": "2",
-    "date": "Tue, 29 Dec 2026 12:40:31 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T11:18:17.876848+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -1469,28 +1733,6 @@
     "date": "Thu, 31 Dec 2026 10:00:56 GMT",
     "status": "pending",
     "collected_at": "2026-12-31T10:30:07.589144+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "a24487cb75eebd71f127",
-    "title": "Medıcal Poınt Gaziantep Hastanesi, 2027 yılını coşkuyla karşıladı - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3ZlcnJNdEx4eDBNOE9zOEVNM1ZtZDRrQ0pnWkZPaUlaM0hjOEg4MlJoaHN1UlFJQVlQZWcybEo3ZHRqd1YzZ3lmRGxzcVhQZWtyS1h4UGh4QWNZcWxYV3NKYkhoTEdwVGZtMW5qcXdDVldrMHB3bEUzSWlidUlZaXdkTms5MDVvZ19wN1NuZ2t2WHdwYU81Y2RXQ0F6VjhRUzdQYXpId25lMVJZMkNpUmhOdlhnTWZxY21PWEpPem05Q0cxWTFQbS11RQ?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Sağlık",
-    "district": "",
-    "image_url": "https://live.staticflickr.com/3735/12316150893_b51bdbfee1_b.jpg",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "2026-12-31T10:30:05.263713+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 08:27:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T10:30:06.097403+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -1935,51 +2177,6 @@
       "Gaziantep Haberleri"
     ],
     "trend_score": 1
-  },
-  {
-    "id": "13adf8f134e5dbbf6276",
-    "title": "Şehitkamil'de gıda işletmelerinde yılbaşı denetimleri - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONUJCdG9CWFJlRmd5MVhLTUN0Z2lnR2tyMTdUb0dOMlROUEdHYUhqSW5mZUpkNld1LVZkeEl2TzdXcGJyaVplbm8yeHMtdjZXYlJVVldNdXg2Z24tUWNTSUZvZHhpd2ZWeDdvMW1zcFNyVjBlWXhEOVo4Nk13QWhNYmNoZy16MURwbGxKbzRDdXJiYUFzQlBta0haWUFkSXRuZVRQMlphU2xZbUYwVkJJdWJ6bjNiZG9xUEhj?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "Şehitkamil",
-    "image_url": "",
-    "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
-    "fallback_last_attempt": "2026-12-31T09:38:07.487523+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 09:22:00 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T09:38:08.498004+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "5cd97c6947a0d2228ffa",
-    "title": "GTO Aralık ayı meclis toplantısı gerçekleştirildi - İhlas Haber Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOElrMGF2b3puS1h3VTA4bVNFM3dOYkNqV1kyN0RldGdWZ1RyVFc1TlpNRFExR0xvTTBrc3BJWHVTbFZ6MEFZLUJtV1UzakNJWS1RYzBCRElnUGYxVkR4Sk1vSjgyekE2WFhPUHBzSXpXeE4yYzR5bC1hRmFvWWRURXJCVjVkSlFxOUlseVB2OWtjR3dJRGdqcWlRZDlxZVdyZE96NU93?oc=5",
-    "source": "Gaziantep Haberleri",
-    "category": "Gaziantep",
-    "district": "",
-    "image_url": "https://img.iha.com.tr/u7sbO1qmx6qC29vcEVw_vCAz1ZR2TeMPC5V2BDJ7J0k/rs:fill:320:180/g:fp:0.5:0.4/plain/local:///newsroom/uploads/2026/12/31/71ad4148-1448-4296-950b-5054faa60053.jpg",
-    "video_url": "",
-    "image_last_attempt": "2026-12-31T10:29:39.877940+00:00",
-    "image_attempts": 1,
-    "fallback_last_attempt": "2026-12-31T09:38:07.128155+00:00",
-    "fallback_attempts": 1,
-    "fallback_version": "2",
-    "date": "Thu, 31 Dec 2026 09:09:45 GMT",
-    "status": "pending",
-    "collected_at": "2026-12-31T09:38:07.487300+00:00",
-    "trend_sources": [
-      "Gaziantep Haberleri"
-    ],
-    "trend_score": 1,
-    "updated_at": "2026-12-31T10:29:41.878199+00:00"
   },
   {
     "id": "3cc1237d453e2370ce14",
@@ -2694,8 +2891,8 @@
     "district": "",
     "image_url": "",
     "video_url": "",
-    "image_last_attempt": "",
-    "image_attempts": 0,
+    "image_last_attempt": "2026-12-31T11:59:48.007447+00:00",
+    "image_attempts": 1,
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "fallback_version": "2",
@@ -5636,26 +5833,6 @@
     "trend_score": 1
   },
   {
-    "id": "3da9afd5b4685e0f2b0e",
-    "title": "NewsPaper - Kanal B",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2g4T1VEU3VpRjZQN05LWktjTkZhMVpHSlVZX3duUmpVVGlGV1kxSmEzNGFhUHE3RU5HSlpWOEEzaW9tU0JMdjNOOUF6QWhSQ3IzLUVxWWFlVmxiUW90MlZISzRwTDNlRi1nNWNsSXRwbTEzRW15RElGVHZEdFhpRDRwbw?oc=5",
-    "source": "Türkiye Siyaset",
-    "category": "Siyaset",
-    "district": "",
-    "image_url": "https://www.kanalb.com.tr/assets/images/Kanalb_Header_Banner7.png",
-    "date": "Wed, 30 Dec 2026 08:05:44 GMT",
-    "status": "approved",
-    "collected_at": "2026-12-30T20:01:25.812032+00:00",
-    "moderated_at": "2026-12-30T20:53:57.486Z",
-    "moderation_note": "Otomatik yayın ayarı",
-    "image_last_attempt": "2026-12-31T04:42:47.669926+00:00",
-    "image_attempts": 2,
-    "trend_sources": [
-      "Türkiye Siyaset"
-    ],
-    "trend_score": 1
-  },
-  {
     "id": "298457b286e8caceea41",
     "title": "Son dakika... Milli Savunma Bakanlığı duyurdu: S-400'ler ülkemizden ayrıldı - Cumhuriyet",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjJueGxBcE5EVVVPZE5UcS1WQndfVE0wenFLejVhWlNGUnZPaG1SSzZGWlk3NE50NWJudkItTEVSS1ZTbWlSOVdLdUsta0tSUXhtR29xWC1LUWRTRmRCTnZMVElkQkEzcXAzRlRXZnR4a05GZzJ4ekdQSTJ6THVmY3dNLVhsM1FRUldjUnVBbERlbnQxNmFWbV9fUk9JSm52NWM2OXJFYUkxUVBYSzBmN1owTEhEbFR6?oc=5",
@@ -6686,8 +6863,8 @@
     "date": "Wed, 30 Dec 2026 17:28:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T19:59:44.001924+00:00",
-    "image_last_attempt": "2026-12-31T07:23:02.851164+00:00",
-    "image_attempts": 3,
+    "image_last_attempt": "2026-12-31T12:01:25.798326+00:00",
+    "image_attempts": 4,
     "moderated_at": "2026-12-30T20:53:57.486Z",
     "moderation_note": "Otomatik yayın ayarı",
     "trend_sources": [
@@ -6794,8 +6971,8 @@
     "collected_at": "2026-12-30T19:20:58.702604+00:00",
     "moderated_at": "2026-12-30T20:53:57.486Z",
     "moderation_note": "Otomatik yayın ayarı",
-    "image_last_attempt": "2026-12-31T06:59:40.496069+00:00",
-    "image_attempts": 2,
+    "image_last_attempt": "2026-12-31T12:01:11.762641+00:00",
+    "image_attempts": 3,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -6878,8 +7055,8 @@
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.733205+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T06:59:42.844044+00:00",
-    "image_attempts": 2,
+    "image_last_attempt": "2026-12-31T12:01:14.014089+00:00",
+    "image_attempts": 3,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -6897,8 +7074,8 @@
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.733089+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T07:22:52.751127+00:00",
-    "image_attempts": 2,
+    "image_last_attempt": "2026-12-31T12:01:16.310016+00:00",
+    "image_attempts": 3,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -6935,8 +7112,8 @@
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.732889+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T07:22:55.253375+00:00",
-    "image_attempts": 2,
+    "image_last_attempt": "2026-12-31T12:01:18.557999+00:00",
+    "image_attempts": 3,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -6992,8 +7169,8 @@
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.732394+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T07:22:57.814802+00:00",
-    "image_attempts": 2,
+    "image_last_attempt": "2026-12-31T12:01:20.851219+00:00",
+    "image_attempts": 3,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -7011,8 +7188,8 @@
     "status": "approved",
     "collected_at": "2026-12-30T18:36:45.732298+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T07:23:00.436548+00:00",
-    "image_attempts": 2,
+    "image_last_attempt": "2026-12-31T12:01:23.356631+00:00",
+    "image_attempts": 3,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -7715,13 +7892,13 @@
     "source": "Gaziantep Haberleri",
     "category": "Gaziantep",
     "district": "",
-    "image_url": "",
+    "image_url": "https://image.dha.com.tr/i/dha/75/0x0/6b35165935755dba86117ab0.jpg",
     "date": "Wed, 30 Dec 2026 14:29:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T18:36:39.934736+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T06:42:59.487998+00:00",
-    "image_attempts": 5,
+    "image_last_attempt": "2026-12-31T12:01:09.375467+00:00",
+    "image_attempts": 6,
     "fallback_last_attempt": "2026-12-30T23:53:16.807565+00:00",
     "fallback_attempts": 2,
     "fallback_version": "2",
@@ -7742,8 +7919,8 @@
     "status": "approved",
     "collected_at": "2026-12-30T18:36:39.422776+00:00",
     "moderated_at": "2026-12-30T18:38:21.517719+00:00",
-    "image_last_attempt": "2026-12-31T07:23:05.203379+00:00",
-    "image_attempts": 3,
+    "image_last_attempt": "2026-12-31T12:01:27.982239+00:00",
+    "image_attempts": 4,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
@@ -7788,24 +7965,6 @@
     "updated_at": "2026-12-30T23:53:07.878840+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
-    ],
-    "trend_score": 1
-  },
-  {
-    "id": "673aa69b65599d00b714",
-    "title": "Mehmet Kaya'dan Kaymakam Bilir'e hayırlı olsun ziyareti - Habertürk",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdm01WnRaQzZNYllCdUZZVGRwRGpNWHpBR0ZDbXpRTlpVNFRQeUV6UXhZbl9nclBSdTBjNkZvemFPdkpiLVhJUHhGOTFrWVJsT0QzTWl4VnBLVFlxV29OWkhUY1hmdFgzR2xKMGhfaU4wUXhJbVRVWjBmdU1IVVo0Z1MtYXdEVzE1aWpIelRhak9XTG5nN1ppZ2hwTnBOV0s3SzM2d0ZzWGQtNEw5ZUEtWFJDMUZhOFY5Mm1Zdg?oc=5",
-    "source": "Araban Haberleri",
-    "category": "Araban",
-    "district": "",
-    "image_url": "https://im.haberturk.com/yerel_haber/2026/12/25/ver1798182188/119561848_640x360.jpg",
-    "date": "Fri, 25 Dec 2026 07:02:00 GMT",
-    "status": "approved",
-    "collected_at": "2026-12-30T03:35:47.773398+00:00",
-    "image_last_attempt": "2026-12-30T23:27:43.241801+00:00",
-    "image_attempts": 1,
-    "trend_sources": [
-      "Araban Haberleri"
     ],
     "trend_score": 1
   },
@@ -8814,8 +8973,8 @@
     "date": "Tue, 29 Dec 2026 03:14:00 GMT",
     "status": "approved",
     "collected_at": "2026-12-30T03:35:47.127373+00:00",
-    "image_last_attempt": "2026-12-31T07:23:07.457424+00:00",
-    "image_attempts": 3,
+    "image_last_attempt": "2026-12-31T12:01:30.164580+00:00",
+    "image_attempts": 4,
     "trend_sources": [
       "Gaziantep Haberleri"
     ],
