@@ -702,13 +702,14 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
 def get_category(title, default="Gaziantep"):
     title = clean(title).casefold()
     rules = {
-        "Spor": ["spor", "futbol", "maç", "transfer", "gaziantep fk", "basketbol"],
+        "Gündem": ["deprem", "afet", "artçı", "sarsıntı", "fay hattı", "sel", "heyelan", "çığ", "fırtına", "meteoroloji uyarısı"],
+        "Spor": ["spor", "futbol", "maç", "transfer", "gaziantep fk", "basketbol", "voleybol", "süper lig"],
         "Asayiş": ["kaza", "tutuklandı", "gözaltı", "operasyon", "yangın", "hırsızlık", "polis", "jandarma"],
-        "Siyaset": ["siyaset", "parti", "milletvekili", "belediye başkanı", "seçim", "istifa"],
-        "Ekonomi": ["ekonomi", "sanayi", "ticaret", "ihracat", "enflasyon", "yatırım"],
+        "Siyaset": ["siyaset", "parti", "milletvekili", "belediye başkanı", "seçim", "istifa", "meclis"],
+        "Ekonomi": ["ekonomi", "sanayi", "ticaret", "ihracat", "enflasyon", "yatırım", "faiz", "borsa"],
         "Eğitim": ["eğitim", "okul", "üniversite", "öğrenci", "öğretmen", "sınav"],
         "Kültür-Sanat": ["kültür", "sanat", "festival", "konser", "tiyatro", "müze"],
-        "Sağlık": ["sağlık", "hastane", "doktor"],
+        "Sağlık": ["sağlık", "hastane", "doktor", "sağlık bakanlığı"],
         "Dünya": ["israil", "filistin", "ukrayna", "rusya", "abd", "avrupa"],
         "Türkiye": ["tbmm", "cumhurbaşkanı", "bakanlık", "yargıtay"]
     }
@@ -887,7 +888,14 @@ def main():
                 else:
                     fallback_last_attempt = str(entry.get("_medyantep_fallback_last_attempt") or "")
 
-                fallback_retry_allowed = not old or str(old.get("fallback_version") or "") != "2"
+                # Eski kayıtta fallback_version=2 olsa bile hiç deneme yapılmamışsa
+                # görsel aramasını engelleme. Önceki mantık, boş deneme zamanı olan
+                # kayıtları kalıcı olarak kilitliyordu.
+                fallback_retry_allowed = (
+                    not old
+                    or not fallback_last_attempt
+                    or str(old.get("fallback_version") or "") != "2"
+                )
                 if fallback_last_attempt and not fallback_retry_allowed:
                     try:
                         fallback_attempted_at = datetime.fromisoformat(
