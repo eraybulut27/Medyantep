@@ -111,7 +111,13 @@ def usable_image_url(value):
     # for unrelated stories; do not publish them as article photographs.
     if host == "news.google.com":
         return ""
-    if any(word in path for word in ("/logo", "/avatar", "/icon", "/sprite", "placeholder", "default-image")):
+    # Yayincilarin genel paylasim karti, manifest ve logo gorsellerini
+    # haber fotografi gibi gostermeyelim.
+    if any(word in path for word in (
+        "/logo", "/avatar", "/icon", "/sprite", "placeholder", "default-image",
+        "manifest", "share-img", "og_image", "og-image", "favicon",
+        "no-image", "noimage", "social-share"
+    )):
         return ""
     return image
 
