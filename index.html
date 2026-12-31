@@ -781,66 +781,139 @@ hero.addEventListener("touchend", event => {
 hero.addEventListener("mouseenter", () => { if (heroTimer) clearInterval(heroTimer); });
 hero.addEventListener("mouseleave", restartHeroTimer);
 
+const NEWS_CACHE_KEY = "medyantep_news_cache_v2";
+async function fetchJsonWithTimeout(url, timeoutMs = 12000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const response = await fetch(url, {cache:"no-store", signal:controller.signal});
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return await response.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+function applyNewsData(data) {
+  if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
+  allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
+  featuredNews = balancedHomepageNews(allNews.filter(item => item.manual !== true), 12, 3);
+  if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);
+  currentHeroIndex = Math.min(currentHeroIndex, Math.max(featuredNews.length - 1, 0));
+  showHero(currentHeroIndex);
+  restartHeroTimer();
+  refreshBreakingHero();
+  if (!window.medyantepBreakingRefresh) {
+    window.medyantepBreakingRefresh = setInterval(refreshBreakingHero, 120000);
+  }
+  renderCornerColumns();
+  renderVideoNews();
+  renderLocalTrends();
+  renderSportsHub();
+  updateBreakingTicker();
+  render();
+}
+async function updateBreakingTicker() {
+  const track = document.getElementById("tickerTrack");
+  if (!track) return;
+  let headlines = [];
+  try {
+    const items = await fetchJsonWithTimeout("./data/breaking_news.json", 8000);
+    if (Array.isArray(items)) headlines = items.filter(item => item && item.title && item.link)
+      .sort((a,b) => (Number(b.timestamp)||Date.parse(b.date)||0) - (Number(a.timestamp)||Date.parse(a.date)||0))
+      .slice(0,20);
+  } catch (error) {
+    console.warn("Son dakika akışı geçici olarak alınamadı:", error);
+  }
+  if (!headlines.length) headlines = allNews.filter(item => item && item.status === "approved" && item.category !== "Gaziantep" && item.category !== "Araban").slice(0,12);
+  if (!headlines.length) headlines = allNews.filter(item => item && item.status === "approved").slice(0,12);
+  if (!headlines.length) headlines = [{title:"Gaziantep ve Türkiye'den son dakika gelişmeleri Medyantep'te.",link:"https://medyantep.com.tr",source:"Medyantep"}];
+  track.replaceChildren();
+  for (let repeat = 0; repeat < 2; repeat++) {
+    for (const headline of headlines) {
+      const item = document.createElement("span"), link = document.createElement("a");
+      link.textContent = headline.title;
+      link.href = safeLink(headline.link) || "https://medyantep.com.tr";
+      link.target = "_blank"; link.rel = "noopener noreferrer";
+      link.title = (headline.source || "Haber kaynağı") + " · Haberi aç";
+      item.appendChild(link); track.appendChild(item);
+    }
+  }
+}
 async function loadNews() {
   if (window.medyantepNewsLoading) return;
   window.medyantepNewsLoading = true;
+  let loadedFromNetwork = false;
   try {
-    const response = await fetch("./data/pending_news.json", {cache:"no-cache"});
-    if (!response.ok) throw new Error("Haber dosyası alınamadı (HTTP " + response.status + ").");
-    const data = await response.json();
-    if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
-    allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
-    featuredNews = balancedHomepageNews(allNews.filter(item => item.manual !== true), 12, 3);
-    if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);
-    currentHeroIndex = Math.min(currentHeroIndex, Math.max(featuredNews.length - 1, 0));
-    showHero(currentHeroIndex);
-    restartHeroTimer();
-    // Son dakika akışını arka planda yenile; bu istek takılırsa ana haber listesi beklemesin.
-    refreshBreakingHero();
-    if (!window.medyantepBreakingRefresh) {
-      window.medyantepBreakingRefresh = setInterval(refreshBreakingHero, 120000);
+    // Daha önce başarılı yüklenen haberleri ağ beklemeden göster.
+    if (!allNews.length) {
+      try {
+        const cached = JSON.parse(localStorage.getItem(NEWS_CACHE_KEY) || "null");
+        if (Array.isArray(cached) && cached.length) applyNewsData(cached);
+      } catch (cacheError) {
+        console.warn("Yerel haber önbelleği okunamadı:", cacheError);
+      }
     }
-    renderCornerColumns();
-    renderVideoNews();
-    renderLocalTrends();
-    renderSportsHub();
-    async function updateBreakingTicker(){
- const track=document.getElementById("tickerTrack");
- if(!track)return;
- let headlines=[];
- try{
-  const response=await fetch("./data/breaking_news.json",{cache:"no-cache"});
-  if(response.ok){
-   const items=await response.json();
-   if(Array.isArray(items))headlines=items.filter(item=>item&&item.title&&item.link).sort((a,b)=>(Number(b.timestamp)||Date.parse(b.date)||0)-(Number(a.timestamp)||Date.parse(a.date)||0)).slice(0,20);
-  }
- }catch(error){console.warn("Son dakika akışı geçici olarak alınamadı:",error)}
- if(!headlines.length)headlines=allNews.filter(item=>item&&item.status==="approved"&&item.category!=="Gaziantep"&&item.category!=="Araban").slice(0,12).map(item=>({title:item.title,link:item.link,source:item.source}));
- if(!headlines.length)headlines=allNews.filter(item=>item&&item.status==="approved").slice(0,12).map(item=>({title:item.title,link:item.link,source:item.source}));
- if(!headlines.length)headlines=[{title:"Türkiye ve Gaziantep'ten son dakika gelişmeleri Medyantep'te.",link:"https://medyantep.com.tr",source:"Medyantep"}];
- track.replaceChildren();
- for(let repeat=0;repeat<2;repeat++){
-  for(const headline of headlines){
-   const item=document.createElement("span"),link=document.createElement("a");
-   link.textContent=headline.title;link.href=safeLink(headline.link)||"https://medyantep.com.tr";
-   link.target="_blank";link.rel="noopener noreferrer";link.title=(headline.source||"Haber kaynağı")+" · Haberi aç";
-   item.appendChild(link);track.appendChild(item);
-  }
- }
-}
-updateBreakingTicker();
-if (!window.medyantepTickerRefresh) window.medyantepTickerRefresh = setInterval(updateBreakingTicker,120000);
-    render();
-    window.medyantepNewsLoading = false;
+
+    let data = null, lastError = null;
+    const url = "./data/pending_news.json?v=" + Math.floor(Date.now() / 60000);
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const result = await fetchJsonWithTimeout(url, 12000);
+        if (!Array.isArray(result)) throw new Error("Haber verisi liste biçiminde değil.");
+        data = result;
+        loadedFromNetwork = true;
+        break;
+      } catch (error) {
+        lastError = error;
+        console.warn("Haber verisi yükleme denemesi " + (attempt + 1) + "/3 başarısız:", error);
+        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 700 * (attempt + 1)));
+      }
+    }
+
+    if (data) {
+      applyNewsData(data);
+      try { localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify(data)); }
+      catch (cacheError) { console.warn("Haber önbelleği kaydedilemedi:", cacheError); }
+      count.textContent = allNews.length + " haber";
+      window.medyantepNewsLastSuccess = Date.now();
+      window.medyantepNewsFailureCount = 0;
+    } else if (allNews.length) {
+      // Ağ kesintisinde son başarılı içerik ekranda kalır.
+      render();
+      count.textContent = allNews.length + " haber · kayıtlı içerik";
+      window.medyantepNewsFailureCount = (window.medyantepNewsFailureCount || 0) + 1;
+      if (!window.medyantepNewsRetry) {
+        window.medyantepNewsRetry = setTimeout(() => {
+          window.medyantepNewsRetry = null;
+          loadNews();
+        }, 30000);
+      }
+      console.warn("Canlı haber bağlantısı başarısız; kayıtlı haberler gösteriliyor:", lastError);
+    } else {
+      throw lastError || new Error("Haber servisine ulaşılamadı.");
+    }
   } catch (error) {
+    console.error("Medyantep haber motoru:", error);
+    if (!allNews.length) {
+      grid.replaceChildren();
+      const box = document.createElement("div");
+      box.className = "empty";
+      box.textContent = "Haber bağlantısı geçici olarak kesildi. Sistem otomatik yeniden deneyecek.";
+      grid.appendChild(box);
+      count.textContent = "Bağlantı yeniden deneniyor";
+    }
+    if (!window.medyantepNewsRetry) {
+      window.medyantepNewsRetry = setTimeout(() => {
+        window.medyantepNewsRetry = null;
+        loadNews();
+      }, 30000);
+    }
+  } finally {
     window.medyantepNewsLoading = false;
-    grid.innerHTML = "";
-    const box = document.createElement("div");
-    box.className = "empty";
-    box.textContent = "Haberler yüklenemedi. " + error.message;
-    grid.appendChild(box);
-    count.textContent = "Bağlantı hatası";
   }
+}
+if (!window.medyantepTickerRefresh) {
+  window.medyantepTickerRefresh = setInterval(updateBreakingTicker, 120000);
 }
 document.getElementById("year").textContent = new Date().getFullYear();
 loadDailyHoroscope();
