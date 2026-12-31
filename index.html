@@ -252,28 +252,32 @@ function imageFor(item) {
    {keys:["zafer partisi"],name:"ZAFER PARTİSİ",short:"ZAFER",color:"#243b70"},
    {keys:["anahtar parti"],name:"ANAHTAR PARTİ",short:"ANAHTAR",color:"#d1a52b"}
   ];
-  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\u0300-\u036f]/g,""))));
+  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\\u0300-\\u036f]/g,""))));
+  const categoryKey = category.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
   let kind = "local";
-  if (party) kind = "party";
+  if (has("deprem","artci","sarsinti","fay hatti","heyelan","cig") || categoryKey.includes("deprem")) kind = "earthquake";
+  else if (party) kind = "party";
+  else if (categoryKey.includes("spor") || has("futbol","mac","gaziantep fk","kocaelispor","spor","transfer")) kind = "sport";
+  else if (categoryKey.includes("ekonomi") || has("altin","dolar","euro","borsa","ekonomi","enflasyon","ihracat","ticaret")) kind = "economy";
+  else if (categoryKey.includes("egitim") || has("okul","universite","ogrenci","egitim","ogretmen")) kind = "education";
+  else if (categoryKey.includes("saglik") || has("hastane","saglik","doktor")) kind = "health";
+  else if (categoryKey.includes("siyaset")) kind = "politics";
   else if (has("kaza","carpis","carpti","devrildi","zincirleme","trafik")) kind = "crash";
   else if (has("yangin","alev","itfaiye")) kind = "fire";
-  else if (has("futbol","mac","gaziantep fk","kocaelispor","spor","transfer")) kind = "sport";
-  else if (has("altin","dolar","euro","borsa","ekonomi","enflasyon","ihracat","ticaret")) kind = "economy";
-  else if (has("okul","universite","ogrenci","egitim","ogretmen")) kind = "education";
-  else if (has("hastane","saglik","doktor","saglik")) kind = "health";
-  else if (has("belediye","meclis","valilik","gaziantep","araban")) kind = "local";
   const palettes = {
-   party:[party?.color || "#d62839","#15243a"], crash:["#27384c","#b44b3d"],
+   earthquake:["#24384d","#9b4a3c"], party:[party?.color || "#d62839","#15243a"],
+   politics:["#26344d","#9a3445"], crash:["#27384c","#b44b3d"],
    fire:["#342b36","#b84b2f"], sport:["#103a4b","#16816e"],
    economy:["#17364a","#b28a35"], education:["#263d61","#4c78a5"],
    health:["#17464b","#3d9690"], local:["#182d46","#347b83"]
   };
-  const colors = palettes[kind];
   const esc = value => String(value || "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[ch]));
   const label = esc(category.toLocaleUpperCase("tr"));
   const headline = esc(title || "Gaziantep'ten güncel haberler");
   let illustration = "";
-  if (kind === "party") {
+  if (kind === "earthquake") {
+   illustration = `<path d="M600 390l90-70 85 55 75-110 80 105 90-65 90 85" fill="none" stroke="#f4c65e" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="#fff" stroke-width="12" opacity=".75"><path d="M760 390V210h330v180M820 210v-85h210v85M860 390V275h130v115"/><path d="M930 110l-35 85h45l-30 90 90-120h-50l35-55z" fill="#f4c65e" stroke="none"/></g>`;
+  } else if (kind === "party") {
    illustration = `<circle cx="930" cy="265" r="145" fill="${colors[0]}" opacity=".18"/><circle cx="930" cy="265" r="112" fill="none" stroke="${colors[0]}" stroke-width="8"/><circle cx="930" cy="265" r="92" fill="#071827" opacity=".28"/><text x="930" y="292" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="76" font-weight="900">${esc(party.short)}</text><text x="930" y="430" text-anchor="middle" fill="#fff" font-size="38" font-weight="900">${esc(party.name)}</text>`;
   } else if (kind === "crash") {
    illustration = `<path d="M690 355h430l-65 95H760z" fill="#0b1a2a" opacity=".55"/><g transform="translate(690 250)"><path d="M0 100l25-65h190l42 65v70H0z" fill="#d9e2ec"/><path d="M55 45h120l32 48H35z" fill="#5c7d96"/><circle cx="55" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/><circle cx="205" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/></g><g transform="translate(930 280) scale(-1 1)"><path d="M0 100l25-65h190l42 65v70H0z" fill="#d45a4b"/><path d="M55 45h120l32 48H35z" fill="#6e899b"/><circle cx="55" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/><circle cx="205" cy="170" r="25" fill="#101d30" stroke="#dce4ed" stroke-width="8"/></g><path d="M850 205l25 35-25 30 40-10 25 35 2-45 40-15-43-10-5-43-23 35z" fill="#f5c45d"/>`;
@@ -432,6 +436,36 @@ function removeDuplicateStories(items) {
   }
   return unique;
 }
+function sortNewsNewestFirst(items) {
+  return [...items].sort((a,b) => {
+    const aTime = Date.parse(a.collected_at || a.date || "") || 0;
+    const bTime = Date.parse(b.collected_at || b.date || "") || 0;
+    return bTime - aTime;
+  });
+}
+// Ana sayfada tek bir kategorinin haberleri doldurmasını önle.
+function balancedHomepageNews(items, limit = 60, maxPerCategory = 8) {
+  const ordered = sortNewsNewestFirst(items);
+  const selected = [];
+  const selectedIds = new Set();
+  const categoryCounts = new Map();
+  for (const item of ordered) {
+    const category = String(item.category || "Diğer").trim() || "Diğer";
+    const count = categoryCounts.get(category) || 0;
+    if (count >= maxPerCategory) continue;
+    selected.push(item);
+    selectedIds.add(item.id || item.link || item.title);
+    categoryCounts.set(category, count + 1);
+    if (selected.length >= limit) return selected;
+  }
+  for (const item of ordered) {
+    const key = item.id || item.link || item.title;
+    if (selectedIds.has(key)) continue;
+    selected.push(item);
+    if (selected.length >= limit) break;
+  }
+  return selected;
+}
 function videoSourceOf(item){const raw=String(item.video_url||item.video||item.video_embed_url||"").trim();if(!raw)return null;try{const url=new URL(raw,location.href);if(!["https:","http:"].includes(url.protocol))return null;const host=url.hostname.replace(/^www\./,"").toLowerCase();let embed="";if(host==="youtu.be"){const id=url.pathname.split("/").filter(Boolean)[0];if(id)embed="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)}else if(host.endsWith("youtube.com")){const id=url.searchParams.get("v")||(url.pathname.match(/\/(?:embed|shorts)\/([^/?]+)/)||[])[1];if(id)embed="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)}else if(host.endsWith("vimeo.com")){const id=url.pathname.split("/").filter(Boolean).pop();if(/^\d+$/.test(id||""))embed="https://player.vimeo.com/video/"+id}if(embed)return{kind:"embed",url:embed};if(/\.(mp4|webm|ogv)(?:$|[?#])/i.test(url.href))return{kind:"file",url:url.href}}catch(_){}return null}
 let sportsNewsItems=[],sportsSlideIndex=0;
 function isSportsStory(item){
@@ -538,6 +572,9 @@ function render() {
     const haystack = [item.title,item.source,item.category,item.district].join(" ").toLocaleLowerCase("tr");
     return matchesCategory && (!query || haystack.includes(query));
   });
+  const visibleNews = activeFilter === "Tümü"
+    ? balancedHomepageNews(filtered, 60, 8)
+    : sortNewsNewestFirst(filtered).slice(0, 60);
   grid.replaceChildren();
   renderLocalTrends();
   count.textContent = filtered.length + " haber";
@@ -547,7 +584,7 @@ function render() {
     empty.textContent = "Bu seçimle eşleşen haber bulunamadı.";
     grid.appendChild(empty);
   } else {
-    filtered.slice(0, 60).forEach(item => grid.appendChild(makeCard(item)));
+    visibleNews.forEach(item => grid.appendChild(makeCard(item)));
   }
   document.querySelectorAll(".chip").forEach(button =>
     button.classList.toggle("active", button.dataset.filter === activeFilter));
@@ -715,7 +752,7 @@ async function loadNews() {
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
     allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
-    featuredNews = allNews.filter(item => item.manual !== true).slice(0,12);
+    featuredNews = balancedHomepageNews(allNews.filter(item => item.manual !== true), 12, 3);
     if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);
     currentHeroIndex = Math.min(currentHeroIndex, Math.max(featuredNews.length - 1, 0));
     showHero(currentHeroIndex);
