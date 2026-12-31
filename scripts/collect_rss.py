@@ -21,6 +21,7 @@ MAX_AGE_DAYS = 7
 MAX_IMAGE_LOOKUPS = 8
 MAX_FALLBACK_LOOKUPS = 6
 FEED_IMAGE_LOOKUP_LIMIT = 3
+# Bounded enrichment leaves time for RSS collection, validation, and safe publication.
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
 _OPENVERSE_RATE_LIMITED = False
