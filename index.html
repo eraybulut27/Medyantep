@@ -429,7 +429,11 @@ async function loadNews() {
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
     allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
-    featuredNews = allNews.filter(item => item.manual !== true).slice(0,12);\n    if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);\n    currentHeroIndex = 0;\n    showHero(0);\n    restartHeroTimer();
+    featuredNews = allNews.filter(item => item.manual !== true).slice(0,12);
+    if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);
+    currentHeroIndex = 0;
+    showHero(0);
+    restartHeroTimer();
     renderCornerColumns();
     function updateBreakingTicker(){
  const track=document.getElementById("tickerTrack");
