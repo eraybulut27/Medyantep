@@ -568,21 +568,11 @@ function setHero(item) {
     heroImage.src = fallbackImage(item, false);
   };
   heroImage.src = imageFor(item) || fallbackImage(item, false);
-  heroImage.style.cursor = safeLink(item.link) || (item.manual && item.id) ? "pointer" : "default";
-  heroImage.title = "Haberi açmak için dokunun";
-  heroImage.addEventListener("click", () => {
-    const articleUrl = item.manual && item.id
-      ? "./haber.html?id=" + encodeURIComponent(item.id)
-      : safeLink(item.link);
-    if (!articleUrl) return;
-    if (item.manual) {
-      window.location.href = articleUrl;
-    } else {
-      window.open(articleUrl, "_blank", "noopener,noreferrer");
-      recordLocalStoryView(item);
-    }
-  });
+  heroImage.alt = item.title || "Öne çıkan haber";
   hero.appendChild(heroImage);
+  hero.style.cursor = (safeLink(item.link) || (item.manual && item.id)) ? "pointer" : "default";
+  hero.setAttribute("role", "link");
+  hero.setAttribute("aria-label", "Haberi aç: " + (item.title || "Öne çıkan haber"));
   const copy = document.createElement("div");
   copy.className = "hero-copy";
   const tag = document.createElement("span");
@@ -641,6 +631,28 @@ function restartHeroTimer() {
   if (featuredNews.length > 1) heroTimer = setInterval(() => showHero(currentHeroIndex + 1), 6000);
 }
 let heroTouchStartX = 0;
+hero.addEventListener("click", event => {
+  // Sayfalama düğmeleri yalnızca haberler arasında gezinmeli; kartın geri kalanı haberi açar.
+  if (event.target.closest(".hero-pager, button, a")) return;
+  const item = featuredNews[currentHeroIndex];
+  if (!item) return;
+  const articleUrl = item.manual && item.id
+    ? "./haber.html?id=" + encodeURIComponent(item.id)
+    : safeLink(item.link);
+  if (!articleUrl) return;
+  if (item.manual) {
+    window.location.href = articleUrl;
+  } else {
+    window.open(articleUrl, "_blank", "noopener,noreferrer");
+    recordLocalStoryView(item);
+  }
+});
+hero.addEventListener("keydown", event => {
+  if (event.key !== "Enter" && event.key !== " ") return;
+  if (event.target.closest(".hero-pager, button, a")) return;
+  event.preventDefault();
+  hero.click();
+});
 hero.addEventListener("touchstart", event => { heroTouchStartX = event.changedTouches[0].clientX; }, {passive:true});
 hero.addEventListener("touchend", event => {
   const delta = event.changedTouches[0].clientX - heroTouchStartX;
