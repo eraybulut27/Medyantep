@@ -123,6 +123,78 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
 @media(max-width:390px){.sports-mini-rail{grid-template-columns:repeat(2,minmax(0,1fr))}.sports-mini-card:nth-child(n+5){display:none}.sports-feature{min-height:180px}}
 /* Hafif ilk çizim: kartlar ekrana yaklaştıkça çizilir, görseller ana iş parçacığını bekletmez. */
 .news-card{content-visibility:auto;contain-intrinsic-size:300px 360px}
+
+/* MEDYANTEP LOGO — oranı koruyan duyarlı yerleşim */
+header .top{
+  min-height:0;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(14px,2vw,28px);
+  padding:14px 0;
+}
+header .brand-link{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  flex:0 1 500px;
+  width:min(500px,48%);
+  min-width:0;
+  line-height:0;
+}
+header .brand-logo{
+  display:block;
+  width:100%;
+  max-width:500px;
+  height:auto !important;
+  max-height:none !important;
+  aspect-ratio:1400 / 320;
+  object-fit:contain;
+  object-position:center;
+  flex:none;
+}
+footer .brand-logo{
+  width:min(330px,100%) !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:contain;
+}
+@media(max-width:600px){
+  header .top{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+    padding:14px 0 12px;
+  }
+  header .brand-link{
+    flex:0 1 auto;
+    width:min(100%,390px);
+    max-width:100%;
+    justify-content:center;
+    margin:0 auto;
+  }
+  header .brand-logo{
+    width:100%;
+    max-width:390px;
+    height:auto !important;
+    max-height:none !important;
+    aspect-ratio:1400 / 320;
+    object-fit:contain;
+    object-position:center;
+  }
+  header .search{
+    width:100%;
+    max-width:460px;
+    flex:0 1 auto;
+    margin:0 auto;
+  }
+}
+@media(max-width:360px){
+  header .brand-link{width:100%}
+  header .brand-logo{max-width:100%}
+  header .top{gap:10px}
+}
+
 </style>
 </head>
 <body>
