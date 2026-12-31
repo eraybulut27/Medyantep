@@ -17,8 +17,8 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 ARCHIVE_OUTPUT = "data/news_archive.json"
 MAX_AGE_DAYS = 7
-MAX_IMAGE_LOOKUPS = 55
-MAX_FALLBACK_LOOKUPS = 55
+MAX_IMAGE_LOOKUPS = 80
+MAX_FALLBACK_LOOKUPS = 80
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
@@ -527,6 +527,8 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
     ]
     title_lower = clean(title).casefold()
     semantic_terms = [
+        (("gaziantep üniversitesi", "Gaziantep University campus aerial view"),
+        (("gaziantep fk", "Gaziantep FK football club official crest"),
         (("baklava", "katmer", "lahmacun", "mutfak", "yemek"), "Gaziantep traditional food baklava restaurant"),
         (("zeugma", "mozaik", "arkeoloji", "müze"), "Zeugma mosaic museum ancient Roman mosaic"),
         (("fıstık", "antep fıstığı", "hasat", "çiftçi", "tarım"), "Antep pistachio agriculture harvest farmers"),
@@ -543,6 +545,10 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
     semantic_query = next((query for keys, query in semantic_terms if any(key in title_lower for key in keys)), "")
     category_query = semantic_query or category_terms.get(category, "Turkey news")
     title_query = " ".join(words[:4])
+    if "gaziantep üniversitesi" in title_lower:
+        title_query = "Gaziantep University campus"
+    elif "gaziantep fk" in title_lower:
+        title_query = "Gaziantep FK football club"
     queries = []
     if title_query:
         queries.append(title_query)
@@ -656,6 +662,8 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
     normalized = clean(title).casefold()
     # Entity-aware queries beat broad category searches.
     entity_queries = [
+        ("gaziantep üniversitesi", "Gaziantep University campus"),
+        ("gaziantep fk", "Gaziantep FK football club crest"),
         ("iyi parti", "IYI Party logo"),
         ("ak parti", "Justice and Development Party Turkey logo"),
         ("chp", "Republican People's Party Turkey logo"),
@@ -771,6 +779,21 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
     except Exception as error:
         print("WIKIMEDIA GORSEL ARAMASI HATASI:", str(error)[:160])
     return ""
+
+
+def get_entity_image(title, category="Gaziantep", used_images=None):
+    """Use an entity's own official mark when a story has no photograph."""
+    normalized = clean(title).casefold().replace("ı", "i")
+    # Official club logo asset; used only as a clearly relevant sports fallback.
+    if "gaziantep fk" in normalized:
+        return "https://www.gaziantepfk.org/storage/uploads/f4dabf4e-eaae-4b46-96f4-2d8911acee1a/GFK-Logo.png"
+    # For Gaziantep University, prefer a Commons/Openverse campus photograph
+    # with a reusable licence rather than a generic university illustration.
+    if "gaziantep universitesi" in normalized or "gaziantep university" in normalized:
+        return get_wikimedia_image("Gaziantep Üniversitesi kampüs", "Eğitim", used_images) or get_fallback_image(
+            "Gaziantep University campus", "Eğitim", used_images
+        )
+    return get_wikimedia_image(title, category, used_images) or get_fallback_image(title, category, used_images)
 
 def get_category(title, default="Gaziantep"):
     title = clean(title).casefold()
@@ -986,9 +1009,7 @@ def main():
                         and fallback_lookups < MAX_FALLBACK_LOOKUPS):
                     fallback_last_attempt = datetime.now(timezone.utc).isoformat()
                     fallback_category = get_category(title, source.get("category", "Gaziantep"))
-                    fallback = get_wikimedia_image(
-                        title, fallback_category, set(image_usage)
-                    ) or get_fallback_image(
+                    fallback = get_entity_image(
                         title, fallback_category, set(image_usage)
                     )
                     fallback_lookups += 1
@@ -1083,7 +1104,7 @@ def main():
                 pass
         image_url = get_article_image(item["link"])
         if not image_url and fallback_lookups < MAX_FALLBACK_LOOKUPS:
-            image_url = get_fallback_image(
+            image_url = get_entity_image(
                 item.get("title", ""),
                 item.get("category", "Gaziantep"),
                 set(image_usage)
