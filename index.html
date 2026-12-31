@@ -288,6 +288,18 @@ function imageFor(item) {
    illustration = `<path d="M700 390V290h85v100M820 390V230h85v160M940 390V165h85v225M1060 390V110h85v280" fill="#fff" opacity=".18"/><path d="M690 180l125-55 115 35 145-100" fill="none" stroke="#f4c65e" stroke-width="13" stroke-linecap="round"/><path d="M1050 60h35v35" fill="none" stroke="#f4c65e" stroke-width="13"/>`;
   } else if (kind === "fire") {
    illustration = `<path d="M930 410c-115-75-110-170-35-260 0 85 55 85 45 10 100 100 135 180 70 250-30 33-60 40-80 0z" fill="#f4a34d"/><path d="M930 405c-50-45-45-95-5-145 5 45 35 45 32 5 55 55 60 105 25 140-18 18-38 20-52 0z" fill="#ffe6a4"/>`;
+  } else if (kind === "politics") {
+   illustration = `<path d="M650 205l280-125 280 125v35H650z" fill="#fff" opacity=".22"/><path d="M700 240h460v35H700zM735 275v130m95-130v130m95-130v130m95-130v130m95-130v130M690 410h480" stroke="#fff" stroke-width="13" opacity=".72" fill="none"/><path d="M930 65v-45m-35 35h70" stroke="#f4c65e" stroke-width="10" stroke-linecap="round"/>`;
+  } else if (kind === "education") {
+   illustration = `<path d="M680 180q125-55 250 0v245q-125-55-250 0zM930 180q125-55 250 0v245q-125-55-250 0z" fill="#fff" opacity=".17" stroke="#fff" stroke-width="10"/><path d="M930 180v245M720 235h160m-160 45h160m90-45h160m-160 45h160" stroke="#fff" stroke-width="9" opacity=".7"/>`;
+  } else if (kind === "health") {
+   illustration = `<path d="M780 115h300v300H780z" fill="#fff" opacity=".13"/><path d="M900 165h60v85h85v60h-85v85h-60v-85h-85v-60h85z" fill="#fff" opacity=".85"/>`;
+  } else if (kind === "world") {
+   illustration = `<circle cx="930" cy="265" r="175" fill="none" stroke="#fff" stroke-width="12" opacity=".7"/><ellipse cx="930" cy="265" rx="75" ry="175" fill="none" stroke="#fff" stroke-width="9" opacity=".6"/><path d="M760 205h340M755 325h350M930 90v350" stroke="#fff" stroke-width="8" opacity=".5"/>`;
+  } else if (kind === "culture") {
+   illustration = `<path d="M700 150h460v280H700z" fill="#fff" opacity=".12"/><path d="M760 180q-60 85 0 170m340-170q60 85 0 170" fill="none" stroke="#f4c65e" stroke-width="15"/><path d="M850 390V260q80-90 160 0v130" fill="none" stroke="#fff" stroke-width="12"/>`;
+  } else if (kind === "local") {
+   illustration = `<path d="M650 410V250l110-70 110 70v160M850 410V190l120-75 120 75v220M1080 410V280l90-55 90 55v130" fill="#fff" opacity=".16" stroke="#fff" stroke-width="9"/><path d="M735 410V310h55v100m115 0V260h55v150m115 0V325h45v85" fill="none" stroke="#fff" stroke-width="9" opacity=".65"/>`;
   } else {
    illustration = `<path d="M660 390l120-150 95 100 95-135 150 185z" fill="#fff" opacity=".13"/><path d="M760 390V275h340v115M825 275v-75h210v75" fill="none" stroke="#fff" stroke-width="10" opacity=".55"/><path d="M875 390v-75h110v75" fill="none" stroke="#fff" stroke-width="8" opacity=".55"/>`;
   }
@@ -437,33 +449,45 @@ function removeDuplicateStories(items) {
   }
   return unique;
 }
-function sortNewsNewestFirst(items) {
-  return [...items].sort((a,b) => {
-    const aTime = Date.parse(a.collected_at || a.date || "") || 0;
-    const bTime = Date.parse(b.collected_at || b.date || "") || 0;
-    return bTime - aTime;
-  });
+function newsTimestamp(item) {
+  const published = Date.parse(item.date || "");
+  const collected = Date.parse(item.collected_at || "");
+  return Number.isFinite(published) && published > 0 ? published :
+    (Number.isFinite(collected) ? collected : 0);
 }
-// Ana sayfada tek bir kategorinin haberleri doldurmasını önle.
+function sortNewsNewestFirst(items) {
+  return [...items].sort((a,b) => newsTimestamp(b) - newsTimestamp(a));
+}
+// Kategorileri sırayla dolaş: ilk ekranda siyaset/spor/ekonomi/yerel
+// haberleri yan yana görünür; bir kategori diğerlerini aşağı itemez.
 function balancedHomepageNews(items, limit = 60, maxPerCategory = 8) {
-  const ordered = sortNewsNewestFirst(items);
-  const selected = [];
-  const selectedIds = new Set();
-  const categoryCounts = new Map();
-  for (const item of ordered) {
+  const groups = new Map();
+  for (const item of sortNewsNewestFirst(items)) {
     const category = String(item.category || "Diğer").trim() || "Diğer";
-    const count = categoryCounts.get(category) || 0;
-    if (count >= maxPerCategory) continue;
-    selected.push(item);
-    selectedIds.add(item.id || item.link || item.title);
-    categoryCounts.set(category, count + 1);
-    if (selected.length >= limit) return selected;
+    if (!groups.has(category)) groups.set(category, []);
+    groups.get(category).push(item);
   }
-  for (const item of ordered) {
-    const key = item.id || item.link || item.title;
-    if (selectedIds.has(key)) continue;
-    selected.push(item);
-    if (selected.length >= limit) break;
+  const selected = [];
+  const keys = [...groups.keys()];
+  for (let round = 0; selected.length < limit; round++) {
+    let added = false;
+    for (const category of keys) {
+      const group = groups.get(category);
+      if (round >= Math.min(group.length, maxPerCategory)) continue;
+      selected.push(group[round]);
+      added = true;
+      if (selected.length >= limit) break;
+    }
+    if (!added) break;
+  }
+  if (selected.length < limit) {
+    const used = new Set(selected.map(item => item.id || item.link || item.title));
+    for (const item of sortNewsNewestFirst(items)) {
+      const key = item.id || item.link || item.title;
+      if (used.has(key)) continue;
+      selected.push(item);
+      if (selected.length >= limit) break;
+    }
   }
   return selected;
 }
@@ -681,24 +705,34 @@ function editorialImportance(item) {
 let lastBreakingHeroSignature = "";
 async function refreshBreakingHero() {
   try {
-    const response = await fetch("./data/breaking_news.json?v=" + Date.now(), {cache:"no-store"});
+    const response = await fetch("./data/breaking_news.json", {cache:"no-cache"});
     if (!response.ok) return;
     const rows = await response.json();
     if (!Array.isArray(rows)) return;
+    const inferCategory = title => {
+      const value = String(title || "").toLocaleLowerCase("tr");
+      const rules = [
+        ["Spor",["spor","futbol","maç","transfer","gaziantep fk","basketbol","voleybol","süper lig"]],
+        ["Ekonomi",["ekonomi","faiz","borsa","dolar","euro","enflasyon","asgari ücret","ihracat"]],
+        ["Eğitim",["eğitim","okul","üniversite","öğrenci","öğretmen","sınav"]],
+        ["Sağlık",["sağlık","hastane","doktor","salgın"]],
+        ["Dünya",["israil","filistin","ukrayna","rusya","abd","avrupa","dünya"]],
+        ["Kültür-Sanat",["kültür","sanat","festival","konser","tiyatro","müze"]],
+        ["Asayiş",["kaza","tutuklandı","gözaltı","operasyon","yangın","hırsızlık","polis","jandarma"]],
+        ["Siyaset",["siyaset","parti","milletvekili","belediye başkanı","seçim","istifa","meclis","bahçeli","cumhurbaşkanı","bakan"]],
+        ["Gündem",["deprem","afet","artçı","sarsıntı","sel","heyelan","çığ","fırtına"]]
+      ];
+      for (const [category,words] of rules) if (words.some(word => value.includes(word))) return category;
+      return "Türkiye";
+    };
     const breaking = rows
       .filter(item => item && item.title && safeLink(item.link))
-      .map(item => ({...item, category:"Türkiye", status:"approved", manual:false}))
+      .map(item => ({...item, category:inferCategory(item.title), status:"approved", manual:false}))
       .sort((a,b) => editorialImportance(b) - editorialImportance(a));
-    const seen = new Set();
-    const unique = breaking.filter(item => {
-      const key = String(item.title).toLocaleLowerCase("tr").replace(/[^a-z0-9çğıöşü]+/g," ").trim();
-      if (!key || seen.has(key)) return false;
-      seen.add(key); return true;
-    });
+    const unique = removeDuplicateStories(breaking);
     const localOrApproved = allNews.filter(item => item && item.status === "approved" && item.manual !== true);
-    const next = [...unique, ...localOrApproved].filter((item,index,array) =>
-      array.findIndex(other => other.link === item.link) === index
-    ).slice(0,12);
+    const merged = removeDuplicateStories([...unique.slice(0,6), ...localOrApproved]);
+    const next = balancedHomepageNews(merged, 12, 2);
     if (!next.length) return;
     const signature = next.map(item => item.link || item.title).join("|");
     if (signature === lastBreakingHeroSignature) return;
@@ -748,7 +782,7 @@ async function loadNews() {
   if (window.medyantepNewsLoading) return;
   window.medyantepNewsLoading = true;
   try {
-    const response = await fetch("./data/pending_news.json?v=" + Date.now(), {cache:"no-store"});
+    const response = await fetch("./data/pending_news.json", {cache:"no-cache"});
     if (!response.ok) throw new Error("Haber dosyası alınamadı (HTTP " + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
@@ -772,7 +806,7 @@ async function loadNews() {
  if(!track)return;
  let headlines=[];
  try{
-  const response=await fetch("./data/breaking_news.json?v="+Date.now(),{cache:"no-store"});
+  const response=await fetch("./data/breaking_news.json",{cache:"no-cache"});
   if(response.ok){
    const items=await response.json();
    if(Array.isArray(items))headlines=items.filter(item=>item&&item.title&&item.link).sort((a,b)=>(Number(b.timestamp)||Date.parse(b.date)||0)-(Number(a.timestamp)||Date.parse(a.date)||0)).slice(0,20);
