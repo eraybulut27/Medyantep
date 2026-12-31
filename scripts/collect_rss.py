@@ -46,6 +46,31 @@ def title_similarity(first, second):
 
 
 def deduplicate_news(items):
+    # Benzer basliklari tek haberde birlestirirken farkli RSS kaynaklarindaki
+    # gorunme sayisini sakla. Bu sosyal medya yorum sayisi degil, kaynak kapsami.
+    ordered = sorted(items, key=lambda item: str(item.get("collected_at") or item.get("date") or ""), reverse=True)
+    unique = []
+    for item in ordered:
+        duplicate = None
+        for existing in unique:
+            same_source = clean(item.get("source")).casefold() == clean(existing.get("source")).casefold()
+            threshold = 0.40 if same_source else 0.88
+            if title_similarity(item.get("title"), existing.get("title")) >= threshold:
+                duplicate = existing
+                break
+        item_sources = item.get("trend_sources") or ([clean(item.get("source"))] if clean(item.get("source")) else [])
+        if duplicate:
+            combined = list(dict.fromkeys((duplicate.get("trend_sources") or ([clean(duplicate.get("source"))] if clean(duplicate.get("source")) else [])) + item_sources))
+            duplicate["trend_sources"] = combined
+            duplicate["trend_score"] = len(combined)
+        else:
+            item["trend_sources"] = list(dict.fromkeys(item_sources))
+            item["trend_score"] = len(item["trend_sources"])
+            unique.append(item)
+    return unique
+
+
+
     # En yeni kaydi koru; ayni kaynaktaki yakin basliklari ve farkli
     # kaynaklardaki neredeyse ayni basliklari tek habere indir.
     ordered = sorted(
