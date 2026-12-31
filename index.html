@@ -90,7 +90,7 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
 .ad-slot{display:flex;align-items:center;justify-content:center;position:relative;background:#fff;border:1px dashed #cbd3df;border-radius:8px;color:#8993a2;min-height:92px;margin:18px auto;text-align:center;overflow:hidden}
 .ad-slot small{position:absolute;top:5px;right:8px;font-size:9px;letter-spacing:.5px;color:#a0a8b4}.ad-slot strong{font-size:12px;font-weight:600}
 .ad-top{max-width:970px;min-height:90px}.ad-mid{max-width:970px;min-height:110px;margin:24px auto}
-.ticker-track{display:inline-flex;gap:34px;min-width:max-content;animation:newsTicker 42s linear infinite}
+.ticker-track{display:inline-flex;gap:34px;min-width:max-content;animation:newsTicker 42s linear infinite}.ticker-track a{color:#fff;text-decoration:none}.ticker-track a:hover{text-decoration:underline;color:#fff1b7}.ticker-track a:focus-visible{outline:2px solid #fff1b7;outline-offset:3px}
 .breaking .wrap{display:flex;align-items:center;gap:12px;overflow:hidden;white-space:nowrap}.breaking .wrap>b{flex:0 0 auto}.ticker-window{flex:1 1 auto;min-width:0;overflow:hidden}.breaking:hover .ticker-track{animation-play-state:paused}
 .ticker-track span:before{content:"●";font-size:8px;color:#ffe2a4;margin-right:9px}
 @keyframes newsTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -635,17 +635,32 @@ async function loadNews() {
     renderVideoNews();
     renderLocalTrends();
     renderSportsHub();
-    function updateBreakingTicker(){
+    async function updateBreakingTicker(){
  const track=document.getElementById("tickerTrack");
  if(!track)return;
- const headlines=allNews.slice(0,12).map(item=>String(item.title||"Medyantep'ten güncel haberler"));
- if(!headlines.length)headlines.push("Gaziantep ve ilçelerinden gelişmeler Medyantep'te.");
+ let headlines=[];
+ try{
+  const response=await fetch("./data/breaking_news.json?v="+Date.now(),{cache:"no-store"});
+  if(response.ok){
+   const items=await response.json();
+   if(Array.isArray(items))headlines=items.filter(item=>item&&item.title&&item.link).sort((a,b)=>(Number(b.timestamp)||Date.parse(b.date)||0)-(Number(a.timestamp)||Date.parse(a.date)||0)).slice(0,20);
+  }
+ }catch(error){console.warn("Son dakika akışı geçici olarak alınamadı:",error)}
+ if(!headlines.length)headlines=allNews.filter(item=>item&&item.status==="approved"&&item.category!=="Gaziantep"&&item.category!=="Araban").slice(0,12).map(item=>({title:item.title,link:item.link,source:item.source}));
+ if(!headlines.length)headlines=allNews.filter(item=>item&&item.status==="approved").slice(0,12).map(item=>({title:item.title,link:item.link,source:item.source}));
+ if(!headlines.length)headlines=[{title:"Türkiye ve Gaziantep'ten son dakika gelişmeleri Medyantep'te.",link:"https://medyantep.com.tr",source:"Medyantep"}];
  track.replaceChildren();
  for(let repeat=0;repeat<2;repeat++){
-  for(const headline of headlines){const item=document.createElement("span");item.textContent=headline;track.appendChild(item);}
+  for(const headline of headlines){
+   const item=document.createElement("span"),link=document.createElement("a");
+   link.textContent=headline.title;link.href=safeLink(headline.link)||"https://medyantep.com.tr";
+   link.target="_blank";link.rel="noopener noreferrer";link.title=(headline.source||"Haber kaynağı")+" · Haberi aç";
+   item.appendChild(link);track.appendChild(item);
+  }
  }
 }
 updateBreakingTicker();
+setInterval(updateBreakingTicker,120000);
     render();
   } catch (error) {
     grid.innerHTML = "";
