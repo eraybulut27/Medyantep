@@ -1,8 +1,6 @@
 name: "Medyantep - Yeni Haber"
 description: "Editörün kendi hazırladığı haberi onay kuyruğuna ekler."
 title: "[EDITÖR] "
-labels:
-  - manual-news
 body:
   - type: markdown
     attributes:
