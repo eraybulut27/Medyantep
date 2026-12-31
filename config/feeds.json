@@ -69,6 +69,30 @@
       "name": "Gaziantep De Olay - Kültür Sanat",
       "url": "https://gaziantepdeolay.com/rss/kultur-sanat",
       "category": "Kültür-Sanat"
+    },
+    {
+      "name": "TRT Haber Son Dakika",
+      "url": "https://www.trthaber.com/sondakika.rss",
+      "category": "Türkiye",
+      "ticker_only": true
+    },
+    {
+      "name": "NTV Son Dakika",
+      "url": "https://www.ntv.com.tr/son-dakika.rss",
+      "category": "Türkiye",
+      "ticker_only": true
+    },
+    {
+      "name": "Haber7 Son Dakika",
+      "url": "https://i12.haber7.net/sondakika/newsstand/latest.xml",
+      "category": "Türkiye",
+      "ticker_only": true
+    },
+    {
+      "name": "Anadolu Ajansı Güncel",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "category": "Türkiye",
+      "ticker_only": true
     }
   ]
 }
