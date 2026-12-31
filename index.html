@@ -195,12 +195,87 @@ footer .brand-logo{
   header .top{gap:10px}
 }
 
+
+/* MEDYANTEP HEADER FIX v2.0.3 — logo tam genişlik, orijinal oran korunur */
+header .wrap.top{
+  display:flex !important;
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  min-height:0;
+  padding:16px 0;
+}
+header .brand-link{
+  display:flex !important;
+  flex:0 1 500px;
+  width:min(500px,52%);
+  min-width:0;
+  align-items:center;
+  justify-content:flex-start;
+  margin:0;
+  line-height:0;
+}
+header .brand-logo{
+  display:block;
+  width:100% !important;
+  max-width:500px !important;
+  height:auto !important;
+  max-height:none !important;
+  aspect-ratio:1400 / 320;
+  object-fit:contain !important;
+  object-position:center;
+}
+header .search{
+  flex:0 1 390px;
+  width:min(390px,44%);
+  min-width:0;
+  margin:0;
+}
+@media (max-width:760px){
+  header .wrap.top{
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:13px !important;
+    padding:16px 0 13px !important;
+  }
+  header .brand-link{
+    flex:0 0 auto !important;
+    width:100% !important;
+    max-width:520px !important;
+    justify-content:center !important;
+    margin:0 auto !important;
+  }
+  header .brand-logo{
+    width:100% !important;
+    max-width:520px !important;
+    height:auto !important;
+    max-height:none !important;
+    aspect-ratio:1400 / 320;
+    object-fit:contain !important;
+    object-position:center !important;
+  }
+  header .search{
+    display:flex !important;
+    flex:0 0 auto !important;
+    width:100% !important;
+    max-width:520px !important;
+    margin:0 auto !important;
+  }
+}
+@media (max-width:390px){
+  header .wrap.top{gap:10px !important;padding:13px 0 11px !important}
+  header .brand-link,header .brand-logo{max-width:100% !important}
+}
+
 </style>
 </head>
 <body>
 <header>
   <div class="wrap top">
-    <a class="brand-link" href="./" aria-label="Medyantep ana sayfa"><img class="brand-logo" src="./assets/medyantep-logo.svg?v=2.0.2" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1400" height="320" fetchpriority="high" decoding="async"></a>
+    <a class="brand-link" href="./" aria-label="Medyantep ana sayfa"><img class="brand-logo" src="./assets/medyantep-logo.svg?v=2.0.3" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1400" height="320" fetchpriority="high" decoding="async"></a>
     <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Haberlerde ara..." aria-label="Haber ara"><button type="submit">ARA</button></form>
   </div>
   <nav><div class="wrap navinner" id="mainNav">
@@ -282,7 +357,7 @@ footer .brand-logo{
   <section class="video-news-section wrap" id="videoNewsSection" hidden aria-label="Video haberler"><div class="video-section-head"><div><span class="video-eyebrow">MEDYANTEP VİDEO</span><h2>VİDEO HABERLER</h2><p>Gaziantep ve gündemden görüntülü haberler</p></div><div class="video-controls"><button type="button" class="video-scroll" data-video-dir="-1" aria-label="Önceki videolar">‹</button><button type="button" class="video-scroll" data-video-dir="1" aria-label="Sonraki videolar">›</button></div></div><div class="video-rail" id="videoRail" tabindex="0" aria-label="Kaydırılabilir video haber listesi"></div></section>
 </main>
 <footer><div class="wrap">
-  <div class="footer-row"><div><img class="brand-logo" src="./assets/medyantep-logo.svg?v=2.0.2" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1400" height="320" loading="lazy" decoding="async" style="width:min(330px,100%);max-height:85px"><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
+  <div class="footer-row"><div><img class="brand-logo" src="./assets/medyantep-logo.svg?v=2.0.3" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1400" height="320" loading="lazy" decoding="async" style="width:min(330px,100%);max-height:85px"><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
   <div class="footer-nav"><a href="./">Ana Sayfa</a><a href="./kurumsal.html#hakkimizda">Hakkımızda</a><a href="./kurumsal.html#yayin-ilkeleri">Yayın İlkelerimiz</a><a href="./kurumsal.html#kunye">Künye</a><a href="./kurumsal.html#iletisim">İletişim</a></div></div>
   <div class="social-links" aria-label="Medyantep sosyal medya hesapları"><a class="social-instagram" href="https://www.instagram.com/medyantep.com.tr/" target="_blank" rel="noopener noreferrer" aria-label="Medyantep Instagram hesabını aç"><svg viewBox="0 0 48 48" role="img" aria-hidden="true"><defs><linearGradient id="igGradient" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ffb13d"/><stop offset="48%" stop-color="#e1306c"/><stop offset="100%" stop-color="#833ab4"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#igGradient)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="33" cy="15" r="2" fill="#fff"/></svg><span>Instagram'da Takip Et</span></a></div>
   <div class="footer-links" aria-label="Kurumsal ve yasal bağlantılar"><a href="./kurumsal.html#gizlilik">Gizlilik Politikası</a><a href="./kurumsal.html#kvkk">Kişisel Verilerin Korunması</a><a href="./kurumsal.html#cerezler">Çerez Politikası</a><a href="./kurumsal.html#kullanim">Kullanım Koşulları</a><a href="./kurumsal.html#duzeltme">Haber Düzeltme ve Tekzip</a><a href="./kurumsal.html#telif">Telif Hakları</a><a href="./kurumsal.html#reklam">Reklam ve İş Birliği</a></div>
