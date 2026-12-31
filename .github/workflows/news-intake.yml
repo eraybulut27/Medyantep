@@ -56,6 +56,7 @@ jobs:
           node --check sw.js
 
       - name: Haberleri kaydet
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "Medyantep Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
