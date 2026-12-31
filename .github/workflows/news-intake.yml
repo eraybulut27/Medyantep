@@ -8,8 +8,8 @@ on:
       - "scripts/collect_rss.py"
       - "config/feeds.json"
   schedule:
-    # 10 dakikada bir; GitHub zamanlanmış işleri yoğun saatlerde geciktirebilir.
-    - cron: "3,13,23,33,43,53 * * * *"
+    # 15 dakikada bir; haber toplama ile gorsel arama sureleri cakismasin.
+    - cron: "7,22,37,52 * * * *"
 
 # Aynı haber toplama işlerinin aynı anda main dalına yazmasını engeller.
 concurrency:
@@ -22,6 +22,7 @@ permissions:
 jobs:
   haber-topla:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
 
     steps:
       - name: Depoyu indir
