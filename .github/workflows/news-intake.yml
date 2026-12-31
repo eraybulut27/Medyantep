@@ -7,6 +7,7 @@ on:
     paths:
       - "scripts/collect_rss.py"
       - "config/feeds.json"
+      - "scripts/validate_data.py"
   schedule:
     # 15 dakikada bir; haber toplama ile gorsel arama sureleri cakismasin.
     - cron: "7,22,37,52 * * * *"
@@ -38,6 +39,9 @@ jobs:
 
       - name: Haberleri topla
         run: python scripts/collect_rss.py
+
+      - name: Haber verisini doğrula
+        run: python scripts/validate_data.py
 
       - name: Haberleri kaydet
         run: |
