@@ -45,6 +45,37 @@ def title_similarity(first, second):
     return len(a & b) / len(union) if union else 0.0
 
 
+def breaking_importance(item):
+    """Rank national headlines by editorial urgency, public impact and freshness."""
+    title = clean(item.get("title")).casefold()
+    score = 0
+    urgent = ("son dakika", "flaş gelişme", "acil", "az önce", "son durum")
+    high_impact = (
+        "deprem", "afet", "salgın", "seferberlik", "olağanüstü hal",
+        "cumhurbaşkanı", "bakanlar kurulu", "meclis", "yasa", "kararname",
+        "merkez bankası", "faiz kararı", "enflasyon", "asgari ücret",
+        "şehit", "terör saldırısı", "güvenlik", "kapatıldı", "istifa",
+        "seçim", "savaş", "ateşkes", "patlama", "sel", "yangın"
+    )
+    important = ("açıklandı", "duyuruldu", "karar verildi", "yasak", "uyarı", "kritik", "türkiye")
+    if any(term in title for term in urgent):
+        score += 100
+    if any(term in title for term in high_impact):
+        score += 35
+    if any(term in title for term in important):
+        score += 10
+    try:
+        stamp = float(item.get("timestamp") or 0)
+        age_hours = max(0.0, (datetime.now(timezone.utc).timestamp() - stamp) / 3600) if stamp else 24.0
+    except (TypeError, ValueError):
+        age_hours = 24.0
+    score += max(0, 30 - int(age_hours * 2))
+    source = clean(item.get("source")).casefold()
+    if any(name in source for name in ("trt", "anadolu ajansı", "ntv")):
+        score += 4
+    return score
+
+
 def deduplicate_news(items):
     # Benzer basliklari tek haberde birlestirirken farkli RSS kaynaklarindaki
     # gorunme sayisini sakla. Bu sosyal medya yorum sayisi degil, kaynak kapsami.
@@ -996,11 +1027,34 @@ def main():
     # Son dakika bandı için ayrı, yalnızca başlık/link içeren akış.
     # Bu kayıtlar ana haber havuzuna veya editör onay kuyruğuna girmez.
     breaking_unique = {}
-    for item in sorted(breaking_items, key=lambda value: value.get("timestamp", 0), reverse=True):
-        key = item.get("link") or item.get("title")
-        if key and key not in breaking_unique:
-            breaking_unique[key] = item
-    breaking_payload = list(breaking_unique.values())[:30]
+    ranked_breaking = sorted(
+        breaking_items,
+        key=lambda value: (breaking_importance(value), float(value.get("timestamp") or 0)),
+        reverse=True
+    )
+    for item in ranked_breaking:
+        title = clean(item.get("title"))
+        link = item.get("link")
+        if not title or not link:
+            continue
+        duplicate = next(
+            (existing for existing in breaking_unique.values()
+             if title_similarity(title, existing.get("title")) >= 0.78),
+            None
+        )
+        if duplicate:
+            duplicate["importance_score"] = max(
+                int(duplicate.get("importance_score") or 0),
+                breaking_importance(item)
+            )
+            continue
+        item["importance_score"] = breaking_importance(item)
+        breaking_unique[link] = item
+    breaking_payload = sorted(
+        breaking_unique.values(),
+        key=lambda value: (int(value.get("importance_score") or 0), float(value.get("timestamp") or 0)),
+        reverse=True
+    )[:40]
     breaking_temp = "data/breaking_news.json.tmp"
     with open(breaking_temp, "w", encoding="utf-8") as file:
         json.dump(breaking_payload, file, ensure_ascii=False, indent=2)
