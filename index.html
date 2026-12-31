@@ -271,9 +271,11 @@ function imageFor(item) {
    politics:["#26344d","#9a3445"], crash:["#27384c","#b44b3d"],
    fire:["#342b36","#b84b2f"], sport:["#103a4b","#16816e"],
    economy:["#17364a","#b28a35"], education:["#263d61","#4c78a5"],
-   health:["#17464b","#3d9690"], local:["#182d46","#347b83"]
+   health:["#17464b","#3d9690"], world:["#183b59","#4e8290"],
+   culture:["#49304f","#a45e74"], local:["#182d46","#347b83"]
   };
-  const colors = palettes[kind];
+  // Eksik tema paleti haber kartlarının tamamını durdurmasın.
+  const colors = palettes[kind] || palettes.local;
   const esc = value => String(value || "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[ch]));
   const label = esc(category.toLocaleUpperCase("tr"));
   const headline = esc(title || "Gaziantep'ten güncel haberler");
