@@ -93,6 +93,36 @@
       "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
       "category": "Türkiye",
       "ticker_only": true
+    },
+    {
+      "name": "Google Haberler - Son Dakika Türkiye",
+      "url": "https://news.google.com/rss/search?q=Türkiye+son+dakika&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Türkiye",
+      "ticker_only": true
+    },
+    {
+      "name": "Google Haberler - Türkiye Gündem",
+      "url": "https://news.google.com/rss/search?q=Türkiye+gündem+son+gelişmeler&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Türkiye",
+      "ticker_only": true
+    },
+    {
+      "name": "Google Haberler - Ekonomi Son Dakika",
+      "url": "https://news.google.com/rss/search?q=Türkiye+ekonomi+son+dakika&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Ekonomi",
+      "ticker_only": true
+    },
+    {
+      "name": "Google Haberler - Siyaset Son Dakika",
+      "url": "https://news.google.com/rss/search?q=Türkiye+siyaset+son+dakika&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Siyaset",
+      "ticker_only": true
+    },
+    {
+      "name": "Google Haberler - Afet ve Acil Gelişmeler",
+      "url": "https://news.google.com/rss/search?q=Türkiye+deprem+afet+acil+son+dakika&hl=tr&gl=TR&ceid=TR:tr",
+      "category": "Türkiye",
+      "ticker_only": true
     }
   ]
 }
