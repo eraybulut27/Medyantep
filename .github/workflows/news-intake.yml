@@ -8,7 +8,7 @@ on:
       - "scripts/collect_rss.py"
       - "config/feeds.json"
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/5 * * * *"
 
 # Aynı haber toplama işlerinin aynı anda main dalına yazmasını engeller.
 concurrency:
