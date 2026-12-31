@@ -4,6 +4,7 @@ from email.utils import parsedate_to_datetime
 import os
 import re
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from html import unescape
 from html.parser import HTMLParser
@@ -17,9 +18,9 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 ARCHIVE_OUTPUT = "data/news_archive.json"
 MAX_AGE_DAYS = 7
-MAX_IMAGE_LOOKUPS = 80
-MAX_FALLBACK_LOOKUPS = 80
-FEED_IMAGE_LOOKUP_LIMIT = 10
+MAX_IMAGE_LOOKUPS = 8
+MAX_FALLBACK_LOOKUPS = 6
+FEED_IMAGE_LOOKUP_LIMIT = 3
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
 _OPENVERSE_RATE_LIMITED = False
@@ -30,6 +31,12 @@ def clean(value):
     value = unescape(str(value or ""))
     value = re.sub(r"<[^>]+>", " ", value)
     return re.sub(r"\s+", " ", value).strip()
+
+
+def normalize_search_text(value):
+    """Normalize Turkish accents for reliable entity-name matching."""
+    normalized = unicodedata.normalize("NFKD", clean(value).casefold())
+    return "".join(char for char in normalized if not unicodedata.combining(char))
 
 
 def title_words(value):
@@ -471,7 +478,7 @@ def get_article_image(article_url):
     # Some publishers rate-limit requests, so keep retries and request volume low.
     for attempt in range(2):
         try:
-            raw, final_url = fetch_url(article_url, timeout=20, limit=3_000_000)
+            raw, final_url = fetch_url(article_url, timeout=8, limit=3_000_000)
             final_host = (urlparse(final_url).hostname or "").lower()
             if final_host == "news.google.com" or final_host.endswith(".google.com"):
                 print("Yayinci adresine yonlendirme tamamlanamadi:", final_host)
@@ -488,8 +495,8 @@ def get_article_image(article_url):
         except HTTPError as error:
             if error.code == 429 and attempt == 0:
                 print("Gorsel kaynagi istek siniri koydu; bekleniyor.")
-                time.sleep(15)
-                continue
+                print("Gorsel kaynagi istek siniri koydu; tekrar denenmeyecek.")
+                return ""
             print("Gorsel alinamadi:", str(error)[:140])
             return ""
         except Exception as error:
@@ -558,7 +565,7 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
     # that Openverse does not index well.
     if category in ("Gaziantep", "Araban"):
         queries.append("Turkey city street architecture")
-    for query in queries:
+    for query in queries[:1]:
         if _OPENVERSE_RATE_LIMITED:
             break
         params = (
@@ -569,7 +576,7 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
         try:
             raw, _ = fetch_url(
                 "https://api.openverse.org/v1/images/?" + params,
-                timeout=20,
+                timeout=8,
                 limit=2_000_000,
             )
             payload = json.loads(raw.decode("utf-8", errors="replace"))
@@ -733,7 +740,7 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
     try:
         raw, _ = fetch_url(
             "https://commons.wikimedia.org/w/api.php?" + params,
-            timeout=20,
+            timeout=8,
             limit=2_000_000,
         )
         payload = json.loads(raw.decode("utf-8", errors="replace"))
@@ -783,7 +790,7 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
 
 def get_entity_image(title, category="Gaziantep", used_images=None):
     """Use an entity's own official mark when a story has no photograph."""
-    normalized = clean(title).casefold().replace("ı", "i")
+    normalized = normalize_search_text(title)
     # Official club logo asset; used only as a clearly relevant sports fallback.
     if "gaziantep fk" in normalized:
         return "https://www.gaziantepfk.org/storage/uploads/f4dabf4e-eaae-4b46-96f4-2d8911acee1a/GFK-Logo.png"
@@ -969,7 +976,6 @@ def main():
                         # böylece aynı haber her 30 dakikada yeniden denenmez.
                         entry["_medyantep_image_last_attempt"] = attempt_time
                         entry["_medyantep_image_attempts"] = 1
-                    time.sleep(2.0)
 
                 # Kaynak sayfasi da ayni genel gorseli veriyorsa kullanma.
                 if image_url and image_usage.get(image_url, 0) > 0:
@@ -1117,7 +1123,6 @@ def main():
             item["image_url"] = image_url
             image_usage[image_url] = 1
             updated += 1
-        time.sleep(1.25)
 
     if successful_feeds == 0:
         raise RuntimeError("Hicbir RSS kaynagi okunamadi. Mevcut haber dosyasi korunuyor.")
