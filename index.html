@@ -350,7 +350,23 @@ function makeCard(item) {
     img.src = fallbackImage(item);
   };
   img.src = imageFor(item) || fallbackImage(item);
-  thumb.appendChild(img);
+  const imageUrl = item.manual && item.id
+    ? "./haber.html?id=" + encodeURIComponent(item.id)
+    : safeLink(item.link);
+  if (imageUrl) {
+    const imageLink = document.createElement("a");
+    imageLink.href = imageUrl;
+    imageLink.setAttribute("aria-label", (item.title || "Haberi") + " haberini aç");
+    if (!item.manual) {
+      imageLink.target = "_blank";
+      imageLink.rel = "noopener noreferrer";
+      imageLink.addEventListener("click", () => recordLocalStoryView(item));
+    }
+    imageLink.appendChild(img);
+    thumb.appendChild(imageLink);
+  } else {
+    thumb.appendChild(img);
+  }
   const body = document.createElement("div");
   body.className = "card-body";
   const category = document.createElement("span");
@@ -552,6 +568,20 @@ function setHero(item) {
     heroImage.src = fallbackImage(item, false);
   };
   heroImage.src = imageFor(item) || fallbackImage(item, false);
+  heroImage.style.cursor = safeLink(item.link) || (item.manual && item.id) ? "pointer" : "default";
+  heroImage.title = "Haberi açmak için dokunun";
+  heroImage.addEventListener("click", () => {
+    const articleUrl = item.manual && item.id
+      ? "./haber.html?id=" + encodeURIComponent(item.id)
+      : safeLink(item.link);
+    if (!articleUrl) return;
+    if (item.manual) {
+      window.location.href = articleUrl;
+    } else {
+      window.open(articleUrl, "_blank", "noopener,noreferrer");
+      recordLocalStoryView(item);
+    }
+  });
   hero.appendChild(heroImage);
   const copy = document.createElement("div");
   copy.className = "hero-copy";
