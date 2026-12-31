@@ -36,41 +36,6 @@
       "category": "Gaziantep"
     },
     {
-      "name": "Gaziantep De Olay",
-      "url": "https://gaziantepdeolay.com/rss",
-      "category": "Gaziantep"
-    },
-    {
-      "name": "Gaziantep De Olay - Gündem",
-      "url": "https://gaziantepdeolay.com/rss/gundem",
-      "category": "Gündem"
-    },
-    {
-      "name": "Gaziantep De Olay - Politika",
-      "url": "https://gaziantepdeolay.com/rss/politika",
-      "category": "Siyaset"
-    },
-    {
-      "name": "Gaziantep De Olay - Spor",
-      "url": "https://gaziantepdeolay.com/rss/spor",
-      "category": "Spor"
-    },
-    {
-      "name": "Gaziantep De Olay - Ekonomi",
-      "url": "https://gaziantepdeolay.com/rss/ekonomi",
-      "category": "Ekonomi"
-    },
-    {
-      "name": "Gaziantep De Olay - Sağlık",
-      "url": "https://gaziantepdeolay.com/rss/saglik",
-      "category": "Sağlık"
-    },
-    {
-      "name": "Gaziantep De Olay - Kültür Sanat",
-      "url": "https://gaziantepdeolay.com/rss/kultur-sanat",
-      "category": "Kültür-Sanat"
-    },
-    {
       "name": "TRT Haber Son Dakika",
       "url": "https://www.trthaber.com/sondakika.rss",
       "category": "Türkiye",
@@ -104,12 +69,6 @@
       "name": "Google Haberler - Türkiye Gündem",
       "url": "https://news.google.com/rss/search?q=Türkiye+gündem+son+gelişmeler&hl=tr&gl=TR&ceid=TR:tr",
       "category": "Türkiye",
-      "ticker_only": true
-    },
-    {
-      "name": "Google Haberler - Ekonomi Son Dakika",
-      "url": "https://news.google.com/rss/search?q=Türkiye+ekonomi+son+dakika&hl=tr&gl=TR&ceid=TR:tr",
-      "category": "Ekonomi",
       "ticker_only": true
     },
     {
