@@ -156,6 +156,11 @@ function safeLink(value) {
   try { const url = new URL(value); return ["https:","http:"].includes(url.protocol) ? url.href : ""; }
   catch { return ""; }
 }
+function imageFor(item) {
+  const original = safeLink(item.image_url);
+  if (item.id === "manual-issue-1" && (!original || original.endsWith("/eray-bulut-kose.jpg"))) return "https://github.com/user-attachments/assets/879307bd-54df-44b4-842b-cae77008c8e3";
+  return original;
+}
 // Kaynak fotoğrafı bulunmayan haberler için başlık odaklı tematik SVG.
  // Bunlar olay fotoğrafı değildir; temsili illüstrasyon olarak etiketlenir.
  function fallbackImage(item, includeTitle = true) {
@@ -238,7 +243,7 @@ function makeCard(item) {
     img.dataset.fallbackApplied = "1";
     img.src = fallbackImage(item);
   };
-  img.src = safeLink(item.image_url) || fallbackImage(item);
+  img.src = imageFor(item) || fallbackImage(item);
   thumb.appendChild(img);
   const body = document.createElement("div");
   body.className = "card-body";
@@ -336,7 +341,7 @@ function setHero(item) {
     heroImage.dataset.fallbackApplied = "1";
     heroImage.src = fallbackImage(item, false);
   };
-  heroImage.src = safeLink(item.image_url) || fallbackImage(item, false);
+  heroImage.src = imageFor(item) || fallbackImage(item, false);
   hero.appendChild(heroImage);
   const copy = document.createElement("div");
   copy.className = "hero-copy";
