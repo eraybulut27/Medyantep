@@ -15,8 +15,8 @@ import feedparser
 CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 MAX_AGE_DAYS = 10
-MAX_IMAGE_LOOKUPS = 20
-MAX_FALLBACK_LOOKUPS = 20
+MAX_IMAGE_LOOKUPS = 35
+MAX_FALLBACK_LOOKUPS = 35
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
@@ -479,6 +479,8 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
         "Sağlık": "hospital healthcare doctors",
         "Dünya": "international news world",
         "Türkiye": "Turkey government city",
+        "Gaziantep": "Gaziantep city landmarks streets bazaar",
+        "Araban": "Araban Gaziantep Turkey town agriculture",
     }
     words = [
         word for word in re.findall(r"[a-zA-Z0-9çğıöşüÇĞİÖŞÜ]+", clean(title))
@@ -486,7 +488,23 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
             "son", "dakika", "haber", "haberi", "haberleri"
         }
     ]
-    category_query = category_terms.get(category, "Turkey news")
+    title_lower = clean(title).casefold()
+    semantic_terms = [
+        (("baklava", "katmer", "lahmacun", "mutfak", "yemek"), "Gaziantep traditional food baklava restaurant"),
+        (("zeugma", "mozaik", "arkeoloji", "müze"), "Zeugma mosaic museum ancient Roman mosaic"),
+        (("fıstık", "antep fıstığı", "hasat", "çiftçi", "tarım"), "Antep pistachio agriculture harvest farmers"),
+        (("gaziantep fk", "futbol", "maç", "stadyum", "transfer"), "Gaziantep football club stadium soccer match"),
+        (("belediye", "başkan", "meclis", "ihale"), "Gaziantep municipality city hall council"),
+        (("üniversite", "öğrenci", "okul", "eğitim", "öğretmen"), "Gaziantep university school students classroom"),
+        (("hastane", "doktor", "sağlık", "ameliyat"), "Gaziantep hospital doctors healthcare"),
+        (("yangın", "itfaiye"), "firefighters fire engine emergency"),
+        (("kaza", "trafik", "yol"), "road traffic cars accident"),
+        (("festival", "konser", "sergi", "kültür", "sanat"), "Gaziantep culture festival art event"),
+        (("sanayi", "fabrika", "ihracat", "ekonomi"), "Gaziantep industry factory economy"),
+        (("deprem", "artçı", "sarsıntı"), "earthquake seismology buildings"),
+    ]
+    semantic_query = next((query for keys, query in semantic_terms if any(key in title_lower for key in keys)), "")
+    category_query = semantic_query or category_terms.get(category, "Turkey news")
     title_query = " ".join(words[:4])
     queries = []
     if title_query:
@@ -621,6 +639,24 @@ def get_wikimedia_image(title, category="Gaziantep", used_images=None):
         ("belediye", "municipal city hall Turkey"),
         ("üniversite", "university students Turkey"),
         ("hastane", "hospital doctors"),
+        ("baklava", "Gaziantep baklava Turkish dessert shop"),
+        ("zeugma", "Zeugma mosaic museum Gaziantep"),
+        ("mozaik", "ancient Roman mosaic museum"),
+        ("kale", "Gaziantep castle Turkey"),
+        ("belediye", "Gaziantep municipality city hall"),
+        ("şahinbey", "Sahinbey Gaziantep city district"),
+        ("şehitkamil", "Sehitkamil Gaziantep city district"),
+        ("araban", "Araban Gaziantep Turkey town"),
+        ("nizip", "Nizip Gaziantep Turkey town"),
+        ("islahiye", "Islahiye Gaziantep Turkey town"),
+        ("nurdağı", "Nurdagi Gaziantep Turkey town"),
+        ("fıstık", "Antep pistachio harvest agriculture"),
+        ("çiftçi", "Turkish farmers agriculture field"),
+        ("üniversite", "Gaziantep university campus students"),
+        ("festival", "Gaziantep cultural festival people"),
+        ("konser", "concert audience stage Turkey"),
+        ("yol", "Gaziantep city road traffic"),
+        ("toplantı", "Turkey public meeting conference"),
     ]
     query = next((term for key, term in entity_queries if key in normalized), "")
     if not query:
@@ -894,7 +930,7 @@ def main():
                 fallback_retry_allowed = (
                     not old
                     or not fallback_last_attempt
-                    or str(old.get("fallback_version") or "") != "2"
+                    or str(old.get("fallback_version") or "") != "3"
                 )
                 if fallback_last_attempt and not fallback_retry_allowed:
                     try:
@@ -922,7 +958,7 @@ def main():
                     if old:
                         old["fallback_last_attempt"] = fallback_last_attempt
                         old["fallback_attempts"] = int(old.get("fallback_attempts") or 0) + 1
-                        old["fallback_version"] = "2"
+                        old["fallback_version"] = "3"
                     else:
                         entry["_medyantep_fallback_last_attempt"] = fallback_last_attempt
                         entry["_medyantep_fallback_attempts"] = 1
@@ -963,7 +999,7 @@ def main():
                     "image_attempts": entry.get("_medyantep_image_attempts", 0),
                     "fallback_last_attempt": entry.get("_medyantep_fallback_last_attempt", ""),
                     "fallback_attempts": entry.get("_medyantep_fallback_attempts", 0),
-                    "fallback_version": "2",
+                    "fallback_version": "3",
                     "date": entry.get("published") or entry.get("updated") or "",
                     "status": "approved",
                     "collected_at": datetime.now(timezone.utc).isoformat()
@@ -1023,7 +1059,7 @@ def main():
             item["image_url"] = image_url
             image_usage[image_url] = 1
             updated += 1
-        time.sleep(2.0)
+        time.sleep(1.25)
 
     if successful_feeds == 0:
         raise RuntimeError("Hicbir RSS kaynagi okunamadi. Mevcut haber dosyasi korunuyor.")
