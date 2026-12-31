@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   add-manual-news:
-    if: startsWith(github.event.issue.title, '[EDITÖR]')
+    if: startsWith(github.event.issue.title, '[EDİTÖR]') || startsWith(github.event.issue.title, '[EDITÖR]')
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu indir
