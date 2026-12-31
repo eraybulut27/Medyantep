@@ -256,7 +256,13 @@ function makeCard(item) {
   meta.append(source,date);
   body.append(category,title,meta);
   const url = safeLink(item.link);
-  if (url) {
+  if (item.manual && item.id) {
+    const link = document.createElement("a");
+    link.className = "read";
+    link.href = "./haber.html?id=" + encodeURIComponent(item.id);
+    link.textContent = "Haberin tamamını oku →";
+    body.appendChild(link);
+  } else if (url) {
     const link = document.createElement("a");
     link.className = "read";
     link.href = url;
