@@ -16,7 +16,7 @@ if "manual-news" not in labels:
 
 body = str(issue.get("body") or "")
 def field(name):
-    pattern = r"(?im)^###\\s+" + re.escape(name) + r"\\s*\\n+(.*?)(?=\\n###\\s+|\\Z)"
+    pattern = r"(?im)^###\s+" + re.escape(name) + r"\s*\n+(.*?)(?=\n###\s+|\Z)"
     match = re.search(pattern, body, re.S)
     value = match.group(1).strip() if match else ""
     if value.lower() in {"_no response_", "n/a", "yok"}:
@@ -31,9 +31,8 @@ source = field("Kaynak / Muhabir") or "Medyantep Editör"
 if not category or not spot or not article:
     sys.exit("Kategori, haber spotu veya haber metni eksik.")
 
-# Issue gövdesine eklenen GitHub görselini de bul.
 if not image_url:
-    match = re.search(r"!\\[[^]]*\\]\\((https://[^)]+)\\)", body)
+    match = re.search(r"!\[[^]]*\]\((https://[^)]+)\)", body)
     if match:
         image_url = match.group(1).strip()
 if image_url:
@@ -42,7 +41,7 @@ if image_url:
         sys.exit("Görsel bağlantısı HTTPS olmalı.")
 
 news_id = "manual-issue-" + str(issue.get("number"))
-title = re.sub(r"^\\[EDITÖR\\]\\s*", "", str(issue.get("title") or "")).strip()
+title = re.sub(r"^\[EDITÖR\]\s*", "", str(issue.get("title") or "")).strip()
 if not title or title == "[EDITÖR]":
     sys.exit("Haber başlığı eksik.")
 now = datetime.now(timezone.utc).isoformat()
@@ -69,5 +68,5 @@ else:
                     "collected_at": now, "status": "pending", "manual": True})
 with open(DATA_FILE, "w", encoding="utf-8") as f:
     json.dump(news, f, ensure_ascii=False, indent=2)
-    f.write("\\n")
+    f.write("\n")
 print("Manuel haber onay kuyruğuna kaydedildi:", news_id)
