@@ -957,7 +957,7 @@ def main():
                     "fallback_attempts": entry.get("_medyantep_fallback_attempts", 0),
                     "fallback_version": "2",
                     "date": entry.get("published") or entry.get("updated") or "",
-                    "status": "pending",
+                    "status": "approved",
                     "collected_at": datetime.now(timezone.utc).isoformat()
                 }
                 news.append(item)
@@ -1058,7 +1058,7 @@ def main():
     breaking_temp = "data/breaking_news.json.tmp"
     with open(breaking_temp, "w", encoding="utf-8") as file:
         json.dump(breaking_payload, file, ensure_ascii=False, indent=2)
-        file.write("\\n")
+        file.write("\n")
     os.replace(breaking_temp, "data/breaking_news.json")
     print("Son dakika bandi kaydi:", len(breaking_payload))
 
