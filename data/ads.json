@@ -1,0 +1,14 @@
+{
+  "wide": {
+    "enabled": false,
+    "advertiser": "",
+    "image_url": "",
+    "target_url": ""
+  },
+  "sidebar": {
+    "enabled": false,
+    "advertiser": "",
+    "image_url": "",
+    "target_url": ""
+  }
+}
