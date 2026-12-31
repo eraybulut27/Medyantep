@@ -261,6 +261,8 @@ function imageFor(item) {
   else if (categoryKey.includes("ekonomi") || has("altin","dolar","euro","borsa","ekonomi","enflasyon","ihracat","ticaret")) kind = "economy";
   else if (categoryKey.includes("egitim") || has("okul","universite","ogrenci","egitim","ogretmen")) kind = "education";
   else if (categoryKey.includes("saglik") || has("hastane","saglik","doktor")) kind = "health";
+  else if (categoryKey.includes("dunya") || has("israil","filistin","ukrayna","rusya","avrupa","abd")) kind = "world";
+  else if (categoryKey.includes("kultur") || has("kultur","sanat","festival","konser","tiyatro","muzik")) kind = "culture";
   else if (categoryKey.includes("siyaset")) kind = "politics";
   else if (has("kaza","carpis","carpti","devrildi","zincirleme","trafik")) kind = "crash";
   else if (has("yangin","alev","itfaiye")) kind = "fire";
@@ -436,8 +438,7 @@ function titleSimilarity(first, second) {
   return common / (a.size + b.size - common || 1);
 }
 function removeDuplicateStories(items) {
-  const newestFirst = [...items].sort((a,b) =>
-    new Date(b.collected_at || b.date || 0) - new Date(a.collected_at || a.date || 0));
+  const newestFirst = sortNewsNewestFirst(items);
   const unique = [];
   for (const item of newestFirst) {
     const duplicate = unique.some(existing => {
