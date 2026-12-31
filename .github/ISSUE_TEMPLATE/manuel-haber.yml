@@ -1,0 +1,62 @@
+name: "Medyantep - Yeni Haber"
+description: "Editörün kendi hazırladığı haberi onay kuyruğuna ekler."
+title: "[EDITÖR] "
+labels:
+  - manual-news
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Haberi doldurun. Bu kayıt önce editör onayına düşer; onaylanmadan ana sayfada yayımlanmaz.
+        Fotoğraf için herkese açık doğrudan görsel bağlantısı kullanın (https://...jpg, .png, .webp). Görseli GitHub'da issue açıklamasına ekleyip oluşan görsel bağlantısını bu alana da yapıştırabilirsiniz.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - Gaziantep
+        - Araban
+        - Siyaset
+        - Ekonomi
+        - Spor
+        - Asayiş
+        - Eğitim
+        - Kültür-Sanat
+        - Sağlık
+        - Dünya
+        - Türkiye
+        - Gündem
+    validations:
+      required: true
+  - type: input
+    id: spot
+    attributes:
+      label: Haber spotu
+      description: Başlığın altında görünecek kısa özet.
+      placeholder: Haberin en önemli gelişmesini 1-2 cümlede yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: article
+    attributes:
+      label: Haber metni
+      description: Kendi hazırladığınız haber metni.
+      placeholder: Haber metnini buraya yazın...
+      render: markdown
+    validations:
+      required: true
+  - type: input
+    id: image_url
+    attributes:
+      label: Haber fotoğrafı bağlantısı
+      description: Doğrudan HTTPS görsel bağlantısı. Görsel eklemediyseniz boş bırakabilirsiniz.
+      placeholder: https://...
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Kaynak / Muhabir
+      placeholder: Medyantep / Muhabir adı / Resmî açıklama
+    validations:
+      required: false
