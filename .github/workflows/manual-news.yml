@@ -1,0 +1,41 @@
+name: Medyantep Manuel Haber Alımı
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+concurrency:
+  group: medyantep-news-intake-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  add-manual-news:
+    if: contains(github.event.issue.labels.*.name, 'manual-news')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Haberi onay kuyruğuna ekle
+        run: python scripts/add_manual_news.py
+      - name: Veriyi kaydet
+        run: |
+          git config user.name "Medyantep Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pending_news.json
+          git diff --cached --quiet || git commit -m "Editör manuel haber gönderdi"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort || true; exit 1; }
+            if git push origin HEAD:main; then exit 0; fi
+            sleep "$((attempt * 3))"
+          done
+          echo "Push 5 denemeden sonra başarısız." >&2
+          exit 1
