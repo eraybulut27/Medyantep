@@ -377,7 +377,7 @@ function setHero(item) {
   const headlineLower = headlineText.toLocaleLowerCase("tr");
   let editorialLabel = "ÖNE ÇIKAN HABER";
   let editorialTone = "";
-  if (/^\\s*(son dakika|flaş|acil)\\b/i.test(headlineText)) {
+  if (/^\s*(son dakika|flaş|acil)\b/i.test(headlineText)) {
     editorialLabel = "SON DAKİKA ❗"; editorialTone = "urgent";
   } else if (/(uyarı|dikkat|kritik|önemli gelişme)/i.test(headlineLower)) {
     editorialLabel = "DİKKAT ÇEKEN GELİŞME"; editorialTone = "attention";
