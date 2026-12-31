@@ -262,6 +262,27 @@ def get_image(entry, article_url):
     return ""
 
 
+def get_video(entry):
+    """RSS Media/enclosure alanlarindan dogrudan oynatilabilir video adresini al."""
+    candidates = []
+    for key in ("media_content", "media_group"):
+        value = entry.get(key, []) or []
+        if isinstance(value, dict):
+            value = [value]
+        for group in value:
+            if isinstance(group, dict):
+                candidates.append(group)
+                candidates.extend(x for x in (group.get("contents") or []) if isinstance(x, dict))
+    candidates.extend(x for x in (entry.get("enclosures", []) or []) if isinstance(x, dict))
+    candidates.extend(x for x in (entry.get("links", []) or []) if isinstance(x, dict) and str(x.get("rel", "")).lower() == "enclosure")
+    for media in candidates:
+        mime = str(media.get("type", "")).lower()
+        url = valid_url(media.get("url") or media.get("href"))
+        if url and (mime.startswith("video/") or re.search(r"\.(mp4|webm|ogv)(?:$|[?#])", url, re.I)):
+            return url
+    return ""
+
+
 def get_publisher_url(entry, article_url):
     # Google News RSS bazen haberin asil adresi yerine kendi yonlendirme
     # baglantisini verir. Feed icindeki source/alternate baglantilarindan
@@ -861,6 +882,7 @@ def main():
                     "category": get_category(title, source.get("category", "Gaziantep")),
                     "district": get_district(title, source.get("district", "")),
                     "image_url": image_url,
+                    "video_url": get_video(entry),
                     "image_last_attempt": entry.get("_medyantep_image_last_attempt", ""),
                     "image_attempts": entry.get("_medyantep_image_attempts", 0),
                     "fallback_last_attempt": entry.get("_medyantep_fallback_last_attempt", ""),
