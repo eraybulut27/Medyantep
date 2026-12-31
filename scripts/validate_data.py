@@ -27,7 +27,8 @@ def validate_news(items, relative_path, require_status=False):
         label = f"{relative_path}[{index}]"
         if not isinstance(item, dict):
             raise ValueError(f"{label}: news item must be an object")
-        for field in ("id", "title", "link"):
+        required_fields = ("id", "title", "link") if require_status else ("title", "link")
+        for field in required_fields:
             if not str(item.get(field) or "").strip():
                 raise ValueError(f"{label}: missing {field}")
         if not valid_http_url(item["link"]):
@@ -39,10 +40,11 @@ def validate_news(items, relative_path, require_status=False):
             missing_images += 1
         if require_status and not str(item.get("status") or "").strip():
             raise ValueError(f"{label}: missing publication status")
-        item_id = str(item["id"])
-        if item_id in seen_ids:
-            raise ValueError(f"{label}: duplicate news id {item_id}")
-        seen_ids.add(item_id)
+        item_id = str(item.get("id") or "").strip()
+        if item_id:
+            if item_id in seen_ids:
+                raise ValueError(f"{label}: duplicate news id {item_id}")
+            seen_ids.add(item_id)
     print(
         f"OK {relative_path}: {len(items)} records; "
         f"{missing_images} without source image (frontend fallback required)"
