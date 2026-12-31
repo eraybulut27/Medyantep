@@ -252,8 +252,8 @@ function imageFor(item) {
    {keys:["zafer partisi"],name:"ZAFER PARTİSİ",short:"ZAFER",color:"#243b70"},
    {keys:["anahtar parti"],name:"ANAHTAR PARTİ",short:"ANAHTAR",color:"#d1a52b"}
   ];
-  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\\u0300-\\u036f]/g,""))));
-  const categoryKey = category.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+  const party = parties.find(p => p.keys.some(key => normalized.includes(key.normalize("NFD").replace(/[\u0300-\u036f]/g,""))));
+  const categoryKey = category.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   let kind = "local";
   if (has("deprem","artci","sarsinti","fay hatti","heyelan","cig") || categoryKey.includes("deprem")) kind = "earthquake";
   else if (party) kind = "party";
