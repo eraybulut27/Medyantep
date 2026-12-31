@@ -758,7 +758,8 @@ async function loadNews() {
     currentHeroIndex = Math.min(currentHeroIndex, Math.max(featuredNews.length - 1, 0));
     showHero(currentHeroIndex);
     restartHeroTimer();
-    await refreshBreakingHero();
+    // Son dakika akışını arka planda yenile; bu istek takılırsa ana haber listesi beklemesin.
+    refreshBreakingHero();
     if (!window.medyantepBreakingRefresh) {
       window.medyantepBreakingRefresh = setInterval(refreshBreakingHero, 120000);
     }
