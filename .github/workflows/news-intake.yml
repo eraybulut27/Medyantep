@@ -43,6 +43,18 @@ jobs:
       - name: Haber verisini doğrula
         run: python scripts/validate_data.py
 
+      - name: JavaScript sözdizimini denetle
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", html, re.I | re.S)
+          Path("/tmp/medyantep-inline.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/medyantep-inline.js
+          node --check sw.js
+
       - name: Haberleri kaydet
         run: |
           git config user.name "Medyantep Bot"
