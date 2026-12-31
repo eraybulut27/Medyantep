@@ -630,6 +630,51 @@ function restartHeroTimer() {
   if (heroTimer) clearInterval(heroTimer);
   if (featuredNews.length > 1) heroTimer = setInterval(() => showHero(currentHeroIndex + 1), 6000);
 }
+function editorialImportance(item) {
+  const title = String(item.title || "").toLocaleLowerCase("tr");
+  let score = Number(item.importance_score) || 0;
+  if (/(son dakika|flaş gelişme|acil|az önce|son durum)/i.test(title)) score += 100;
+  if (/(deprem|afet|salgın|cumhurbaşkanı|bakanlar kurulu|meclis|yasa|kararname|merkez bankası|faiz kararı|enflasyon|asgari ücret|şehit|terör saldırısı|güvenlik|seçim|savaş|ateşkes|patlama|sel|yangın)/i.test(title)) score += 35;
+  if (/(açıklandı|duyuruldu|karar verildi|yasak|uyarı|kritik)/i.test(title)) score += 10;
+  const stamp = Number(item.timestamp) || Date.parse(item.date || "");
+  if (Number.isFinite(stamp) && stamp > 0) score += Math.max(0, 30 - Math.floor((Date.now() - stamp) / 3600000) * 2);
+  return score;
+}
+let lastBreakingHeroSignature = "";
+async function refreshBreakingHero() {
+  try {
+    const response = await fetch("./data/breaking_news.json?v=" + Date.now(), {cache:"no-store"});
+    if (!response.ok) return;
+    const rows = await response.json();
+    if (!Array.isArray(rows)) return;
+    const breaking = rows
+      .filter(item => item && item.title && safeLink(item.link))
+      .map(item => ({...item, category:"Türkiye", status:"approved", manual:false}))
+      .sort((a,b) => editorialImportance(b) - editorialImportance(a));
+    const seen = new Set();
+    const unique = breaking.filter(item => {
+      const key = String(item.title).toLocaleLowerCase("tr").replace(/[^a-z0-9çğıöşü]+/g," ").trim();
+      if (!key || seen.has(key)) return false;
+      seen.add(key); return true;
+    });
+    const localOrApproved = allNews.filter(item => item && item.status === "approved" && item.manual !== true);
+    const next = [...unique, ...localOrApproved].filter((item,index,array) =>
+      array.findIndex(other => other.link === item.link) === index
+    ).slice(0,12);
+    if (!next.length) return;
+    const signature = next.map(item => item.link || item.title).join("|");
+    if (signature === lastBreakingHeroSignature) return;
+    const currentLink = featuredNews[currentHeroIndex]?.link;
+    featuredNews = next;
+    lastBreakingHeroSignature = signature;
+    const retainedIndex = currentLink ? featuredNews.findIndex(item => item.link === currentLink) : -1;
+    currentHeroIndex = retainedIndex >= 0 ? retainedIndex : 0;
+    showHero(currentHeroIndex);
+    restartHeroTimer();
+  } catch (error) {
+    console.warn("Ulusal son dakika vitrini güncellenemedi:", error);
+  }
+}
 let heroTouchStartX = 0;
 hero.addEventListener("click", event => {
   // Sayfalama düğmeleri yalnızca haberler arasında gezinmeli; kartın geri kalanı haberi açar.
@@ -673,6 +718,10 @@ async function loadNews() {
     currentHeroIndex = 0;
     showHero(0);
     restartHeroTimer();
+    await refreshBreakingHero();
+    if (!window.medyantepBreakingRefresh) {
+      window.medyantepBreakingRefresh = setInterval(refreshBreakingHero, 120000);
+    }
     renderCornerColumns();
     renderVideoNews();
     renderLocalTrends();
