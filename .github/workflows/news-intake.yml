@@ -7,9 +7,10 @@ on:
     paths:
       - "scripts/collect_rss.py"
       - "config/feeds.json"
+      - "scripts/validate_data.py"
   schedule:
-    # 10 dakikada bir; GitHub zamanlanmış işleri yoğun saatlerde geciktirebilir.
-    - cron: "3,13,23,33,43,53 * * * *"
+    # 15 dakikada bir; haber toplama ile gorsel arama sureleri cakismasin.
+    - cron: "7,22,37,52 * * * *"
 
 # Aynı haber toplama işlerinin aynı anda main dalına yazmasını engeller.
 concurrency:
@@ -22,6 +23,7 @@ permissions:
 jobs:
   haber-topla:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
 
     steps:
       - name: Depoyu indir
@@ -38,7 +40,23 @@ jobs:
       - name: Haberleri topla
         run: python scripts/collect_rss.py
 
+      - name: Haber verisini doğrula
+        run: python scripts/validate_data.py
+
+      - name: JavaScript sözdizimini denetle
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", html, re.I | re.S)
+          Path("/tmp/medyantep-inline.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/medyantep-inline.js
+          node --check sw.js
+
       - name: Haberleri kaydet
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "Medyantep Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

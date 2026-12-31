@@ -242,7 +242,7 @@ function imageFor(item) {
  // Bunlar olay fotoğrafı değildir; temsili illüstrasyon olarak etiketlenir.
  function fallbackImage(item, includeTitle = true) {
   const title = String(item.title || "");
-  const entityTitle = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+  const entityTitle = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   if (entityTitle.includes("gaziantep fk")) return "https://www.gaziantepfk.org/storage/uploads/f4dabf4e-eaae-4b46-96f4-2d8911acee1a/GFK-Logo.png";
   const category = String(item.category || item.district || "Gaziantep");
   const normalized = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -351,7 +351,7 @@ function renderLocalTrends(){
  if(!sorted.length){const empty=document.createElement("li");empty.className="local-trend-empty";empty.textContent="Henüz gösterilecek yerel haber bulunamadı.";list.appendChild(empty);return}
  sorted.forEach((item,index)=>{
   const row=document.createElement("li");row.className="local-trend-row";const rank=document.createElement("span");rank.className="local-trend-rank";rank.textContent=String(index+1);
-  const thumb=document.createElement("img");thumb.className="local-trend-thumb";thumb.loading="lazy";thumb.alt="";thumb.src=imageFor(item)||fallbackImage(item,false);
+  const thumb=document.createElement("img");thumb.className="local-trend-thumb";thumb.loading="lazy";thumb.decoding="async";thumb.alt="";thumb.onerror=()=>{if(thumb.dataset.fallbackApplied)return;thumb.dataset.fallbackApplied="1";thumb.src=fallbackImage(item,false)};thumb.src=imageFor(item)||fallbackImage(item,false);
   const copy=document.createElement("div");copy.className="local-trend-copy";const link=document.createElement("a");link.href=safeLink(item.link)||"#";link.textContent=item.title||"Gaziantep gündeminden haber";
   if(safeLink(item.link)){link.target="_blank";link.rel="noopener noreferrer";link.addEventListener("click",()=>recordLocalStoryView(item))}
   const meta=document.createElement("small");
@@ -973,6 +973,9 @@ document.getElementById("searchForm").addEventListener("submit", event => {
   query = searchInput.value.trim().toLocaleLowerCase("tr");
   render();
 });
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  navigator.serviceWorker.register("./sw.js").catch(error => console.warn("Medyantep çevrimdışı önbellek:", error));
+}
 loadNews();
 if (!window.medyantepNewsRefresh) window.medyantepNewsRefresh = setInterval(() => { if (!document.hidden) loadNews(); }, 300000);
 </script>
