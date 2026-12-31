@@ -77,7 +77,10 @@ footer{background:var(--navy);color:#fff;border-top:4px solid var(--red);padding
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none!important}.news-card{transition:none!important}html{scroll-behavior:auto!important}}
 
 
-\n.managed-ad{display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:#fff;border:1px solid var(--line);min-height:110px;margin-top:18px}.managed-ad.wide{width:100%;height:110px}.managed-ad.sidebar{width:100%;height:250px}.managed-ad img{display:block;width:100%;height:100%;object-fit:contain;background:#fff}.managed-ad .ad-fallback{width:100%;height:100%;min-height:110px}.managed-ad.sidebar .ad-fallback{min-height:250px}.managed-ad-label{position:absolute;top:6px;right:9px;z-index:1;font-size:9px;letter-spacing:.5px;color:#8792a1;background:#ffffffd9;padding:3px 5px;border-radius:3px}\n</style>
+\n.managed-ad{display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:#fff;border:1px solid var(--line);min-height:110px;margin-top:18px}.managed-ad.wide{width:100%;height:110px}.managed-ad.sidebar{width:100%;height:250px}.managed-ad img{display:block;width:100%;height:100%;object-fit:contain;background:#fff}.managed-ad .ad-fallback{width:100%;height:100%;min-height:110px}.managed-ad.sidebar .ad-fallback{min-height:250px}.managed-ad-label{position:absolute;top:6px;right:9px;z-index:1;font-size:9px;letter-spacing:.5px;color:#8792a1;background:#ffffffd9;padding:3px 5px;border-radius:3px}\n
+/* Öne çıkan haberler: dokunmatik kaydırmalı vitrin */
+.hero-main{cursor:grab;touch-action:pan-y;transition:background .25s ease}.hero-main:active{cursor:grabbing}.hero-main img{transition:opacity .35s ease}.hero-copy{position:relative;z-index:2;padding-bottom:42px}.hero-pager{position:absolute;left:20px;right:20px;bottom:14px;z-index:5;display:flex;align-items:center;gap:5px;overflow-x:auto;scrollbar-width:none}.hero-pager::-webkit-scrollbar{display:none}.hero-page{flex:0 0 27px;height:27px;border:1px solid #ffffff55;border-radius:3px;background:#101d30d9;color:#fff;font-size:11px;font-weight:800;cursor:pointer}.hero-page.active,.hero-page:hover{background:var(--red);border-color:var(--red)}.hero-arrow{flex:0 0 30px;height:30px;border:1px solid #ffffff70;border-radius:50%;background:#101d30d9;color:#fff;font-size:17px;cursor:pointer}.hero-arrow:hover{background:var(--red)}.hero-counter{margin-left:auto;flex:0 0 auto;color:#fff;font-size:10px;font-weight:800;background:#101d30c9;padding:6px 8px;border-radius:4px}@media(max-width:760px){.hero-main{min-height:285px}.hero-pager{left:12px;right:12px;bottom:10px;gap:4px}.hero-page{flex-basis:24px;height:25px;font-size:10px}.hero-copy{padding-bottom:38px}.hero-counter{display:none}}
+</style>
 </head>
 <body>
 <header>
@@ -350,11 +353,14 @@ function render() {
   document.querySelectorAll("#mainNav a").forEach(link =>
     link.classList.toggle("active", (link.dataset.category || "") === activeFilter));
 }
+let featuredNews = [];
+let currentHeroIndex = 0;
+let heroTimer = null;
 function setHero(item) {
   if (!item) return;
   hero.replaceChildren();
   const heroImage = document.createElement("img");
-  heroImage.alt = "";
+  heroImage.alt = item.title || "Öne çıkan haber";
   heroImage.onerror = () => {
     if (heroImage.dataset.fallbackApplied) return;
     heroImage.dataset.fallbackApplied = "1";
@@ -373,7 +379,46 @@ function setHero(item) {
   desc.textContent = (item.source || "Medyantep") + " · Kaynağından okuyun";
   copy.append(tag,title,desc);
   hero.appendChild(copy);
+  const pager = document.createElement("div");
+  pager.className = "hero-pager";
+  pager.setAttribute("aria-label","Öne çıkan haberler arasında gezin");
+  const prev = document.createElement("button");
+  prev.className = "hero-arrow"; prev.type = "button"; prev.setAttribute("aria-label","Önceki haber"); prev.textContent = "‹";
+  prev.addEventListener("click", event => { event.stopPropagation(); showHero(currentHeroIndex - 1); restartHeroTimer(); });
+  pager.appendChild(prev);
+  const max = Math.min(featuredNews.length, 12);
+  for (let i=0;i<max;i++) {
+    const button = document.createElement("button");
+    button.type = "button"; button.className = "hero-page" + (i===currentHeroIndex ? " active" : "");
+    button.textContent = String(i+1); button.setAttribute("aria-label",(i+1)+". öne çıkan haber");
+    button.addEventListener("click", event => { event.stopPropagation(); showHero(i); restartHeroTimer(); });
+    pager.appendChild(button);
+  }
+  const next = document.createElement("button");
+  next.className = "hero-arrow"; next.type = "button"; next.setAttribute("aria-label","Sonraki haber"); next.textContent = "›";
+  next.addEventListener("click", event => { event.stopPropagation(); showHero(currentHeroIndex + 1); restartHeroTimer(); });
+  pager.appendChild(next);
+  const counter = document.createElement("span"); counter.className="hero-counter"; counter.textContent=(currentHeroIndex+1)+" / "+max; pager.appendChild(counter);
+  hero.appendChild(pager);
 }
+function showHero(index) {
+  if (!featuredNews.length) return;
+  currentHeroIndex = (index + featuredNews.length) % featuredNews.length;
+  setHero(featuredNews[currentHeroIndex]);
+}
+function restartHeroTimer() {
+  if (heroTimer) clearInterval(heroTimer);
+  if (featuredNews.length > 1) heroTimer = setInterval(() => showHero(currentHeroIndex + 1), 6000);
+}
+let heroTouchStartX = 0;
+hero.addEventListener("touchstart", event => { heroTouchStartX = event.changedTouches[0].clientX; }, {passive:true});
+hero.addEventListener("touchend", event => {
+  const delta = event.changedTouches[0].clientX - heroTouchStartX;
+  if (Math.abs(delta) > 45) { showHero(currentHeroIndex + (delta < 0 ? 1 : -1)); restartHeroTimer(); }
+}, {passive:true});
+hero.addEventListener("mouseenter", () => { if (heroTimer) clearInterval(heroTimer); });
+hero.addEventListener("mouseleave", restartHeroTimer);
+
 async function loadNews() {
   try {
     const response = await fetch("./data/pending_news.json?v=" + Date.now(), {cache:"no-store"});
@@ -381,7 +426,7 @@ async function loadNews() {
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Haber verisi liste biçiminde değil.");
     allNews = removeDuplicateStories(data.filter(item => item && item.status === "approved"));
-    setHero(allNews.find(item => item.manual !== true) || allNews[0]);
+    featuredNews = allNews.filter(item => item.manual !== true).slice(0,12);\n    if (!featuredNews.length && allNews.length) featuredNews = allNews.slice(0,1);\n    currentHeroIndex = 0;\n    showHero(0);\n    restartHeroTimer();
     renderCornerColumns();
     function updateBreakingTicker(){
  const track=document.getElementById("tickerTrack");
