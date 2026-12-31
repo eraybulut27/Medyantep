@@ -527,8 +527,8 @@ def get_fallback_image(title, category="Gaziantep", used_images=None):
     ]
     title_lower = clean(title).casefold()
     semantic_terms = [
-        (("gaziantep üniversitesi", "Gaziantep University campus aerial view"),
-        (("gaziantep fk", "Gaziantep FK football club official crest"),
+        (("gaziantep üniversitesi",), "Gaziantep University campus aerial view"),
+        (("gaziantep fk",), "Gaziantep FK football club official crest"),
         (("baklava", "katmer", "lahmacun", "mutfak", "yemek"), "Gaziantep traditional food baklava restaurant"),
         (("zeugma", "mozaik", "arkeoloji", "müze"), "Zeugma mosaic museum ancient Roman mosaic"),
         (("fıstık", "antep fıstığı", "hasat", "çiftçi", "tarım"), "Antep pistachio agriculture harvest farmers"),
