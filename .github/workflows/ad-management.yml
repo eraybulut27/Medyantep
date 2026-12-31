@@ -1,0 +1,64 @@
+name: Medyantep Reklam Yönetimi
+
+on:
+  workflow_dispatch:
+    inputs:
+      placement:
+        description: "Düzenlenecek reklam alanı"
+        required: true
+        type: choice
+        options:
+          - wide
+          - sidebar
+      advertiser:
+        description: "Reklam veren / marka adı"
+        required: true
+        type: string
+      image_url:
+        description: "Reklam görselinin doğrudan HTTPS bağlantısı"
+        required: false
+        type: string
+      target_url:
+        description: "Reklama tıklanınca açılacak HTTPS adresi"
+        required: false
+        type: string
+      enabled:
+        description: "Reklamı yayınla"
+        required: true
+        type: choice
+        options:
+          - "yes"
+          - "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: medyantep-ad-config
+  cancel-in-progress: false
+
+jobs:
+  update-ad:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reklam ayarını güncelle
+        env:
+          AD_PLACEMENT: ${{ inputs.placement }}
+          ADVERTISER: ${{ inputs.advertiser }}
+          AD_IMAGE_URL: ${{ inputs.image_url }}
+          AD_TARGET_URL: ${{ inputs.target_url }}
+          AD_ENABLED: ${{ inputs.enabled }}
+        run: python scripts/update_ad.py
+      - name: Değişikliği kaydet
+        run: |
+          git config user.name "Medyantep Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ads.json
+          git diff --cached --quiet || git commit -m "Reklam alanı güncellendi"
+          git push
