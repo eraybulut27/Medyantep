@@ -9,7 +9,7 @@ DATA_FILE = "data/pending_news.json"
 with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
     event = json.load(f)
 issue = event.get("issue") or {}
-if not str(issue.get("title") or "").startswith("[EDITÖR]"):
+if not str(issue.get("title") or "").startswith(("[EDİTÖR]", "[EDITÖR]")):
     print("Editör haber başlığı değil; işlem yapılmadı.")
     sys.exit(0)
 
@@ -40,7 +40,7 @@ if image_url:
         sys.exit("Görsel bağlantısı HTTPS olmalı.")
 
 news_id = "manual-issue-" + str(issue.get("number"))
-title = re.sub(r"^\[EDITÖR\]\s*", "", str(issue.get("title") or "")).strip()
+title = re.sub(r"^\[ED[İI]TÖR\]\s*", "", str(issue.get("title") or "")).strip()
 if not title or title == "[EDITÖR]":
     sys.exit("Haber başlığı eksik.")
 now = datetime.now(timezone.utc).isoformat()
