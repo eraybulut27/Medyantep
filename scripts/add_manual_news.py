@@ -9,9 +9,8 @@ DATA_FILE = "data/pending_news.json"
 with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
     event = json.load(f)
 issue = event.get("issue") or {}
-labels = {str(x.get("name", "")).lower() for x in issue.get("labels", [])}
-if "manual-news" not in labels:
-    print("Manuel haber etiketi yok; işlem yapılmadı.")
+if not str(issue.get("title") or "").startswith("[EDITÖR]"):
+    print("Editör haber başlığı değil; işlem yapılmadı.")
     sys.exit(0)
 
 body = str(issue.get("body") or "")
