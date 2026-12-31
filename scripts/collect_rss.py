@@ -748,6 +748,7 @@ def main():
 
     known = {str(item.get("id")): item for item in news if item.get("id")}
     feeds = load_feeds()
+    breaking_items = []
     if not feeds:
         raise RuntimeError("RSS kaynak listesi bos. Haber dosyasi degistirilmedi.")
 
@@ -788,6 +789,17 @@ def main():
 
                 published = get_published_time(entry)
                 if published and published < cutoff:
+                    continue
+
+                if source.get("ticker_only"):
+                    breaking_items.append({
+                        "title": title,
+                        "link": link,
+                        "source": name,
+                        "date": published.isoformat() if published else (entry.get("published") or entry.get("updated") or ""),
+                        "timestamp": published.timestamp() if published else 0
+                    })
+                    source_added += 1
                     continue
 
                 news_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:20]
@@ -980,6 +992,21 @@ def main():
     before_deduplication = len(news)
     news = deduplicate_news(news)
     print("Tekrarlanan haber temizligi:", before_deduplication - len(news))
+
+    # Son dakika bandı için ayrı, yalnızca başlık/link içeren akış.
+    # Bu kayıtlar ana haber havuzuna veya editör onay kuyruğuna girmez.
+    breaking_unique = {}
+    for item in sorted(breaking_items, key=lambda value: value.get("timestamp", 0), reverse=True):
+        key = item.get("link") or item.get("title")
+        if key and key not in breaking_unique:
+            breaking_unique[key] = item
+    breaking_payload = list(breaking_unique.values())[:30]
+    breaking_temp = "data/breaking_news.json.tmp"
+    with open(breaking_temp, "w", encoding="utf-8") as file:
+        json.dump(breaking_payload, file, ensure_ascii=False, indent=2)
+        file.write("\\n")
+    os.replace(breaking_temp, "data/breaking_news.json")
+    print("Son dakika bandi kaydi:", len(breaking_payload))
 
     temp_path = OUTPUT + ".tmp"
     with open(temp_path, "w", encoding="utf-8") as file:
