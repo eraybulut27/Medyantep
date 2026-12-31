@@ -54,8 +54,9 @@ self.addEventListener("fetch", event => {
   if (request.mode === "navigate") {
     event.respondWith((async () => {
       const cache = await caches.open(SHELL_CACHE);
-      const cached = await cache.match(request) || await cache.match("./index.html");
-      return networkFirstWithCache(request, cache, request, cached, 1800);
+      const cacheKey = new Request(url.origin + url.pathname);
+      const cached = await cache.match(cacheKey) || await cache.match("./index.html");
+      return networkFirstWithCache(request, cache, cacheKey, cached, 1800);
     })());
     return;
   }
