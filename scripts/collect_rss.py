@@ -17,8 +17,8 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 ARCHIVE_OUTPUT = "data/news_archive.json"
 MAX_AGE_DAYS = 7
-MAX_IMAGE_LOOKUPS = 35
-MAX_FALLBACK_LOOKUPS = 35
+MAX_IMAGE_LOOKUPS = 55
+MAX_FALLBACK_LOOKUPS = 55
 FEED_IMAGE_LOOKUP_LIMIT = 10
 USER_AGENT = "MedyantepBot/1.3 (news image lookup; contact: medyantep.com.tr)"
 _FALLBACK_RATE_LIMITED = False
@@ -976,7 +976,7 @@ def main():
                         )
                         fallback_retry_allowed = (
                             datetime.now(timezone.utc) - fallback_attempted_at
-                            >= timedelta(hours=12)
+                            >= timedelta(hours=3)
                         )
                     except ValueError:
                         fallback_retry_allowed = True
