@@ -8,7 +8,8 @@ on:
       - "scripts/collect_rss.py"
       - "config/feeds.json"
   schedule:
-    - cron: "*/5 * * * *"
+    # 10 dakikada bir; GitHub zamanlanmış işleri yoğun saatlerde geciktirebilir.
+    - cron: "3,13,23,33,43,53 * * * *"
 
 # Aynı haber toplama işlerinin aynı anda main dalına yazmasını engeller.
 concurrency:
