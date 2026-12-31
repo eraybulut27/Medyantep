@@ -242,7 +242,7 @@ function imageFor(item) {
  // Bunlar olay fotoğrafı değildir; temsili illüstrasyon olarak etiketlenir.
  function fallbackImage(item, includeTitle = true) {
   const title = String(item.title || "");
-  const entityTitle = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+  const entityTitle = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   if (entityTitle.includes("gaziantep fk")) return "https://www.gaziantepfk.org/storage/uploads/f4dabf4e-eaae-4b46-96f4-2d8911acee1a/GFK-Logo.png";
   const category = String(item.category || item.district || "Gaziantep");
   const normalized = title.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
