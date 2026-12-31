@@ -14,7 +14,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 22:58:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:07.286492+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -36,7 +36,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:12:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.564940+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -58,7 +58,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 24 Dec 2026 09:52:33 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.103786+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -80,7 +80,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 22 Dec 2026 11:49:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.103508+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -102,7 +102,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Mon, 28 Dec 2026 07:57:20 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.102591+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -124,7 +124,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:41:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.102454+00:00",
     "trend_sources": [
       "Araban Haberleri",
@@ -147,7 +147,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Sat, 26 Dec 2026 10:50:20 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.102120+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -169,7 +169,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:38:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.101973+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -191,7 +191,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 08:00:23 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:06.101821+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -213,7 +213,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 16:21:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.639287+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -235,7 +235,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:36:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.639164+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -257,7 +257,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 17:48:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.639039+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -279,7 +279,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 17:52:09 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.638449+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -301,7 +301,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:54:58 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.637229+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -323,7 +323,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:12:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.636119+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -345,7 +345,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 12:27:55 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.635886+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -367,7 +367,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 16:50:37 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.635421+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -389,7 +389,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:38:32 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.634864+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -411,7 +411,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:09:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.634658+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -433,7 +433,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:39:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.634198+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -455,7 +455,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:25:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.632836+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -477,7 +477,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:53:13 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.632717+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -499,7 +499,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:23:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.632482+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -521,7 +521,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:00:56 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.632082+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -543,7 +543,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:42:05 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.631847+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -565,7 +565,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:42:25 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.631440+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -587,7 +587,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:27:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:05.630978+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -609,7 +609,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:56:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:04.911675+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -631,7 +631,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:29:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:03.361633+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -653,7 +653,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:53:40 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:02.457665+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -675,7 +675,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:11:04 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:25:01.790661+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -697,7 +697,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:37:30 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:24:46.039792+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -719,7 +719,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:26:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:24:42.711222+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -741,7 +741,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:32:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T20:24:37.680358+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -763,7 +763,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:46:02 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:52.621800+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -785,7 +785,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:19:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:52.618079+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -807,7 +807,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:50:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:52.617219+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -829,7 +829,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:05:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:52.129244+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -851,7 +851,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:02:09 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:52.128809+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -873,7 +873,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 16:44:51 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:52.128613+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -895,7 +895,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 19:05:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:51.077362+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -917,7 +917,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:09:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:51.077184+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -939,7 +939,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:22:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:49.300593+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -961,7 +961,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 12:02:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:45:47.712056+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -983,7 +983,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 21:51:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:02:00.201249+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1005,7 +1005,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 21:52:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:02:00.201176+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1027,7 +1027,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 21:53:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:02:00.201102+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1049,7 +1049,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 21:53:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:02:00.201020+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1071,7 +1071,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 21:54:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:02:00.200908+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1093,7 +1093,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:00:52 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:01:59.874328+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1115,7 +1115,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:14:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:01:59.872948+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1137,7 +1137,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 18:33:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:01:59.871094+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1159,7 +1159,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 18:19:21 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:01:59.040180+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1181,7 +1181,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 18:15:39 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T19:01:58.504220+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1203,7 +1203,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:57:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T18:13:07.041903+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1225,7 +1225,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:48:37 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T18:13:06.460977+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1247,7 +1247,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:06:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T18:13:05.323873+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1269,7 +1269,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 17:58:47 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T18:13:05.323311+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1291,7 +1291,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 17:55:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T18:13:05.090340+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1313,7 +1313,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 20:04:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:33.142561+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1335,7 +1335,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:44:04 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:32.896457+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1357,7 +1357,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:44:13 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:32.896121+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1379,7 +1379,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:45:15 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:32.894008+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1401,7 +1401,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 17:00:15 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:32.219604+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1423,7 +1423,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:49:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:31.756417+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -1445,7 +1445,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 16:40:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:31.181038+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1467,7 +1467,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:04:09 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:31.180231+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1489,7 +1489,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:05:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T17:28:31.179004+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1511,7 +1511,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:00:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:18.082099+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -1533,7 +1533,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:20:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:18.082015+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -1555,7 +1555,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 19:20:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:18.081914+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -1577,7 +1577,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 16:16:50 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:17.527879+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1599,7 +1599,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:00:43 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:17.020834+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1621,7 +1621,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:42:46 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:17.020252+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1643,7 +1643,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:05:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:15.931867+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1665,7 +1665,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:49:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:15.930979+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1687,7 +1687,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:05:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T16:39:06.833255+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1709,7 +1709,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:33:51 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:03.343386+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1731,7 +1731,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:17:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:03.340849+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1753,7 +1753,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:05:11 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:03.340627+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -1775,7 +1775,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 15:12:48 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:02.839803+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1797,7 +1797,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 23 Dec 2026 08:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:02.838850+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -1819,7 +1819,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 14:30:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:01.504920+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1841,7 +1841,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:12:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:01.502387+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1863,7 +1863,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:49:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:01.501359+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1885,7 +1885,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 14:25:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:01.501116+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1907,7 +1907,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:12:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:52:00.669704+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1929,7 +1929,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 13:56:30 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:51:54.849851+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1952,7 +1952,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:15:24 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:51:35.027334+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -1974,7 +1974,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 17:58:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:03:56.375828+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -1996,7 +1996,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:41:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:03:56.076073+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2018,7 +2018,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:16:07 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:03:56.074015+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2040,7 +2040,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:22:13 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:03:55.362934+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2062,7 +2062,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:22:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:03:54.230518+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2084,7 +2084,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:56:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T15:03:54.229556+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2106,7 +2106,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:07:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T14:14:31.950923+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2128,7 +2128,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T14:14:13.276186+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2150,7 +2150,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 16:11:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.996951+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -2172,7 +2172,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:55:08 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.686778+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2194,7 +2194,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 08:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.685319+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2216,7 +2216,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:10:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.684125+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2238,7 +2238,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:16:50 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.684025+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2260,7 +2260,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:13:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.683924+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2282,7 +2282,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:01:58 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:54.216432+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2304,7 +2304,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Fri, 25 Dec 2026 07:01:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.802333+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -2326,7 +2326,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:14:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.352684+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2348,7 +2348,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:25:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.351314+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2370,7 +2370,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:26:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.350115+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2392,7 +2392,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:32:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.349922+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2414,7 +2414,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:09:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.348978+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2436,7 +2436,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:37:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T13:54:53.348159+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2458,7 +2458,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 07:48:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:52.586196+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2480,7 +2480,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:06:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:52.585453+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2502,7 +2502,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:49:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:51.664366+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2524,7 +2524,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:17:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:51.661750+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2546,7 +2546,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:15:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:48.350156+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2568,7 +2568,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:00:42 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:37.628751+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2590,7 +2590,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:36:01 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:52:16.846641+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2612,7 +2612,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 14:45:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:29.340495+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2634,7 +2634,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 24 Dec 2026 11:02:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:28.963998+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2656,7 +2656,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 13:22:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:28.961073+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2678,7 +2678,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:19:38 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:28.957657+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -2700,7 +2700,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:44:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:28.395011+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2722,7 +2722,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:26:37 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:28.394850+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2744,7 +2744,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:00:30 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:28.394522+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -2766,7 +2766,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:21:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:27.256277+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2788,7 +2788,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:22:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:27.254082+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2810,7 +2810,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:15:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:27.253302+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2832,7 +2832,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:21:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T12:00:27.252569+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -2855,7 +2855,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:29:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:41.881820+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2877,7 +2877,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:35:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:41.881705+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2899,7 +2899,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:50:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:41.881592+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2921,7 +2921,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 14:02:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:41.881476+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2943,7 +2943,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 14:11:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:41.881349+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2965,7 +2965,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 14:15:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:41.881209+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -2987,7 +2987,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 12:24:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:40.974242+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3009,7 +3009,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:09:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:40.969437+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3031,7 +3031,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:31:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:40.968905+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3053,7 +3053,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:36:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:40.966561+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3075,7 +3075,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:35:57 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:40.527599+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -3097,7 +3097,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Mon, 21 Dec 2026 12:47:55 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.985376+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -3119,7 +3119,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:47:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.527919+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3141,7 +3141,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:36:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.527462+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3163,7 +3163,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:15:53 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.524937+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3186,7 +3186,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:15:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.524641+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3208,7 +3208,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:26:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.523817+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3230,7 +3230,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 02:11:31 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.523657+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3252,7 +3252,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:15:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.520264+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3274,7 +3274,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:35:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:39.519625+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3296,7 +3296,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:27:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:35.149219+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3318,7 +3318,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 15:08:12 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:33.148105+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3340,7 +3340,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:46:58 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T11:18:04.946689+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3362,7 +3362,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:09:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:10.464508+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -3384,7 +3384,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 13:25:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:10.464372+00:00",
     "trend_sources": [
       "Gaziantep Pusula"
@@ -3406,7 +3406,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:14:01 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:09.885888+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3428,7 +3428,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:59:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:09.885506+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3450,7 +3450,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:42:46 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:09.884538+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3472,7 +3472,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:58:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:09.884055+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3494,7 +3494,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:47:49 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:09.883652+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3516,7 +3516,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:52:04 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:09.881866+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3538,7 +3538,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:56:27 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:08.304233+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3560,7 +3560,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Mon, 28 Dec 2026 14:17:42 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:08.301916+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3582,7 +3582,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 02:27:31 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:08.301197+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3604,7 +3604,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:47:19 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:30:08.298715+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3626,7 +3626,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:50:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:29:58.167993+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3648,7 +3648,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 17:52:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T10:29:45.005550+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3670,7 +3670,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:27:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:11.211175+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -3692,7 +3692,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 12:28:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:11.211027+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -3714,7 +3714,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:57:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.914121+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3736,7 +3736,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:22:19 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.912956+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3758,7 +3758,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:49:26 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.912058+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3780,7 +3780,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:30:08 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.911886+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3802,7 +3802,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:40:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.911004+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3824,7 +3824,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:12:49 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.910695+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -3846,7 +3846,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:40:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.472965+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -3868,7 +3868,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:38:22 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:10.033421+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -3890,7 +3890,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:20:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:09.542979+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3912,7 +3912,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:22:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:09.542397+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3934,7 +3934,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:11:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:09.542132+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3956,7 +3956,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:08:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:09.540019+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -3978,7 +3978,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:21:27 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:09.534580+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4000,7 +4000,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:36:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:09.534106+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4022,7 +4022,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:12:55 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:38:05.809400+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4044,7 +4044,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 09:10:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T09:37:50.125743+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4066,7 +4066,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:08:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.360275+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -4088,7 +4088,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 11:10:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.360125+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -4110,7 +4110,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 07:56:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.063465+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4132,7 +4132,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 17:04:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.062387+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4154,7 +4154,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 12:24:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.062094+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4176,7 +4176,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:55:49 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.061665+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4198,7 +4198,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:55:51 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.060391+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4220,7 +4220,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:02:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.060025+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4242,7 +4242,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:38:33 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.059581+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4264,7 +4264,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:04:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.059291+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4286,7 +4286,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:07:53 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.058882+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4308,7 +4308,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:25:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:18.057799+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4330,7 +4330,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:08:28 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:16.502438+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4352,7 +4352,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:32:23 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:16.496491+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4374,7 +4374,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:19:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:16.496330+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4396,7 +4396,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:05:47 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:16.495105+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4418,7 +4418,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 08:27:47 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:47:14.140048+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4440,7 +4440,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:54:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T08:46:56.639193+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4462,7 +4462,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:07:19 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:57:20.404282+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4484,7 +4484,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:32:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:57:19.185756+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4506,7 +4506,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 10:12:35 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:57:01.801528+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4528,7 +4528,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:24:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:16.167920+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -4550,7 +4550,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 10:43:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:16.167765+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -4572,7 +4572,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:38:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:15.951239+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4594,7 +4594,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:59:11 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:15.325102+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -4616,7 +4616,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:47:12 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:14.908480+00:00",
     "trend_sources": [
       "Araban Haberleri"
@@ -4639,7 +4639,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 07:28:59 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:14.453759+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4661,7 +4661,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:42:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:14.453551+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4683,7 +4683,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 07:24:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:53:14.449177+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4705,7 +4705,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:06:47 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:22:15.122174+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4727,7 +4727,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 07:48:43 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:22:14.693445+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -4749,7 +4749,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:47:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:22:13.649503+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4771,7 +4771,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:45:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:22:09.535900+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4793,7 +4793,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:56:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T07:21:54.362822+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4815,7 +4815,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:15:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:58:12.112118+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4836,7 +4836,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 06:00:08 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:08.118918+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4857,7 +4857,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 22:35:05 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:08.116625+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4878,7 +4878,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 09:13:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:08.115468+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4899,7 +4899,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:33:45 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:08.113446+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4920,7 +4920,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:44:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:08.112484+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -4941,7 +4941,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:41:38 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:07.649934+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -4962,7 +4962,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:53:36 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:06.857654+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -4983,7 +4983,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:14:28 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:06.857510+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5004,7 +5004,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:27:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:06.848465+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5025,7 +5025,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 06:16:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T06:43:04.040024+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5046,7 +5046,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 04:52:07 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T05:41:16.927847+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5067,7 +5067,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 05:08:33 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T05:41:15.571089+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5088,7 +5088,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 00:53:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T04:42:05.950007+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5109,7 +5109,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 21:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T04:42:05.947531+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5130,7 +5130,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:50:24 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T04:42:04.502386+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5151,7 +5151,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 02:33:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T04:41:57.160176+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5172,7 +5172,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:50:24 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T04:41:54.921136+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5193,7 +5193,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:58:56 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T04:41:32.656591+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5214,7 +5214,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 09:00:18 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T03:38:37.051668+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5235,7 +5235,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 02:10:46 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T03:38:37.049690+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5256,7 +5256,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 08:07:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T02:37:06.769413+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -5277,7 +5277,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 19:57:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T02:37:06.769222+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -5298,7 +5298,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 19:38:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:45.580320+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5319,7 +5319,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 18:12:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:45.579798+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5340,7 +5340,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 01:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:45.577641+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5361,7 +5361,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 01:00:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:45.575703+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5382,7 +5382,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 19:28:58 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:45.043667+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -5403,7 +5403,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 21:34:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:45.041728+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -5424,7 +5424,7 @@
     "fallback_attempts": 1,
     "fallback_version": "2",
     "date": "Tue, 29 Dec 2026 19:31:09 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T01:46:22.507751+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5466,7 +5466,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:19:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:54.504523+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -5487,7 +5487,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:21:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:54.504464+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -5508,7 +5508,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:23:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:54.504397+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -5529,7 +5529,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Thu, 31 Dec 2026 03:24:00 +0300",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:54.504309+00:00",
     "trend_sources": [
       "Gaziantep Haberci"
@@ -5550,7 +5550,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 12:09:44 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:54.269530+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5571,7 +5571,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 23:30:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:53.755096+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -5592,7 +5592,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Sun, 27 Dec 2026 11:27:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:30:52.742809+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5613,7 +5613,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Sun, 27 Dec 2026 12:01:44 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-31T00:01:09.628154+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5634,7 +5634,7 @@
     "fallback_attempts": 0,
     "fallback_version": "2",
     "date": "Wed, 30 Dec 2026 23:35:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T23:53:16.807344+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5654,7 +5654,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 18:07:22 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T23:06:45.295829+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5674,7 +5674,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 21:48:57 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:51:42.759816+00:00",
     "trend_sources": [
       "Türkiye Gündemi"
@@ -5694,7 +5694,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 22:25:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:51:41.750879+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5715,7 +5715,7 @@
     "fallback_last_attempt": "2026-12-31T19:45:49.300949+00:00",
     "fallback_attempts": 3,
     "date": "Wed, 30 Dec 2026 18:25:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:51:41.742478+00:00",
     "fallback_version": "2",
     "trend_sources": [
@@ -5736,7 +5736,7 @@
     "fallback_last_attempt": "2026-12-30T23:53:28.756661+00:00",
     "fallback_attempts": 2,
     "date": "Wed, 30 Dec 2026 17:57:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:51:41.741921+00:00",
     "fallback_version": "2",
     "updated_at": "2026-12-30T23:53:28.816663+00:00",
@@ -5758,7 +5758,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 06:59:27 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:33:53.332232+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5778,7 +5778,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 10:23:13 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:29:42.075546+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5798,7 +5798,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 22:22:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:29:40.722980+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5818,7 +5818,7 @@
     "fallback_last_attempt": "",
     "fallback_attempts": 0,
     "date": "Wed, 30 Dec 2026 16:14:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:25:44.258789+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5836,7 +5836,7 @@
     "image_last_attempt": "",
     "image_attempts": 0,
     "date": "Wed, 30 Dec 2026 21:47:59 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:20:55.596696+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5854,7 +5854,7 @@
     "image_last_attempt": "2026-12-30T22:02:58.555619+00:00",
     "image_attempts": 1,
     "date": "Wed, 30 Dec 2026 16:37:00 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T22:03:00.555840+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5872,7 +5872,7 @@
     "image_last_attempt": "2026-12-30T21:59:11.200176+00:00",
     "image_attempts": 1,
     "date": "Wed, 23 Dec 2026 11:53:51 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T21:51:37.735432+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5890,7 +5890,7 @@
     "image_last_attempt": "2026-12-30T21:59:16.270994+00:00",
     "image_attempts": 1,
     "date": "Wed, 30 Dec 2026 19:34:28 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T21:51:37.733158+00:00",
     "trend_sources": [
       "Türkiye Siyaset"
@@ -5908,7 +5908,7 @@
     "image_last_attempt": "",
     "image_attempts": 0,
     "date": "Wed, 30 Dec 2026 08:22:34 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T21:51:36.196048+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5926,7 +5926,7 @@
     "image_last_attempt": "",
     "image_attempts": 0,
     "date": "Tue, 29 Dec 2026 14:18:50 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T21:51:36.194826+00:00",
     "trend_sources": [
       "Gaziantep Haberleri"
@@ -5944,7 +5944,7 @@
     "image_last_attempt": "2026-12-30T22:11:58.079884+00:00",
     "image_attempts": 1,
     "date": "Tue, 29 Dec 2026 04:41:47 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T21:51:36.192536+00:00",
     "updated_at": "2026-12-30T22:12:00.080068+00:00",
     "trend_sources": [
@@ -5963,7 +5963,7 @@
     "image_last_attempt": "2026-12-30T21:51:34.191608+00:00",
     "image_attempts": 1,
     "date": "Wed, 30 Dec 2026 12:28:03 GMT",
-    "status": "pending",
+    "status": "approved",
     "collected_at": "2026-12-30T21:51:36.191842+00:00",
     "fallback_last_attempt": "2026-12-30T23:20:56.648217+00:00",
     "fallback_attempts": 1,
