@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:11:06.082897+00:00",
+  "updated_at": "2027-01-01T03:22:51.998892+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -496,6 +496,12 @@
     {
       "paper": "TRT Haber",
       "group": "national",
+      "title": "Taşınmaz satışlarında Güvenli Ödeme Sistemi başladı",
+      "link": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-basladi-968714.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
       "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
       "link": "https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak-968713.html"
     },
@@ -594,12 +600,6 @@
       "group": "national",
       "title": "Emekli maaşlarına ek zam için kritik takvim belli oldu",
       "link": "https://www.trthaber.com/haber/gundem/emekli-maaslarina-ek-zam-icin-kritik-takvim-belli-oldu-968697.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Yollara çıkan Togg sayısı 150 bini aştı",
-      "link": "https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html"
     },
     {
       "paper": "NTV",
@@ -1078,7 +1078,7 @@
     {
       "paper": "Araban gündemi",
       "group": "local",
-      "title": "30 Aralık Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
+      "title": "1 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KQWxLdEwtY3VZMFBESE9Zazc0NlhBYXI5a0hXYjE0NWM0UEl4Qm42dXd5NGZ6TmZnZkxwZ3M0RkZUSzJ0OEtpQjNSbkVPXzB3QkJHZ3FhWTdLb0syMEJhMFhEbGxsY042YVhGZEFQcHJFSC1ZUEN3RjVuWnRUQQ?oc=5"
     }
   ]
