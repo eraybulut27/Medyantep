@@ -202,13 +202,27 @@ header,
 header .wrap.top{
   background:var(--navy) !important;
 }
+header .brand-link{
+  overflow:hidden !important;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+  background:transparent !important;
+}
+header .brand-link::before,
+header .brand-link::after{
+  content:none !important;
+  display:none !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
 header .brand-logo{
   display:block;
   border:0 !important;
   outline:0 !important;
   box-shadow:none !important;
   background:transparent !important;
-  clip-path:inset(5.2% 12% 5.2% 5%);
+  clip-path:inset(5.2% 25% 5.2% 5%) !important;
   mix-blend-mode:lighten;
 }
 </style>
@@ -216,7 +230,7 @@ header .brand-logo{
 <body>
 <header>
   <div class="wrap top">
-    <a class="brand-link" href="./" aria-label="Medyantep ana sayfa"><img class="brand-logo" src="./assets/IMG_20270101_024536.png?v=3" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1536" height="394" fetchpriority="high" decoding="async"></a>
+    <a class="brand-link" href="./" aria-label="Medyantep ana sayfa"><img class="brand-logo" src="./assets/IMG_20270101_024536.png?v=4" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1536" height="394" fetchpriority="high" decoding="async"></a>
     <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Haberlerde ara..." aria-label="Haber ara"><button type="submit">ARA</button></form>
   </div>
   <nav><div class="wrap navinner" id="mainNav">
@@ -298,7 +312,7 @@ header .brand-logo{
   <section class="video-news-section wrap" id="videoNewsSection" hidden aria-label="Video haberler"><div class="video-section-head"><div><span class="video-eyebrow">MEDYANTEP VİDEO</span><h2>VİDEO HABERLER</h2><p>Gaziantep ve gündemden görüntülü haberler</p></div><div class="video-controls"><button type="button" class="video-scroll" data-video-dir="-1" aria-label="Önceki videolar">‹</button><button type="button" class="video-scroll" data-video-dir="1" aria-label="Sonraki videolar">›</button></div></div><div class="video-rail" id="videoRail" tabindex="0" aria-label="Kaydırılabilir video haber listesi"></div></section>
 </main>
 <footer><div class="wrap">
-  <div class="footer-row"><div><img class="brand-logo" src="./assets/IMG_20270101_024536.png?v=3" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1536" height="394" loading="lazy" decoding="async" style="width:min(330px,100%);max-height:85px"><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
+  <div class="footer-row"><div><img class="brand-logo" src="./assets/IMG_20270101_024536.png?v=4" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1536" height="394" loading="lazy" decoding="async" style="width:min(330px,100%);max-height:85px"><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
   <div class="footer-nav"><a href="./">Ana Sayfa</a><a href="./kurumsal.html#hakkimizda">Hakkımızda</a><a href="./kurumsal.html#yayin-ilkeleri">Yayın İlkelerimiz</a><a href="./kurumsal.html#kunye">Künye</a><a href="./kurumsal.html#iletisim">İletişim</a></div></div>
   <div class="social-links" aria-label="Medyantep sosyal medya hesapları"><a class="social-instagram" href="https://www.instagram.com/medyantep.com.tr/" target="_blank" rel="noopener noreferrer" aria-label="Medyantep Instagram hesabını aç"><svg viewBox="0 0 48 48" role="img" aria-hidden="true"><defs><linearGradient id="igGradient" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ffb13d"/><stop offset="48%" stop-color="#e1306c"/><stop offset="100%" stop-color="#833ab4"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#igGradient)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="33" cy="15" r="2" fill="#fff"/></svg><span>Instagram'da Takip Et</span></a></div>
   <div class="footer-links" aria-label="Kurumsal ve yasal bağlantılar"><a href="./kurumsal.html#gizlilik">Gizlilik Politikası</a><a href="./kurumsal.html#kvkk">Kişisel Verilerin Korunması</a><a href="./kurumsal.html#cerezler">Çerez Politikası</a><a href="./kurumsal.html#kullanim">Kullanım Koşulları</a><a href="./kurumsal.html#duzeltme">Haber Düzeltme ve Tekzip</a><a href="./kurumsal.html#telif">Telif Hakları</a><a href="./kurumsal.html#reklam">Reklam ve İş Birliği</a></div>
