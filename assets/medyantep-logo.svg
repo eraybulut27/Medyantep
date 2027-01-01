@@ -1,23 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 320" role="img" aria-labelledby="title desc">
-<title id="title">MEDYANTEP — Gaziantep'in Haber Merkezi</title>
-<desc id="desc">Beyaz ve kırmızı tipografik Medyantep medya markası logosu. www.medyantep.com.tr — Gaziantep'in Haber Merkezi.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 885 198" role="img" aria-labelledby="title desc">
+<title id="title">MEDYANTEP — Gaziantep’in Haber Merkezi</title>
+<desc id="desc">MEDY beyaz, stilize a harfi beyaz ve kırmızı zemin üzerinde, NTEP kırmızı. Altında Gaziantep’in Haber Merkezi yazısı.</desc>
 <defs>
- <linearGradient id="brandRed" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#f02b35"/><stop offset="1" stop-color="#c90016"/></linearGradient>
- <linearGradient id="brandBlack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#202124"/><stop offset="1" stop-color="#050607"/></linearGradient>
- <filter id="soft" x="-15%" y="-15%" width="130%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter>
+ <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f20c18"/><stop offset="1" stop-color="#d90016"/></linearGradient>
 </defs>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="900">
- <text x="5" y="166" font-size="47" letter-spacing="-2" fill="#ffffff">www.</text>
- <text x="145" y="174" font-size="151" letter-spacing="-8" fill="#ffffff">MEDY</text>
- <path d="M566 30 Q570 18 587 18 H691 Q710 18 710 38 L698 163 Q697 181 678 184 L559 184 Q541 181 545 162 L557 48 Q559 35 566 30Z" fill="url(#brandRed)"/>
- <text x="552" y="166" font-size="166" letter-spacing="-10" fill="#fff" font-style="italic">a</text>
- <text x="706" y="174" font-size="151" letter-spacing="-8" fill="url(#brandRed)">NTEP</text>
- <text x="1193" y="166" font-size="45" letter-spacing="-2" fill="#ffffff">.com.tr</text>
+<g font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-style="italic">
+ <text x="16" y="145" font-size="139" letter-spacing="-7" fill="#fff">MEDY</text>
+ <path d="M411 9 Q414 0 430 0 H526 Q548 0 547 20 L535 144 Q533 158 515 160 L407 160 Q389 158 392 140 L404 22 Q405 13 411 9Z" fill="url(#red)"/>
+ <text x="397" y="145" font-size="154" letter-spacing="-10" fill="#fff">a</text>
+ <text x="538" y="145" font-size="139" letter-spacing="-7" fill="url(#red)">NTEP</text>
 </g>
-<path d="M548 194 Q626 171 708 190" fill="none" stroke="#d20b20" stroke-width="9" stroke-linecap="round"/>
-<path d="M570 204 Q634 186 700 198" fill="none" stroke="#ef303b" stroke-width="3" stroke-linecap="round"/>
-<g fill="none" stroke="#d20b20" stroke-width="5" stroke-linecap="round">
- <path d="M105 258 H270"/><path d="M1130 258 H1295"/>
-</g>
-<text x="700" y="275" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800" letter-spacing="9" fill="#ffffff">GAZİANTEP’İN HABER MERKEZİ</text>
+<path d="M392 169 Q467 148 547 165" fill="none" stroke="#e10d20" stroke-width="8" stroke-linecap="round"/>
+<g fill="none" stroke="#e10d20" stroke-width="5" stroke-linecap="round"><path d="M4 181 H102"/><path d="M783 181 H881"/></g>
+<text x="442.5" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" letter-spacing="5.5" fill="#fff">GAZİANTEP’İN HABER MERKEZİ</text>
 </svg>
