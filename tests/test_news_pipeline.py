@@ -4,6 +4,7 @@ from datetime import timezone
 from scripts.collect_rss import (
     ImageMetadataParser,
     deduplicate_news,
+    image_backfill_sort_key,
     parse_news_datetime,
     title_similarity,
     usable_image_url,
@@ -50,6 +51,13 @@ class NewsPipelineTests(unittest.TestCase):
 
     def test_invalid_datetime_returns_none(self):
         self.assertIsNone(parse_news_datetime("not-a-date"))
+
+    def test_image_backfill_prioritizes_untried_and_newer_stories(self):
+        newer = {"date": "2027-01-01T11:00:00+00:00"}
+        older = {"date": "2027-01-01T09:00:00+00:00"}
+        attempted = {"date": "2027-01-01T12:00:00+00:00", "image_last_attempt": "2027-01-01T12:00:00+00:00"}
+        self.assertLess(image_backfill_sort_key(newer), image_backfill_sort_key(older))
+        self.assertLess(image_backfill_sort_key(newer), image_backfill_sort_key(attempted))
 
     def test_image_metadata_parser_reads_open_graph_image(self):
         parser = ImageMetadataParser()
