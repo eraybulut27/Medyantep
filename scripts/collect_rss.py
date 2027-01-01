@@ -255,6 +255,14 @@ def parse_news_datetime(value):
     return parsed.astimezone(timezone.utc)
 
 
+def image_backfill_sort_key(item):
+    """Prioritize never-tried images, then the newest stories within each retry group."""
+    last_attempt = str(item.get("image_last_attempt") or "")
+    story_time = parse_news_datetime(item.get("date")) or parse_news_datetime(item.get("collected_at"))
+    story_timestamp = story_time.timestamp() if story_time else 0
+    return (bool(last_attempt), last_attempt, -story_timestamp)
+
+
 def read_json_list(path):
     if not os.path.exists(path):
         return []
@@ -1075,7 +1083,7 @@ def main():
             and not item.get("image_url")
             and item.get("link")
         ),
-        key=lambda item: str(item.get("image_last_attempt") or "")
+        key=image_backfill_sort_key
     )
     for item in backfill_candidates:
         if image_lookups >= MAX_IMAGE_LOOKUPS:
