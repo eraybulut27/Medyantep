@@ -467,6 +467,68 @@
     "trend_score": 1
   },
   {
+    "id": "5fd42bfc8509ff50edf5",
+    "title": "Gaziantep'te yeni dönem! Değişiyor - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV2pJUWkyb3dlcWl2dGVHNFFGZWtFTERDOEtDeVBGOF9yeGVUbWNlV3JXc1Rpdjk4aGxueElGQ2pGdDI5bmNKZHc3WDNFNFlvUHFCblBLenU5V0FJT2pUcVZZN3dzZmo5cXBFNXRHcnZTcW5SdHdHaFR2WFlDUjh2aVJCWThWUdIBiwFBVV95cUxNdEVsLVEyTGx1c2ZTbTdGaGZ2V29tU2ZJd3lJMERtay1JdktMWE1nRWRqcnBDWm5DUVhNYk4tdWhzcDYtYVRYMFJHMS1JUU02eC1wRWp0clZtV3RrRUM1V215ajFic2lfR3NvYU1uWlpPU1RUQWtlenZQZlFqZzlCdFg3RDV1UlhQRFlR?oc=5",
+    "source": "Gaziantep Oluşum - Yerel Haberler",
+    "category": "Gaziantep",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "2026-12-31T22:06:50.629233+00:00",
+    "image_attempts": 1,
+    "fallback_last_attempt": "2027-01-01T03:10:32.690976+00:00",
+    "fallback_attempts": 2,
+    "fallback_version": "3",
+    "date": "Fri, 25 Dec 2026 08:15:00 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-31T21:51:38.914018+00:00",
+    "trend_sources": [
+      "Gaziantep Oluşum - Yerel Haberler"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "98d3e69ce946cbe2e2fb",
+    "title": "Gaziantep’te spor şöleni başladı - İletişim Başkanlığı",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelh5WklrZl81eWRROTAxdHJiOTl4ZWpmV2Z4VFZIYkJEQUg1SDBLcnJzR2NnV0lZT05DUThEZlQyYnFlbncwSGI1NmU0Q2FLbnMzLTJpNEZKWE80NDBsSDBRRHNzWDhlUVNYazlOd2pZTVdBSUtyeXFObVhjZGNNRndLMzdjRlV3OWJRRw?oc=5",
+    "source": "Gaziantep Haberleri",
+    "category": "Spor",
+    "district": "",
+    "image_url": "https://www.iletisim.gov.tr/images/uploads/icerik/_tam/Gaziantep-25-12-26.jpg",
+    "date": "Fri, 25 Dec 2026 07:51:28 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T03:35:47.131642+00:00",
+    "image_last_attempt": "2026-12-31T00:06:50.629835+00:00",
+    "image_attempts": 2,
+    "trend_sources": [
+      "Gaziantep Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "c8f1b500f87712828daa",
+    "title": "SON DAKİKA Gaziantep FK'nın yeni başkanı açıklandı - Gaziantep Oluşum Gazetesi",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPelZsNFBjYUJfQmxmWjY4RmtBM1puOWxqUVJnT0l3cTk4X09faFY2VlREWFJWSDU2c2FJVmJjbllDbGhBRUF2NG5KT3BhQ0pPZktEWGxsb0JISE1sa1JhR3NXalpicWYzY0tYM2FQdk1VeXYtaUtUNEdVQWRXOThucmVxejQ2d0tGRlNfdXo0NTBxYW9vZVhmOVhPMmLSAaIBQVVfeXFMTzFtSXVnd013TjR4MEdoTW8yNU9Cc19CbVBnLVZJb0ppWUN5cXRIbEpBeVpITHUtMmNYU1FuaFU0eklRRXc4blVpdTZxa3ROT3ltVmdUdUpScDhfaE9BcUJXb3RyMDhKMDhwRVhYLURFekMyT3JGcnNnMjdRZGJzeG1GUmpwTVktQjM4TzdSRWxRQlNWamNURElsXzVFRDZHZWV3?oc=5",
+    "source": "Gaziantep Oluşum - Yerel Haberler",
+    "category": "Spor",
+    "district": "",
+    "image_url": "https://www.gaziantepfk.org/storage/uploads/f4dabf4e-eaae-4b46-96f4-2d8911acee1a/GFK-Logo.png",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "2026-12-31T23:06:46.292450+00:00",
+    "fallback_attempts": 1,
+    "fallback_version": "3",
+    "date": "Fri, 25 Dec 2026 07:43:33 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-31T23:06:46.292530+00:00",
+    "trend_sources": [
+      "Gaziantep Oluşum - Yerel Haberler"
+    ],
+    "trend_score": 1
+  },
+  {
     "id": "17fe6839252174541f7d",
     "title": "Mehmet Kaya’dan Kaymakam Bilir’e hayırlı olsun ziyareti - İhlas Haber Ajansı",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0hEZzJLb19wdk9uRE1Cb2pZSUtjQzZJQWpIRFhrbDZUZ2pvdm4yZlpWV3Mza1Y1NTlyYzNKcWxVWmsxbmFZZllMVlgtcE1rU1BuTnZOZS0xRjV4anNZY1VjamFiZUhrd2FuOW9SYmdmaWdLaEZZZm5SWlpQSFRNd0JZaHFyRUhnSmlrQS03T1VsanozaFUxcmdrNTFzcUQ4RXZjNXlXZ3FaNWc?oc=5",
