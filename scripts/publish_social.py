@@ -77,7 +77,7 @@ def main():
         sys.exit("Yalnızca onaylanmış haberler sosyal medyada paylaşılabilir.")
 
     image_url = str(item.get("image_url") or "").strip()
-    article_url = str(item.get("public_url") or item.get("link") or "").strip()
+    article_url = str(item.get("public_url") or (f"https://medyantep.com.tr/haber.html?id={news_id}" if item.get("manual") else item.get("link") or "https://medyantep.com.tr")).strip()
     title = str(item.get("title") or "").strip()
     if not image_url.startswith("https://"):
         sys.exit("Haberde herkese açık HTTPS image_url yok. Önce haber görselini ekleyin.")
