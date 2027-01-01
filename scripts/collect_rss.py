@@ -113,30 +113,6 @@ def deduplicate_news(items):
             unique.append(item)
     return unique
 
-
-
-    # En yeni kaydi koru; ayni kaynaktaki yakin basliklari ve farkli
-    # kaynaklardaki neredeyse ayni basliklari tek habere indir.
-    ordered = sorted(
-        items,
-        key=lambda item: str(item.get("collected_at") or item.get("date") or ""),
-        reverse=True
-    )
-    unique = []
-    for item in ordered:
-        source = clean(item.get("source")).casefold()
-        duplicate = False
-        for existing in unique:
-            same_source = source == clean(existing.get("source")).casefold()
-            threshold = 0.40 if same_source else 0.88
-            if title_similarity(item.get("title"), existing.get("title")) >= threshold:
-                duplicate = True
-                break
-        if not duplicate:
-            unique.append(item)
-    return unique
-
-
 def valid_url(value):
     try:
         parsed = urlparse(str(value or "").strip())
