@@ -222,9 +222,10 @@ header .brand-logo{
   outline:0 !important;
   box-shadow:none !important;
   background:transparent !important;
-  /* Orijinal 1536x394 logo korunur: yalnızca dış beyaz kenarlık kırpılır.
-     Sağdan yalnızca 1.2% alındığı için NTEP içindeki son P kesilmez. */
-  clip-path:inset(4.5% 1.2% 3% 1.2%);
+  /* Kaynak PNG'nin içine gömülü beyaz çerçeveyi görüntü alanının dışına al.
+     Kırpma güvenli boşlukta kalır; MEDYANTEP yazısındaki son P korunur. */
+  clip-path:inset(6% 6% 6% 4%) !important;
+  -webkit-clip-path:inset(6% 6% 6% 4%) !important;
   mix-blend-mode:lighten !important;
 }
 </style>
