@@ -1051,7 +1051,7 @@ async function loadNews() {
 
     let data = null, lastError = null;
     const url = "./data/pending_news.json?v=" + Math.floor(Date.now() / 60000);
-    for (let attempt = 0; attempt < 1; attempt++) {
+    for (let attempt = 0; attempt < 3; attempt++) {
       try {
         const result = await fetchJsonWithTimeout(url, 7000);
         if (!Array.isArray(result)) throw new Error("Haber verisi liste biçiminde değil.");
@@ -1061,6 +1061,7 @@ async function loadNews() {
       } catch (error) {
         lastError = error;
         console.warn("Haber verisi yükleme denemesi " + (attempt + 1) + "/3 başarısız:", error);
+        if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 800 * (attempt + 1)));
       }
     }
 
