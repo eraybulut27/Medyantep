@@ -40,6 +40,9 @@ jobs:
       - name: Haberleri topla
         run: python scripts/collect_rss.py
 
+      - name: Gazete manşetlerini topla
+        run: python scripts/collect_press.py
+
       - name: Haber verisini doğrula
         run: python scripts/validate_data.py
 
