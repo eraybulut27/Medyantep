@@ -29,7 +29,7 @@ def main():
     items=[]
     for source in FEEDS:
         try:
-            parsed=feedparser.parse(source["url"], request_headers={"User-Agent":"MedyantepNewsBot/1.0 (+https://medyantep.com.tr)"})
+            parsed=feedparser.parse(source["url"], request_headers={"User-Agent":"MedyantepNewsBot/1.1 (+https://medyantep.com.tr)"})
             if getattr(parsed,"bozo",False) and not parsed.entries:
                 print("RSS okunamadı:",source["paper"],str(getattr(parsed,"bozo_exception",""))[:140]);continue
             for entry in parsed.entries[:18]:
