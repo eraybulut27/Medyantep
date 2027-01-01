@@ -1,4 +1,4 @@
-const VERSION = "medyantep-2.5";
+const VERSION = "medyantep-2.6";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const SHELL_URLS = ["./", "./index.html", "./haber.html", "./kurumsal.html"];
