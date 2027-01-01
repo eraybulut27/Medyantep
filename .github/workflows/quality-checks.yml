@@ -50,13 +50,13 @@ jobs:
           from pathlib import Path
           html = Path("index.html").read_text(encoding="utf-8")
           scripts = re.findall(
-              r"<script(?![^>]*application/ld\\+json)[^>]*>(.*?)</script>",
+              r"<script(?![^>]*application/ld\+json)[^>]*>(.*?)</script>",
               html,
               re.I | re.S,
           )
           if not scripts:
               raise SystemExit("Ana sayfada çalıştırılabilir JavaScript bulunamadı.")
-          Path("/tmp/medyantep-inline.js").write_text("\\n".join(scripts), encoding="utf-8")
+          Path("/tmp/medyantep-inline.js").write_text("\n".join(scripts), encoding="utf-8")
           PY
           node --check /tmp/medyantep-inline.js
           node --check sw.js
