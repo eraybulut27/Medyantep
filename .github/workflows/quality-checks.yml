@@ -1,0 +1,62 @@
+name: Medyantep Kalite ve Kod Testleri
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: medyantep-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Veri, Python ve JavaScript kontrolleri
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Python bağımlılıklarını kur
+        run: python -m pip install -r requirements.txt
+
+      - name: Haber motoru birim testleri
+        run: python -m unittest discover -s tests -v
+
+      - name: Haber JSON verisini doğrula
+        run: python scripts/validate_data.py
+
+      - name: Ana sayfa JavaScript sözdizimini denetle
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(
+              r"<script(?![^>]*application/ld\\+json)[^>]*>(.*?)</script>",
+              html,
+              re.I | re.S,
+          )
+          if not scripts:
+              raise SystemExit("Ana sayfada çalıştırılabilir JavaScript bulunamadı.")
+          Path("/tmp/medyantep-inline.js").write_text("\\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/medyantep-inline.js
+          node --check sw.js
