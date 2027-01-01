@@ -307,6 +307,22 @@ header .brand-logo{
   .medyantep-launch-logo{opacity:1!important;transform:none!important}
   .medyantep-launch-title{opacity:1!important}
 }
+
+/* Gazetelerin gundemi */
+.press-module{margin:22px 0 24px;border:1px solid #dce3ed;border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 5px 18px #10243a12}
+.press-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;color:#fff;background:linear-gradient(105deg,#b91f35 0%,#182b45 48%,#101d30 100%)}
+.press-title{display:flex;align-items:center;gap:10px;min-width:0}.press-title strong{display:block;font-size:16px;letter-spacing:.2px}.press-title small{display:block;margin-top:3px;color:#d7e0eb;font-size:10px}
+.press-live{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:10px;font-weight:900;color:#fff}.press-live:before{content:"";width:7px;height:7px;border-radius:50%;background:#52e0a0;box-shadow:0 0 0 4px #52e0a033;animation:pressPulse 1.5s infinite}
+.press-tabs{display:flex;gap:6px;overflow:auto;padding:9px 12px;border-bottom:1px solid #e8edf3;scrollbar-width:none}.press-tabs::-webkit-scrollbar{display:none}
+.press-tab{flex:0 0 auto;border:1px solid #dce3ed;border-radius:20px;padding:7px 12px;background:#f7f9fc;color:#344256;font-size:10px;font-weight:800;cursor:pointer}.press-tab.active{background:#172b45;color:#fff;border-color:#172b45}
+.press-papers{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;scrollbar-width:none;scroll-snap-type:x mandatory}.press-papers::-webkit-scrollbar{display:none}
+.press-paper{flex:0 0 auto;min-width:86px;max-width:125px;padding:9px 11px;border:1px solid #e4e9f0;border-radius:8px;background:#fff;text-align:center;font-size:11px;font-weight:900;color:#172b45;scroll-snap-align:start;white-space:nowrap}.press-paper.active{border-color:#d62839;box-shadow:0 0 0 2px #d6283918;color:#c51f35}
+.press-headlines{position:relative;overflow:hidden;background:#f4f6f9;border-top:1px solid #e8edf3;padding:9px 0}.press-track{display:flex;width:max-content;gap:28px;animation:pressTicker 65s linear infinite}.press-track:hover{animation-play-state:paused}.press-headline{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:#26364a;font-size:11px;font-weight:700}.press-headline b{color:#c51f35}.press-headline:before{content:"●";color:#d62839;font-size:8px}
+.press-status{padding:6px 12px;color:#8993a2;font-size:9px;background:#fff}.press-arrows{display:flex;gap:5px}.press-arrows button{width:27px;height:27px;border:1px solid #ffffff55;border-radius:50%;background:#ffffff15;color:#fff;font-size:17px;cursor:pointer}
+@keyframes pressTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes pressPulse{50%{opacity:.45;transform:scale(.8)}}
+@media(max-width:600px){.press-module{margin:14px 0 18px;border-radius:10px}.press-head{padding:10px 11px}.press-title strong{font-size:13px}.press-title small{font-size:9px}.press-tab{padding:7px 10px}.press-paper{min-width:78px;padding:8px 9px;font-size:10px}.press-track{animation-duration:52s}}
+@media(prefers-reduced-motion:reduce){.press-track,.press-live:before{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -342,6 +358,22 @@ header .brand-logo{
     <article class="hero-main" id="heroCard"><div class="hero-copy"><span class="hero-kicker">MEDYANTEP</span><h1>Gaziantep'in haber gündemi</h1><p>Şehrin ve ilçelerinin nabzını tutuyoruz.</p></div></article>
   </section>
   <div class="ad-slot ad-mid" aria-label="Haberler üstü reklam alanı"><small>REKLAM</small><strong>Haberler arası reklam alanı · 970 × 110</strong></div>
+
+  <section class="press-module wrap" id="pressModule" aria-label="Ulusal ve yerel gazetelerin gündemi">
+    <div class="press-head">
+      <div class="press-title"><span aria-hidden="true" style="font-size:25px">▤</span><div><strong>GAZETELERİN GÜNDEMİ</strong><small>Ulusal ve yerel basının öne çıkan manşetleri</small></div></div>
+      <div class="press-arrows"><span class="press-live">CANLI AKIŞ</span><button type="button" id="pressPrev" aria-label="Önceki gazeteler">‹</button><button type="button" id="pressNext" aria-label="Sonraki gazeteler">›</button></div>
+    </div>
+    <div class="press-tabs" role="tablist" aria-label="Basın kategorisi">
+      <button class="press-tab active" data-press-category="all" aria-selected="true">Tümü</button>
+      <button class="press-tab" data-press-category="national" aria-selected="false">Ulusal Basın</button>
+      <button class="press-tab" data-press-category="local" aria-selected="false">Yerel Basın</button>
+      <button class="press-tab" data-press-category="gaziantep" aria-selected="false">Gaziantep Basını</button>
+    </div>
+    <div class="press-papers" id="pressPapers" aria-label="Gazeteler"></div>
+    <div class="press-headlines" aria-label="Kayan gazete manşetleri"><div class="press-track" id="pressTrack"><span class="press-headline">Gazete manşetleri yükleniyor…</span></div></div>
+    <div class="press-status" id="pressStatus" aria-live="polite">Gazete akışı hazırlanıyor…</div>
+  </section>
   <section id="haberler">
     <div class="section-head"><h2>SON HABERLER</h2><small id="resultCount">Haberler yükleniyor…</small></div>
     <div class="category-bar" id="categoryBar">
@@ -970,6 +1002,48 @@ hero.addEventListener("touchend", event => {
 }, {passive:true});
 hero.addEventListener("mouseenter", () => { if (heroTimer) clearInterval(heroTimer); });
 hero.addEventListener("mouseleave", restartHeroTimer);
+
+
+const PRESS_CACHE_KEY = "medyantep_press_headlines_v1";
+let pressData = [], pressCategory = "all", pressPaper = "all";
+const PRESS_CATEGORY_LABELS = {all:"Tüm gazeteler",national:"Ulusal basın",local:"Yerel basın",gaziantep:"Gaziantep basını"};
+function renderPressModule(){
+ const papers=document.getElementById("pressPapers"),track=document.getElementById("pressTrack"),status=document.getElementById("pressStatus");
+ if(!papers||!track||!status)return;
+ const filtered=pressData.filter(x=>(pressCategory==="all"||x.group===pressCategory)&&(pressPaper==="all"||x.paper===pressPaper));
+ const names=[...new Set(filtered.map(x=>x.paper))];
+ papers.replaceChildren();
+ const all=document.createElement("button");all.className="press-paper"+(pressPaper==="all"?" active":"");all.textContent="Tüm gazeteler";all.onclick=()=>{pressPaper="all";renderPressModule()};papers.appendChild(all);
+ names.forEach(name=>{const b=document.createElement("button");b.className="press-paper"+(pressPaper===name?" active":"");b.textContent=name;b.onclick=()=>{pressPaper=name;renderPressModule()};papers.appendChild(b)});
+ const headlines=filtered.slice(0,30);
+ track.replaceChildren();
+ if(!headlines.length){const empty=document.createElement("span");empty.className="press-headline";empty.textContent="Bu kategoride şu anda manşet bulunamadı.";track.appendChild(empty)}
+ else for(let repeat=0;repeat<2;repeat++)headlines.forEach(x=>{const a=document.createElement("a");a.className="press-headline";a.href=x.link;a.target="_blank";a.rel="noopener noreferrer";const b=document.createElement("b");b.textContent=x.paper+":";a.append(b,document.createTextNode(" "+x.title));track.appendChild(a)});
+ status.textContent=headlines.length+" manşet · "+(PRESS_CATEGORY_LABELS[pressCategory]||"Gazeteler")+" · Kaynaklar otomatik yenilenir";
+}
+async function loadPressHeadlines(){
+ const status=document.getElementById("pressStatus");if(!status)return;
+ try{
+  const response=await fetch("./data/press_headlines.json?v="+Math.floor(Date.now()/60000),{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const payload=await response.json();
+  if(!Array.isArray(payload.items))throw new Error("Gazete verisi geçersiz");
+  pressData=payload.items.filter(x=>x&&x.title&&x.link&&x.paper);
+  try{localStorage.setItem(PRESS_CACHE_KEY,JSON.stringify(pressData))}catch(e){}
+  renderPressModule();
+  const updated=payload.updated_at?new Date(payload.updated_at):null;
+  status.textContent=pressData.length+" manşet · Son güncelleme: "+(updated&&!isNaN(updated)?updated.toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"}):"az önce")+" · Otomatik akış";
+ }catch(error){
+  if(!pressData.length){try{const cached=JSON.parse(localStorage.getItem(PRESS_CACHE_KEY)||"[]");if(Array.isArray(cached))pressData=cached}catch(e){}}
+  renderPressModule();status.textContent=pressData.length?"Bağlantı sorunu · Son kayıtlı manşetler gösteriliyor":"Gazete akışı şu an alınamadı; otomatik tekrar denenecek.";
+  console.warn("Gazete manşetleri yüklenemedi:",error);
+ }
+}
+document.querySelectorAll("[data-press-category]").forEach(button=>button.addEventListener("click",()=>{pressCategory=button.dataset.pressCategory;pressPaper="all";document.querySelectorAll("[data-press-category]").forEach(x=>{const active=x===button;x.classList.toggle("active",active);x.setAttribute("aria-selected",String(active))});renderPressModule()}));
+document.getElementById("pressPrev")?.addEventListener("click",()=>document.getElementById("pressPapers")?.scrollBy({left:-240,behavior:"smooth"}));
+document.getElementById("pressNext")?.addEventListener("click",()=>document.getElementById("pressPapers")?.scrollBy({left:240,behavior:"smooth"}));
+try{const cached=JSON.parse(localStorage.getItem(PRESS_CACHE_KEY)||"[]");if(Array.isArray(cached))pressData=cached}catch(e){}
+renderPressModule();loadPressHeadlines();setInterval(loadPressHeadlines,5*60*1000);
 
 const NEWS_CACHE_KEY = "medyantep_news_cache_v2";
 async function fetchJsonWithTimeout(url, timeoutMs = 12000) {
