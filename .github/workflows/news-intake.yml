@@ -8,6 +8,8 @@ on:
       - "scripts/collect_rss.py"
       - "config/feeds.json"
       - "scripts/validate_data.py"
+      - "scripts/collect_press.py"
+      - ".github/workflows/news-intake.yml"
   schedule:
     # 15 dakikada bir; haber toplama ile gorsel arama sureleri cakismasin.
     - cron: "7,22,37,52 * * * *"
