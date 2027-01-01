@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:59:17.744964+00:00",
+  "updated_at": "2027-01-01T16:43:25.066608+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -154,20 +154,38 @@
     {
       "paper": "Sabah",
       "group": "national",
+      "title": "İstanbul’da uyuşturucu operasyonu: Korse yelek detayı şaşırttı!",
+      "link": "https://www.sabah.com.tr/yasam/istanbulda-uyusturucu-operasyonu-korse-yelek-detayi-sasirtti-7734358"
+    },
+    {
+      "paper": "Sabah",
+      "group": "national",
       "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
       "link": "https://www.sabah.com.tr/yasam/necmeddin-bilal-erdogan-filistini-yok-edemeyeceksiniz-7734138"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Türkiye, Gazze için tek ses! \"Biz millet olarak zalimin karşısındayız\"",
-      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/turkiye-gazze-icin-tek-ses-biz-millet-olarak-zalimin-karsisindayiz"
+      "title": "Fenebrahçe’de forvet transferinde rota Fransa! Ayrılık için yeşil ışık yaktı",
+      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/fenebrahcede-forvet-transferinde-rota-fransa-ayrilik-icin-yesil-isik-yakti"
     },
     {
-      "paper": "Sabah",
+      "paper": "Sözcü",
       "group": "national",
-      "title": "Trabzonspor, Richarlison'a kavuştu!",
-      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/richarlison-formayi-giydi-yola-cikti-trabzonspor-yeni-golcusune-kavusuyor"
+      "title": "Fernando Muslera’dan yıllar sonra olay Kadıköy itirafı! 'Ayak bileğime geldi'",
+      "link": "https://www.sozcu.com.tr/fernando-muslera-dan-yillar-sonra-olay-kadikoy-itirafi-ayak-bilegime-geldi-p395524"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Arda Güler’i isyan ettiren olay! ‘Çöllere getirdiler, internet yok’",
+      "link": "https://www.sozcu.com.tr/arda-guler-i-isyan-ettiren-olay-collere-getirdiler-internet-yok-p395523"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Zelenskiy Danirmarka’dan yardım istedi",
+      "link": "https://www.sozcu.com.tr/zelenskiy-danirmarka-dan-yardim-istedi-p395522"
     },
     {
       "paper": "Sözcü",
@@ -250,12 +268,6 @@
     {
       "paper": "Sözcü",
       "group": "national",
-      "title": "55 bin aracı trafikten çekecek: Yeni metro için tarih verildi",
-      "link": "https://www.sozcu.com.tr/55-bin-araci-trafikten-cekecek-yeni-metro-icin-tarih-verildi-p395506"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
       "title": "Hülya Avşar seyircinin hareketine kayıtsız kalmadı",
       "link": "https://www.sozcu.com.tr/hulya-avsar-seyircinin-hareketine-kayitsiz-kalmadi-p395505"
     },
@@ -266,16 +278,10 @@
       "link": "https://www.sozcu.com.tr/gorenler-cam-saniyor-sahile-vuran-yuzlercesinin-sirri-ortaya-cikti-p395497"
     },
     {
-      "paper": "Sözcü",
+      "paper": "Milliyet",
       "group": "national",
-      "title": "Trabzonspor Türk futbol tarihine geçecek dev teklifi reddetti! Yıldız futbolcu için servet önerdiler",
-      "link": "https://www.sozcu.com.tr/trabzonspor-turk-futbol-tarihine-gececek-dev-teklifi-reddetti-yildiz-futbolcu-icin-servet-onerdiler-p395495"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Ne banka hesapları var ne de maaşları: 100 yıldır tek kuruş harcamadan yaşıyorlar",
-      "link": "https://www.sozcu.com.tr/ne-banka-hesaplari-var-ne-de-maaslari-100-yildir-tek-kurus-harcamadan-yasiyorlar-p395491"
+      "title": "İsrail'de büyük 'iç savaş' korkusu! Araştırmadan çıkan çarpıcı sonuç: Yüzde 70'i buldu",
+      "link": "https://www.milliyet.com.tr/dunya/israilde-buyuk-ic-savas-korkusu-arastirmadan-cikan-carpici-sonuc-yuzde-70i-buldu-7837750"
     },
     {
       "paper": "Milliyet",
@@ -304,38 +310,32 @@
     {
       "paper": "Milliyet",
       "group": "national",
-      "title": "İran duyurdu: Türkiye dahil 6 ülkenin dışişleri bakanları Tahran'da bir araya gelecek",
-      "link": "https://www.milliyet.com.tr/dunya/son-dakika-iran-duyurdu-turkiye-dahil-6-ulkenin-disisleri-bakanlari-tahranda-bir-araya-gelecek-7837506"
+      "title": "Ahıra girince korkunç manzarayla karşılaştı! Kurt sürüsü onlarcasını telef etti",
+      "link": "https://www.milliyet.com.tr/gundem/ahira-girince-korkunc-manzarayla-karsilasti-kurt-surusu-onlarcasini-telef-etti-7837761"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "Konya'da çöken binada 3 kişi hayatını kaybetmişti: Yapı denetim sorumlusu tutuklandı",
+      "link": "https://www.milliyet.com.tr/gundem/konyada-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu-tutuklandi-7837760"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "İstanbul Havalimanı'nda operasyon: Korse yeleğin altından kilolarca uyuşturucu çıktı",
+      "link": "https://www.milliyet.com.tr/gundem/istanbul-havalimaninda-operasyon-korse-yelegin-altindan-kilolarca-uyusturucu-cikti-7837755"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "Esir düşen Sivaslı askerlerin yazdığı mektuplar belgesel oldu: Esaret",
+      "link": "https://www.milliyet.com.tr/gundem/esir-dusen-sivasli-askerlerin-yazdigi-mektuplar-belgesel-oldu-esaret-7837754"
     },
     {
       "paper": "Milliyet",
       "group": "national",
       "title": "Emine Erdoğan'dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
       "link": "https://www.milliyet.com.tr/gundem/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-7837748"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Cumhurbaşkanı Erdoğan'a memleketi Rize'de sevgi seli",
-      "link": "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogana-memleketi-rizede-sevgi-seli-7837735"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Van Muradiye'de okullarda deprem sonrası tatil kararı uzatıldı",
-      "link": "https://www.milliyet.com.tr/gundem/van-muradiyede-okullar-1-hafta-tatil-edildi-7837720"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "7 yıllık birliktelik kanlı bitti! Erkek arkadaşını uykusunda boğdu",
-      "link": "https://www.milliyet.com.tr/gundem/7-yillik-birliktelik-kanli-bitti-erkek-arkadasini-uykusunda-bogarak-oldurdu-7837699"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Taksi şoförüne dehşeti yaşattı! Silah çeken şüpheli yakalandı",
-      "link": "https://www.milliyet.com.tr/gundem/taksi-soforune-dehseti-yasatti-silah-ceken-supheli-yakalandi-7837696"
     },
     {
       "paper": "Milliyet",
@@ -384,6 +384,24 @@
       "group": "national",
       "title": "Zenginleri ‘inek gibi sağdı’, jet özür geldi",
       "link": "https://www.milliyet.com.tr/ekonomi/zenginleri-inek-gibi-sagdi-jet-ozur-geldi-7836531"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Fernando Muslera'dan Kadıköy itirafı: 'Daha önce bana hiç saat atılmamıştı'",
+      "link": "https://www.cumhuriyet.com.tr/spor/fernando-muslera-dan-kadikoy-itirafi-daha-once-bana-hic-saat-atilmamisti-2569910"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "YENİ Partili Emir’den zam tepkisi: ‘Yol aynı, köprü aynı, soygun tarifesi yeni!’",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-emir-den-zam-tepkisi-yol-ayni-kopru-ayni-soygun-tarifesi-yeni-2569909"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Çömez'den dikkat çeken iddia: Ev hapsindeki Fatma Betül Sayan Kaya AVM'de mi geziyor?",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/comez-den-dikkat-ceken-iddia-ev-hapsindeki-fatma-betul-sayan-kaya-avm-de-mi-geziyor-2569908"
     },
     {
       "paper": "Cumhuriyet",
@@ -474,24 +492,6 @@
       "group": "national",
       "title": "Çekmeköy'de tartıştığı taksi şoförünü silahla tehdit eden şüpheli yakalandı",
       "link": "https://www.cumhuriyet.com.tr/turkiye/cekmekoy-de-tartistigi-taksi-soforunu-silahla-tehdit-eden-supheli-yakalandi-2569883"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Yeni yılın ilk ayında gökyüzü hareketleniyor: Ocak ayında burçları neler bekliyor?",
-      "link": "https://www.cumhuriyet.com.tr/astroloji/yeni-yilin-ilk-ayinda-gokyuzu-hareketleniyor-ocak-ayinda-burclari-neler-bekliyor-2569882"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Çekmeköy'de suç örgütüne yönelik operasyon: 3 gözaltı",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/cekmekoy-de-suc-orgutune-yonelik-operasyon-3-gozalti-2569880"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Gözler 4 Ocak'a çevrildi... Memur ve emekli zammı için geri sayım: Ekonomistlerin beklentisi belli oldu",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/gozler-4-ocak-a-cevrildi-memur-ve-emekli-zammi-icin-geri-sayim-ekonomistlerin-beklentisi-belli-oldu-2569881"
     },
     {
       "paper": "TRT Haber",
@@ -934,14 +934,14 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep Büyükşehir çalışmalara başladı! Ücretsiz olacak - Haber 7",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbEYyU29jdGNjZVN0LVVJTDVaN015MHdWNTltb3RIbTVJNzBfalRvVHUwVnZLSUVtaVBidzhWZ2ZCM2s1amZrdkw5eC1LZFh3dUxldktjRF82OHVmWUluSFloam1XeGpJRU5KUmFOWDJrcmJPRGEzOENpNWc1ZFVHY040bmdiOHg4T0hmQWpackNRbW82VGI2ZXFOajV2UdIBrgFBVV95cUxNdTQxX0JsTGEzOXRRQUhXNG52bVBIWHZWSEpTTlh3Ym1XRU0wQ3BETWFvVm90anRFQXNLSXdPR18xTkZpLWM3cF91X253Z3BmQTdLS3Z6Nk16OGZ4MGFOWnk0S05JMy1wNzFibU83OFM4ZHZDVnBIS2lhaDFqR1JCTmJXVzlfeEtMdUFNY0V5ZnpxLVA4bXlENkVoNTRaZ1Z4WTIzUVk0dTZsczBZZGc?oc=5"
+      "title": "Gaziantep’te yılbaşı için 13 bin personel görev yapıyor - DHA | Demirören Haber Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzJoRzJPT282TUFLbEVrLW5nUFp5dzI2X1BnWWpZNEV5NmNpWHRFSnZFZXo1SWVsQkN0bkhGek13Q3lzLV9mdWZyN2h0bkdvZmVyUHpSenY4aGpjSHlOaTlSVFhGZllObE5KWEs5SGNxeEQ2R1kzRzFyZzVFUk55ZnlBNHhhYnpPR0M1cDFGN3lId21aNmluWjJ2b2pnUWJtNVZXVA?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep’te yılbaşı için 13 bin personel görev yapıyor - DHA | Demirören Haber Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzJoRzJPT282TUFLbEVrLW5nUFp5dzI2X1BnWWpZNEV5NmNpWHRFSnZFZXo1SWVsQkN0bkhGek13Q3lzLV9mdWZyN2h0bkdvZmVyUHpSenY4aGpjSHlOaTlSVFhGZllObE5KWEs5SGNxeEQ2R1kzRzFyZzVFUk55ZnlBNHhhYnpPR0M1cDFGN3lId21aNmluWjJ2b2pnUWJtNVZXVA?oc=5"
+      "title": "Gaziantep Büyükşehir çalışmalara başladı! Ücretsiz olacak - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbEYyU29jdGNjZVN0LVVJTDVaN015MHdWNTltb3RIbTVJNzBfalRvVHUwVnZLSUVtaVBidzhWZ2ZCM2s1amZrdkw5eC1LZFh3dUxldktjRF82OHVmWUluSFloam1XeGpJRU5KUmFOWDJrcmJPRGEzOENpNWc1ZFVHY040bmdiOHg4T0hmQWpackNRbW82VGI2ZXFOajV2UdIBrgFBVV95cUxNdTQxX0JsTGEzOXRRQUhXNG52bVBIWHZWSEpTTlh3Ym1XRU0wQ3BETWFvVm90anRFQXNLSXdPR18xTkZpLWM3cF91X253Z3BmQTdLS3Z6Nk16OGZ4MGFOWnk0S05JMy1wNzFibU83OFM4ZHZDVnBIS2lhaDFqR1JCTmJXVzlfeEtMdUFNY0V5ZnpxLVA4bXlENkVoNTRaZ1Z4WTIzUVk0dTZsczBZZGc?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -964,6 +964,12 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
+      "title": "Gaziantep'te oraya giden ilk 1.000 kişi hediyeyi alacak - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlRBZDFuXzc3cEVGWFIwTzU5Vkd5RzRvV3AtV0pXZlNxU3dDVWU0QjRPRDJKMHlDS2FJUmRkclpkaTRXYUx6eWZiUC1obVNIem94TVQwUDB3dDlFaEhCX1drajA4QVNxOFRhX29ZSGN0bXkweThFeUctN1VPQ1JzTVMzNzRKdTRvMXRWdDZDc0luVDFuZnlJTkVkQ25LdXNNalHSAacBQVVfeXFMTXdoVG9PQVBOdEdlZnNRZlI0YVJqV2FiczkxdXY3dmtmWWMyRGxXY2w4aktPbGlPcEN4M2VSUkxHMnRpNWtheGRjcmZPS0plQ2QzX0pERV94ZVViZ1ZmX1dnLTRYTnBqVnlEeGhPQW02cmxhZjJfX0NleHgzVWhKT3JuVEc1U0hlRlp1TE10MnpVQ01RcnZfcXF6RGxJeFB3dmR2NGFrV0k?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
       "title": "Gaziantep FK'da kasaya ilk para girdi - Gaziantep27 Gazetesi",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JaHAwN1RxbFRxUk42UW52V3BqRGg1MmVDWFFKLVdWa193NV9RVzd3Y0pNT2dveUJmakJ2dlZ0Mm9FTkdCd2pFanlUajRBY0tHVHZRdEpoVkdVdjFSOFdRT180dC1uSFFkZDJxa215LW5tZw?oc=5"
     },
@@ -972,12 +978,6 @@
       "group": "local",
       "title": "Gaziantep FK Trabzonspor'un kalecisini istiyor - Gaziantep Oluşum Gazetesi",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVFhZDk1S1MxMzJPbmNOOXdFaFVyQVViTEtpOUhjckM1QkxyRm5BRlhxcTVKamVYWmFVd0FqeU5xM21TV3ZPeG9EYVdpWkZVLWZpOFRSMG1ObGs3NWc3S0pwRm5FYXV5OVpCby1aS01CcVktN1FfeV96OUtzTHFFMnJyMW1BWVhJUFJjYnA2b2owSVlQNUNZ0gGcAUFVX3lxTE9veVFRVlJnYlhFUkhLOEJGcTNxVndEYjhYV2czZW5SdXZtZTR6NndmUS12a3FUNlNpUEo3ZExUUl9UaXd1Ukdyd1JvS1FWclRQTTcxSVNpWGxzc2gzLUxZUHBWdFNfRGc1WTIwVFg5X1E4YmlFNnU2dDM3c082cFBSLWFJMm13cEo1SkRoQVllbWx4OWdienNHSkh5bA?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Gaziantep FK'da yeni yılın ilk sürprizi geldi - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDYwNngxOHFtRjlMcmxMWUNKTjZNd0N1U1dDWFE5R2t1UnFQZ3poMmJRZ1FjTUlvMzNoZGU1U1FncXFIRE1NOGZ5Q0tqWVd4RnZaOGkwa1dXb2c0UHc2Zk1MWjJoSE1EbjBlMXlXcm5sUTJOV3N2Q0VIYkMyZ1JURjREWnQwQmpRM0RqdXE2U3hFUzJMYUHSAZsBQVVfeXFMTWtiaEFScmVycXVmWUdiTGhBQ2EzdV9ZY1JkRTN2MFRwRGR4VGlxc1ZQVTNHOWlMa0VlOFNLOUx3NVRrWThnV1Eyc2QxWElIaVZpSUNqX280bnlzZE1CRkFYTWxwQXRWcF8xcnNMbjlHVkU4LVI5T213dG1sd1hLT0pIM2Y4T21MYW5fWEdTMW9mQUxwN3ItTGMwa0k?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -994,8 +994,8 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te de uygulanacak! Gece yarısı hesaplar değişti.. - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGpuc3NXck1oVEZrVEtwMm10NXZXLThoTzRmeTVlbW5aVVc4ZWNybVhRSlFzSXphTGNwSGVrc2VwbXJfVFR4NjJBQng3cFI5dUcxNXkzSFYtZ1RyYW1jS0M0TllzOWU2cG5hZjJhakpjOHkxRWNPZks4Y1FOTTZmYjA0N2oyeDYtSFlvVkVPeE5hamREYnJhU1l4UExXNG1nbWMzctIBqgFBVV95cUxPUXlxNTJqcWNFWFpUcWVIOGt1RlBnTW5wM0dhSVpTSUNKNzlZS281dC0ta2VuY3pDWC1sNVBtU3Vtb0tEUHlKZThKWjRxTzl4U25OcHVmTUpYcTNvWklZSzd6eHlZZE0xaFJKNEk3Q1lEYmdBcGdJdkpJZERqLWRyLWZMQzNqM05OZGdrS0JsQ0sxUVlqdnBWRWZ3MDlKRFdoTXVZNVBkeWVzdw?oc=5"
+      "title": "Başkan Şahin: 2027, her yönüyle Gaziantep'in yılı olacak - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW9QdlRBcXlqY1NjV1ZUUE03T1ZESHhTbXREWEw3cllZcWZGQWxITUZLYzZidVRjUnJFQkc3ZGtaRGY5SWpVdGJnWHpXcjF2VWNwZFI5MVdTYUdaVWZQQ3dJRkIwQVJPZmlGNm1NX1h3bFRScWMydGZOTFFtQWVpOF9fRUFKOGptN2tXVlVRUmg5dXJGc0Zpbi1B0gGqAUFVX3lxTE9COVVNRzFrWjdmelpCVW0tc2xYZXV1VVFEWGxmcXpJcGRoMnhkTnktWUl6VFduZUNrVjEzTWpFS21ZdTg4TU5RQk9pTGt2NENUQkUzRVJyMjdmcDZRRUdtUThjNUUzLWRxQTBUWi1uV1pLS21sLXpjYWhmMU9KajFsZ1c0cHJMaG44WE1US0tLSFdVWTRYTDlsaXhubEV1V1ExLVRqQkZEempB?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1018,6 +1018,12 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
+      "title": "Gaziantep’te yeni yıl davul zurna ile karşılandı - DHA | Demirören Haber Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNTdXWDMzNFN1OXV0M190ZkhpMTdiWjdlMUNBa2EyZXh0UC15dUFXOW1NM1JQb1pYVUdMSFg5OEJ2WW05d3hEajJhX1FQaU9CbXJCTGNMQkxKR0hndWpnVDhzY2lZNzNsa1VQNzdrUnVwRVZiY1RfS0pkbW5qZGo0YWIyNzY0ZktlOUhfNEowS3pUci1RNlVtNy04dmYxUlA2MnBPVw?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
       "title": "Gaziantep Belediye Spor Kulübü'nden 2026 yılında 701 sportif başarı - Haber 7",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBRelBiUVVuZXlhdWNzcW5keFBubmR0TXpzQ2dSN1B1ek5xc1lkR0pVOWtZN3dGSndGTzEwM0stZW9PWGZwbGdEbFEyVFJFTnJ5eXVoMTRpeWRtVXpTcmNFQkdndzBHbFVueEcwZmpEVVFydy0yRHZad0xCTzRiVEdkQ2cwQXhIMUNaTzRGMXVKZFVqMEZ4VjFyR1dqU0ZXRzc1aFVNQ0NfYk9CWVHSAbQBQVVfeXFMTUdGVzNDSHNZU3N4cTJjeTNGdkhoYWt1dlBPY29ad1NXdUVqdG0xOHlFRjVZdkZTUlVHYk9lUTZtOGh6RFVpem9URGVhbHM2b00zT21WeWhFYW51S1NIbWMzYThwOWdZZWh5UFdBRFdvNF9SZjZRTTJyV0JWbFFsWnkwTUMyNG1zWGxKZW1pSVhVVnRfUGdoWlZmclkyWnZGcFlHUnNYdlotN01DMVRTZ0JBeHBv?oc=5"
     },
@@ -1026,12 +1032,6 @@
       "group": "local",
       "title": "Gaziantep’te marketlerde yılbaşı denetimleri - CNN Türk",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmtIVk9nX0NhbEJ6dkhzZmpfMkdENzNMSTFvTGh5Z0xxYnFlaUZhZ0FJS2F0LTd4NERmWVdVOUJRRVNPeTlnc2VIU05QemZ1VHFEWXpUOE12NGIyM1puUG80UHFaR1FKMmtETW9WYjlJcjRfMk56a2pXTlRLNTlRRnBuZGg0T2FCQ0ZCVy1oaXc3RjRpdWpQYXljd3duMnV1VEE?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Gaziantep'te yeni yılın ilk bebeği 10 yıllık hasreti bitirdi - 61SAAT",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUEJJb0FGblU3ZlNaZWhXS2ZkSjBxSUY2V2ZSWDI1YmNZMnRMeHJDZzRZaHViSVU0bG8weS1GZFRCbldxYTFQMm1BaHBJMGtXWkpsLUtqZzRFT0hvd2lLZUtzTWNjbFlNZGdMMF80OWNiQnpXSDNOM1g4ZTBRaTgtYkhHVjZJcTlQb3c?oc=5"
     },
     {
       "paper": "Araban gündemi",
