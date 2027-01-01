@@ -323,6 +323,22 @@ header .brand-logo{
 @media(max-width:600px){.press-module{margin:14px 0 18px;border-radius:10px}.press-head{padding:10px 11px}.press-title strong{font-size:13px}.press-title small{font-size:9px}.press-tab{padding:7px 10px}.press-paper{min-width:78px;padding:8px 9px;font-size:10px}.press-track{animation-duration:52s}}
 @media(prefers-reduced-motion:reduce){.press-track,.press-live:before{animation:none!important}}
 
+
+/* MEDYANTEP TV MERKEZI */
+.tv-hub{margin:0 auto 34px;padding:18px 0 8px;border-top:4px solid var(--red)}
+.tv-hub-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-radius:12px 12px 0 0;background:linear-gradient(105deg,#a9152b,#172b45 65%,#0e1c30);color:#fff}
+.tv-brand{display:flex;align-items:center;gap:12px}.tv-icon{font-size:32px;line-height:1}.tv-eyebrow{font-size:9px;font-weight:900;letter-spacing:1.4px;color:#ffd56b}.tv-brand h2{margin:3px 0;font-size:clamp(18px,2.8vw,24px);color:#fff}.tv-brand p{margin:0;font-size:11px;color:#d7e1ed}
+.tv-live-pill{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:30px;background:#d51f37;color:#fff;font-size:10px;font-weight:900;white-space:nowrap}.tv-live-pill i,.tv-onair i{width:7px;height:7px;border-radius:50%;background:#60efa5;box-shadow:0 0 0 4px #60efa533;animation:tvPulse 1.5s infinite}
+.tv-categories{display:flex;gap:7px;overflow-x:auto;padding:10px 12px;background:#10233a;scrollbar-width:none}.tv-categories::-webkit-scrollbar{display:none}.tv-cat{flex:0 0 auto;padding:7px 13px;border:1px solid #ffffff35;border-radius:20px;background:#ffffff0d;color:#e5edf7;font-size:10px;font-weight:800;cursor:pointer}.tv-cat.active{background:#d51f37;border-color:#d51f37;color:#fff}
+.tv-rail-wrap{display:flex;align-items:center;gap:6px;padding:10px 8px;background:#eef2f7;border:1px solid #dce4ee;border-top:0}.tv-arrow{flex:0 0 29px;width:29px;height:34px;border:0;border-radius:18px;background:#172b45;color:white;font-size:22px;cursor:pointer}.tv-rail{display:flex;flex:1;gap:9px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;scroll-behavior:smooth}.tv-rail::-webkit-scrollbar{display:none}
+.tv-channel{flex:0 0 102px;min-height:75px;padding:8px 7px;border:1px solid #dce3ed;border-radius:9px;background:#fff;color:#172b45;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;scroll-snap-align:start;transition:transform .2s,border-color .2s,box-shadow .2s}.tv-channel:hover{transform:translateY(-2px);border-color:#d51f37}.tv-channel.active{border:2px solid #d51f37;box-shadow:0 3px 12px #d51f3722}.tv-channel strong{font-size:13px;letter-spacing:-.3px}.tv-channel small{padding:3px 7px;border-radius:12px;background:#d51f37;color:white;font-size:8px;font-weight:900}
+.tv-content{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(250px,.85fr);gap:13px;padding:13px;border-radius:0 0 12px 12px;background:linear-gradient(135deg,#10233a,#1b3654);box-shadow:0 8px 20px #10243a18}
+.tv-player-card{overflow:hidden;border:1px solid #ffffff25;border-radius:10px;background:#07182b;color:#fff}.tv-player-top{display:flex;justify-content:space-between;padding:9px 12px;color:#c8d7e8;font-size:9px;font-weight:900;letter-spacing:.6px}.tv-onair{display:inline-flex;align-items:center;gap:7px;color:#fff}.tv-player-screen{min-height:185px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:radial-gradient(ellipse at 50% 40%,#254e78,#0a1a2d 70%);text-align:center;padding:18px}.tv-screen-mark{font-size:17px;font-weight:900;letter-spacing:1px;color:#e9f2ff}.tv-screen-mark b{color:#ff3349}.tv-screen-play{display:grid;place-items:center;width:48px;height:48px;border:2px solid #fff;border-radius:50%;background:#d51f37;font-size:20px;padding-left:3px;box-shadow:0 5px 20px #0005}.tv-player-screen strong{font-size:18px}.tv-player-screen small{font-size:10px;color:#c7d6e8}.tv-player-actions{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px}.tv-player-actions a{padding:9px 13px;border-radius:20px;background:#d51f37;color:white;text-decoration:none;font-size:10px;font-weight:900;white-space:nowrap}.tv-player-actions span{font-size:9px;color:#bdcbd9;text-align:right}
+.tv-schedule{padding:13px;border:1px solid #ffffff28;border-radius:10px;background:#f8fafc;color:#172b45}.tv-schedule-head{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #d51f37;padding-bottom:10px}.tv-schedule-head span{font-size:9px;font-weight:900;color:#d51f37;letter-spacing:.7px}.tv-schedule-head h3{margin:4px 0 0;font-size:18px}.tv-schedule-live{padding:5px 8px;border-radius:12px;background:#e6f7ee;color:#16834d!important}.tv-schedule p{font-size:12px;line-height:1.55;color:#4d5b6b;margin:14px 0}.tv-schedule>a{display:inline-block;color:#c51f35;font-size:11px;font-weight:900;text-decoration:none}.tv-note{margin-top:15px;padding-top:10px;border-top:1px solid #e1e7ef;color:#778395;font-size:9px;line-height:1.5}
+@keyframes tvPulse{50%{opacity:.45;transform:scale(.8)}}
+@media(max-width:650px){.tv-hub{margin-bottom:25px;padding-top:14px}.tv-hub-head{padding:11px 10px}.tv-icon{font-size:25px}.tv-brand p{font-size:9px}.tv-live-pill{font-size:8px;padding:7px 8px}.tv-content{grid-template-columns:1fr;padding:9px;gap:9px}.tv-player-screen{min-height:150px}.tv-player-actions{align-items:flex-start;flex-direction:column}.tv-player-actions span{text-align:left}.tv-channel{flex-basis:88px;min-height:69px}.tv-schedule{padding:11px}}
+@media(prefers-reduced-motion:reduce){.tv-live-pill i,.tv-onair i{animation:none}}
+
 </style>
 </head>
 <body>
@@ -423,7 +439,17 @@ header .brand-logo{
       </aside>
     </div>
   </section>
-  <section class="video-news-section wrap" id="videoNewsSection" hidden aria-label="Video haberler"><div class="video-section-head"><div><span class="video-eyebrow">MEDYANTEP VİDEO</span><h2>VİDEO HABERLER</h2><p>Gaziantep ve gündemden görüntülü haberler</p></div><div class="video-controls"><button type="button" class="video-scroll" data-video-dir="-1" aria-label="Önceki videolar">‹</button><button type="button" class="video-scroll" data-video-dir="1" aria-label="Sonraki videolar">›</button></div></div><div class="video-rail" id="videoRail" tabindex="0" aria-label="Kaydırılabilir video haber listesi"></div></section>
+  <section class="tv-hub wrap" id="tvHub" aria-label="Medyantep TV canlı yayınlar ve yayın akışı">
+ <div class="tv-hub-head"><div class="tv-brand"><span class="tv-icon" aria-hidden="true">▣</span><div><span class="tv-eyebrow">MEDYANTEP YAYIN MERKEZİ</span><h2>TV KANALLARI</h2><p>Canlı yayın ve resmî yayın akışları</p></div></div><span class="tv-live-pill"><i></i> CANLI YAYINLAR</span></div>
+ <div class="tv-categories" role="tablist" aria-label="Kanal kategorileri">
+  <button class="tv-cat active" data-tv-category="all" aria-selected="true">Tüm Kanallar</button><button class="tv-cat" data-tv-category="haber" aria-selected="false">Haber</button><button class="tv-cat" data-tv-category="genel" aria-selected="false">Genel</button><button class="tv-cat" data-tv-category="spor" aria-selected="false">Spor</button><button class="tv-cat" data-tv-category="belgesel" aria-selected="false">Belgesel</button>
+ </div>
+ <div class="tv-rail-wrap"><button type="button" class="tv-arrow" id="tvPrev" aria-label="Önceki kanallar">‹</button><div class="tv-rail" id="tvRail" tabindex="0" aria-label="Yatay kaydırılabilir TV kanalları"></div><button type="button" class="tv-arrow" id="tvNext" aria-label="Sonraki kanallar">›</button></div>
+ <div class="tv-content">
+  <article class="tv-player-card"><div class="tv-player-top"><span class="tv-onair"><i></i> KANAL SEÇİN</span><span id="tvSelectedCategory">HABER</span></div><div class="tv-player-screen"><div class="tv-screen-mark">MEDYANTEP <b>TV</b></div><div class="tv-screen-play">▶</div><strong id="tvSelectedName">TRT HABER</strong><small>Resmî canlı yayın bağlantısını açın</small></div><div class="tv-player-actions"><a id="tvWatch" href="https://www.trthaber.com/canli-yayin-izle.html" target="_blank" rel="noopener noreferrer">▶ CANLI YAYINI AÇ</a><span>Yayın, kanalın resmî sayfasında açılır.</span></div></article>
+  <aside class="tv-schedule"><div class="tv-schedule-head"><div><span>PROGRAM REHBERİ</span><h3>YAYIN AKIŞI</h3></div><span class="tv-schedule-live">RESMÎ</span></div><p id="tvScheduleText">Seçtiğiniz kanalın güncel program akışını resmî yayın sayfasından görüntüleyebilirsiniz.</p><a id="tvScheduleLink" href="https://www.trthaber.com/" target="_blank" rel="noopener noreferrer">Kanalın yayın sayfasına git ↗</a><div class="tv-note">Yayın bağlantıları kanalların kendi sitelerine yönlendirir. Bazı yayınlar üyelik veya bölge erişimi gerektirebilir.</div></aside>
+ </div>
+</section>
 </main>
 <footer><div class="wrap">
   <div class="footer-row"><div><img class="brand-logo" src="./assets/IMG_20270101_024536.png?v=8" alt="Medyantep — Gaziantep’in Haber Merkezi" width="1536" height="394" loading="lazy" decoding="async" style="width:min(330px,100%);max-height:85px"><p>Gaziantep'in haber merkezi.<br>Şehrin gündemi, ilçelerin sesi.</p></div>
@@ -1044,6 +1070,60 @@ document.getElementById("pressPrev")?.addEventListener("click",()=>document.getE
 document.getElementById("pressNext")?.addEventListener("click",()=>document.getElementById("pressPapers")?.scrollBy({left:240,behavior:"smooth"}));
 try{const cached=JSON.parse(localStorage.getItem(PRESS_CACHE_KEY)||"[]");if(Array.isArray(cached))pressData=cached}catch(e){}
 renderPressModule();loadPressHeadlines();setInterval(loadPressHeadlines,5*60*1000);
+
+
+/* Medyantep TV: resmî kanal sayfalarına güvenli yönlendirme */
+const MEDYANTEP_TV_CHANNELS = [
+ {name:"TRT 1",category:"genel",url:"https://www.trt1.com.tr/canli-izle",schedule:"https://www.trt1.com.tr/yayin-akisi"},
+ {name:"TRT HABER",category:"haber",url:"https://www.trthaber.com/canli-yayin-izle.html",schedule:"https://www.trthaber.com/"},
+ {name:"ATV",category:"genel",url:"https://www.atv.com.tr/canli-yayin",schedule:"https://www.atv.com.tr/yayin-akisi"},
+ {name:"KANAL D",category:"genel",url:"https://www.kanald.com.tr/canli-yayin",schedule:"https://www.kanald.com.tr/yayin-akisi"},
+ {name:"SHOW TV",category:"genel",url:"https://www.showtv.com.tr/canli-yayin",schedule:"https://www.showtv.com.tr/yayin-akisi"},
+ {name:"NOW",category:"genel",url:"https://www.nowtv.com.tr/canli-yayin",schedule:"https://www.nowtv.com.tr/yayin-akisi"},
+ {name:"TV8",category:"genel",url:"https://www.tv8.com.tr/canli-yayin",schedule:"https://www.tv8.com.tr/yayin-akisi"},
+ {name:"STAR TV",category:"genel",url:"https://www.startv.com.tr/canli-yayin",schedule:"https://www.startv.com.tr/yayin-akisi"},
+ {name:"NTV",category:"haber",url:"https://www.ntv.com.tr/canli-yayin",schedule:"https://www.ntv.com.tr/yayin-akisi"},
+ {name:"HABERTÜRK",category:"haber",url:"https://www.haberturk.com/canliyayin",schedule:"https://www.haberturk.com/"},
+ {name:"CNN TÜRK",category:"haber",url:"https://www.cnnturk.com/canli-yayin",schedule:"https://www.cnnturk.com/yayin-akisi"},
+ {name:"A HABER",category:"haber",url:"https://www.ahaber.com.tr/canli-yayin",schedule:"https://www.ahaber.com.tr/"},
+ {name:"TRT SPOR",category:"spor",url:"https://www.trtspor.com.tr/canli-yayin-izle",schedule:"https://www.trtspor.com.tr/yayin-akisi"},
+ {name:"A SPOR",category:"spor",url:"https://www.aspor.com.tr/webtv/canli-yayin",schedule:"https://www.aspor.com.tr/yayin-akisi"},
+ {name:"TRT BELGESEL",category:"belgesel",url:"https://www.trtbelgesel.com.tr/canli-izle",schedule:"https://www.trtbelgesel.com.tr/"},
+ {name:"BLOOMBERG HT",category:"haber",url:"https://www.bloomberght.com/canli-yayin",schedule:"https://www.bloomberght.com/"}
+];
+let medyantepTvCategory="all",medyantepTvSelected=MEDYANTEP_TV_CHANNELS[1];
+function renderMedyantepTv(){
+ const rail=document.getElementById("tvRail");if(!rail)return;
+ const list=MEDYANTEP_TV_CHANNELS.filter(c=>medyantepTvCategory==="all"||c.category===medyantepTvCategory);
+ rail.replaceChildren();
+ list.forEach(channel=>{
+  const b=document.createElement("button");b.type="button";b.className="tv-channel"+(channel===medyantepTvSelected?" active":"");
+  const name=document.createElement("strong");name.textContent=channel.name;
+  const action=document.createElement("small");action.textContent="▶ CANLI İZLE";
+  b.append(name,action);b.setAttribute("aria-label",channel.name+" resmî canlı yayın sayfasını aç");
+  b.addEventListener("click",()=>selectMedyantepTv(channel,true));rail.appendChild(b);
+ });
+ if(!list.includes(medyantepTvSelected)&&list.length)selectMedyantepTv(list[0],false);
+}
+function selectMedyantepTv(channel,open){
+ medyantepTvSelected=channel;
+ const name=document.getElementById("tvSelectedName"),category=document.getElementById("tvSelectedCategory"),watch=document.getElementById("tvWatch"),schedule=document.getElementById("tvScheduleLink"),copy=document.getElementById("tvScheduleText");
+ if(name)name.textContent=channel.name;if(category)category.textContent=channel.category.toLocaleUpperCase("tr-TR");
+ if(watch){watch.href=channel.url;watch.textContent="▶ "+channel.name+" CANLI YAYIN";}
+ if(schedule){schedule.href=channel.schedule;schedule.textContent=channel.name+" yayın sayfasına git ↗";}
+ if(copy)copy.textContent=channel.name+" kanalının canlı yayını ve güncel program bilgileri, kanalın resmî internet sayfasında görüntülenebilir.";
+ renderMedyantepTv();
+ if(open)window.open(channel.url,"_blank","noopener,noreferrer");
+}
+document.querySelectorAll("[data-tv-category]").forEach(button=>button.addEventListener("click",()=>{
+ medyantepTvCategory=button.dataset.tvCategory;
+ document.querySelectorAll("[data-tv-category]").forEach(x=>{const active=x===button;x.classList.toggle("active",active);x.setAttribute("aria-selected",String(active))});
+ renderMedyantepTv();
+}));
+document.getElementById("tvPrev")?.addEventListener("click",()=>document.getElementById("tvRail")?.scrollBy({left:-240,behavior:"smooth"}));
+document.getElementById("tvNext")?.addEventListener("click",()=>document.getElementById("tvRail")?.scrollBy({left:240,behavior:"smooth"}));
+renderMedyantepTv();selectMedyantepTv(medyantepTvSelected,false);
+let tvAutoScroll=setInterval(()=>{const rail=document.getElementById("tvRail");if(!rail||document.hidden||rail.matches(":hover"))return;const end=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-8;if(end)rail.scrollTo({left:0,behavior:"smooth"});else rail.scrollBy({left:190,behavior:"smooth"});},4200);
 
 const NEWS_CACHE_KEY = "medyantep_news_cache_v2";
 async function fetchJsonWithTimeout(url, timeoutMs = 12000) {
