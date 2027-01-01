@@ -1,10 +1,28 @@
 {
-  "updated_at": "2027-01-01T08:27:45.211179+00:00",
+  "updated_at": "2027-01-01T09:21:12.344721+00:00",
   "items": [
     {
       "paper": "Hürriyet",
       "group": "national",
-      "title": "Bakanlar Gürlek, Kacır, Yumaklı ve Bolat, Filistin'e destek eylemine katıldı! 'Türkiye, mazlumların yanında olmaktan geri adım atmayacak'",
+      "title": "Torununu kaybettiği yolda kendisi de yaralandı: Üst geçit yapılsın, millet kurtulsun",
+      "link": "https://www.hurriyet.com.tr/gundem/torununu-kaybettigi-yolda-kendisi-de-yaralandi-ust-gecit-yapilsin-millet-kurtulsun-43434311"
+    },
+    {
+      "paper": "Hürriyet",
+      "group": "national",
+      "title": "Bakan Ersoy, sahne sanatlarında 2026 yılının karnesini açıkladı",
+      "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-sahne-sanatlarinda-2026-yilinin-karnesini-acikladi-43434303"
+    },
+    {
+      "paper": "Hürriyet",
+      "group": "national",
+      "title": "Muğla'da devrilen motosikletin 18 yaşındaki sürücüsü öldü",
+      "link": "https://www.hurriyet.com.tr/gundem/muglada-devrilen-motosikletin-18-yasindaki-surucusu-oldu-43434277"
+    },
+    {
+      "paper": "Hürriyet",
+      "group": "national",
+      "title": "Bakanlar Filistin'e destek eylemine katıldı! 'Türkiye, mazlumların yanında olmaktan geri adım atmayacak'",
       "link": "https://www.hurriyet.com.tr/gundem/bakanlar-gurlek-kacir-yumakli-ve-bolat-filistine-destek-eylemine-katildi-turkiye-mazlumlarin-yaninda-olmaktan-geri-adim-atmayacak-43434219"
     },
     {
@@ -92,24 +110,6 @@
       "link": "https://www.hurriyet.com.tr/gundem/aymye-yeni-kadin-uye-43433984"
     },
     {
-      "paper": "Hürriyet",
-      "group": "national",
-      "title": "Özel: 2027 seçim yılı olmalıdır",
-      "link": "https://www.hurriyet.com.tr/gundem/ozel-2027-secim-yili-olmalidir-43433986"
-    },
-    {
-      "paper": "Hürriyet",
-      "group": "national",
-      "title": "2026’yı uğurlarken acı son",
-      "link": "https://www.hurriyet.com.tr/gundem/2026yi-ugurlarken-aci-son-43434018"
-    },
-    {
-      "paper": "Hürriyet",
-      "group": "national",
-      "title": "Yeni evlenmişti",
-      "link": "https://www.hurriyet.com.tr/gundem/yeni-evlenmisti-43434027"
-    },
-    {
       "paper": "Sabah",
       "group": "national",
       "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
@@ -142,14 +142,26 @@
     {
       "paper": "Sabah",
       "group": "national",
+      "title": "Fenerbahçe'ye kiralık on numara! Resmi teklif yapıldı...",
+      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/fenerbahceye-kiralik-on-numara-resmi-teklif-yapildi"
+    },
+    {
+      "paper": "Sabah",
+      "group": "national",
+      "title": "Kurala uymayan sürücülerin cebi yanacak! Hız, araçtan inme, makas atma... İşte 2027 trafik cezalarının tamamı",
+      "link": "https://www.sabah.com.tr/ekonomi/kurala-uymayan-suruculerin-cebi-yanacak-hiz-aractan-inme-makas-atma-iste-2027-trafik-cezalarinin-tamami-7734179"
+    },
+    {
+      "paper": "Sabah",
+      "group": "national",
       "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
       "link": "https://www.sabah.com.tr/ekonomi/50-cc-ve-alti-motosiklet-sahipleri-dikkat-zorunlu-trafik-sigortasi-donemi-basladi-primlerde-yuzde-40-indirim-7734143"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Beşiktaş, Hadj Moussa'da mutlu sona yakın! Transferde Orkun Kökçü detayı...",
-      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/besiktas-hadj-moussada-mutlu-sona-yakin-transferde-orkun-kokcu-detayi"
+      "title": "SON DAKİKA | Meteoroloji paylaştı: Yeni yılın ilk günü İstanbul’da yalancı bahar havası!",
+      "link": "https://www.sabah.com.tr/yasam/son-dakika-meteoroloji-paylasti-yeni-yilin-ilk-gunu-istanbulda-yalanci-bahar-havasi-7734182"
     },
     {
       "paper": "Sabah",
@@ -158,22 +170,82 @@
       "link": "https://www.sabah.com.tr/ekonomi/akkuyu-devreye-girecek-turkiye-aya-gidecek-enerjiden-savunmaya-uzaydan-ulastirmaya-2027de-dev-projeler-hayata-geciyor-7734112"
     },
     {
-      "paper": "Sabah",
+      "paper": "Sözcü",
       "group": "national",
-      "title": "Hamburger, döner, süt ve peynir... Market raflarında yanıltıcı ürünlere, menülerde eksik bilgiye son",
-      "link": "https://www.sabah.com.tr/ekonomi/hamburger-doner-sut-ve-peynir-market-raflarinda-yaniltici-urunlere-menulerde-eksik-bilgiye-son-7734150"
-    },
-    {
-      "paper": "Sabah",
-      "group": "national",
-      "title": "Muğla Büyükşehir Belediyesi’nden yetkisiz işe 190 milyonluk ihale",
-      "link": "https://www.sabah.com.tr/gundem/2027/01/01/yetkisiz-ise-190-milyonluk-ihale"
+      "title": "Tuvalete bile izinle gitmek zorundaydı: Tazminatı hayrete düşürdü",
+      "link": "https://www.sozcu.com.tr/tuvalete-bile-izinle-gitmek-zorundaydi-tazminati-hayrete-dusurdu-p395423"
     },
     {
       "paper": "Sözcü",
       "group": "national",
-      "title": "Trafikte yeni dönem başladı: O motosikletlere sigorta şartı geldi!",
-      "link": "https://www.sozcu.com.tr/trafikte-yeni-donem-basladi-o-motosikletlere-sigorta-sarti-geldi-p395400"
+      "title": "İstanbul'un aralık enflasyonu belli oldu",
+      "link": "https://www.sozcu.com.tr/istanbul-un-aralik-enflasyonu-belli-oldu-p395422"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Türkiye'de herkes aynı şikayetlerle hastaneye koşuyor: En kritik döneme girildi",
+      "link": "https://www.sozcu.com.tr/turkiye-de-herkes-ayni-sikayetlerle-hastaneye-kosuyor-en-kritik-doneme-girildi-p395420"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Miras katliamının kan donduran detayları ortaya çıktı! Tek tek eve çağırıp öldürmüş",
+      "link": "https://www.sozcu.com.tr/miras-katliaminin-kan-donduran-detaylari-ortaya-cikti-tek-tek-eve-cagirip-oldurmus-p395419"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Konyaspor'da hedef Galatasaray'ı yenip finale çıkmak",
+      "link": "https://www.sozcu.com.tr/konyaspor-da-hedef-galatasaray-i-yenip-finale-cikmak-p395418"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "O Ses Türkiye Yılbaşı gecesine damga vurdu: Yeni diziler güçlü rakibine rağmen izleyicisini korudu",
+      "link": "https://www.sozcu.com.tr/o-ses-turkiye-yilbasi-gecesine-damga-vurdu-yeni-diziler-guclu-rakibine-ragmen-izleyicisini-korudu-p395417"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Aboubakar formayı yeniden kapmak istiyor",
+      "link": "https://www.sozcu.com.tr/aboubakar-formayi-yeniden-kapmak-istiyor-p395416"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Gençlerbirliği başkanından transfer itirafı: Nhaga'yı istemiştik ama...",
+      "link": "https://www.sozcu.com.tr/genclerbirligi-baskanindan-transfer-itirafi-nhaga-yi-istemistik-ama-p395413"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "143 futbol sahası büyüklüğündeki dev tren istasyonu için geri sayım başladı",
+      "link": "https://www.sozcu.com.tr/143-futbol-sahasi-buyuklugundeki-dev-tren-istasyonu-icin-geri-sayim-basladi-p395412"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Antalya'ya akın var: 1650 futbol takımı geliyor",
+      "link": "https://www.sozcu.com.tr/antalya-ya-akin-var-1650-futbol-takimi-geliyor-p395411"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Fenerbahçe'de hücum hattına sürpriz aday: Resmi teklif yapıldı",
+      "link": "https://www.sozcu.com.tr/fenerbahce-de-hucum-hattina-surpriz-aday-resmi-teklif-yapildi-p395410"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Ülke karıştı, çok sayıda yaralı var: Yılbaşında havai fişekleri askerlere attılar",
+      "link": "https://www.sozcu.com.tr/ulke-karisti-cok-sayida-yarali-var-yilbasinda-havai-fisekleri-askerlere-attilar-p395407"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Yılbaşı gecesinde sahne şıklığı yarışı: Kırmızı elbiselerden taşlı kostümlere…",
+      "link": "https://www.sozcu.com.tr/yilbasi-gecesinde-sahne-sikligi-yarisi-kirmizi-elbiselerden-tasli-kostumlere-p395403"
     },
     {
       "paper": "Sözcü",
@@ -206,76 +278,22 @@
       "link": "https://www.sozcu.com.tr/kizilcik-serbeti-yayin-akisindan-cikarildi-p395393"
     },
     {
-      "paper": "Sözcü",
+      "paper": "Milliyet",
       "group": "national",
-      "title": "Kayserili belediye 25 bin liraya kamyonet satıyor",
-      "link": "https://www.sozcu.com.tr/kayserili-belediye-25-bin-liraya-kamyonet-satiyor-p395391"
+      "title": "Soykırımcı İsrail'den yılbaşında Gazze'de katliam! 13 can kaybı",
+      "link": "https://www.milliyet.com.tr/dunya/son-dakika-soykirimci-israilden-yilbasinda-gazzede-katliam-13-can-kaybi-7837446"
     },
     {
-      "paper": "Sözcü",
+      "paper": "Milliyet",
       "group": "national",
-      "title": "Otomotiv devinin fabrikası 30 saniyede bir araç üreterek rekor kırdı",
-      "link": "https://www.sozcu.com.tr/otomotiv-devinin-fabrikasi-30-saniyede-bir-arac-ureterek-rekor-kirdi-p395390"
+      "title": "Fransa Cumhurbaşkanı Macron'dan 11 dakikalık veda konuşması! Peş peşe itiraflar",
+      "link": "https://www.milliyet.com.tr/dunya/son-dakika-fransa-cumhurbaskani-macrondan-11-dakikalik-veda-konusmasi-pes-pese-itiraflar-7837437"
     },
     {
-      "paper": "Sözcü",
+      "paper": "Milliyet",
       "group": "national",
-      "title": "Otobüs faciasında iki kardeş Şırnak'ta, Eriman çifti Diyarbakır'da toprağa verildi",
-      "link": "https://www.sozcu.com.tr/erzurum-daki-faciada-hayatini-kaybeden-cift-diyarbakir-da-yan-yana-topraga-verildi-p395389"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Evini satan ve kiraya verenler için bugün yeni vergi dönemi başladı",
-      "link": "https://www.sozcu.com.tr/evini-satan-ve-kiraya-verenler-icin-bugun-yeni-vergi-donemi-basladi-p395384"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Yalova’dan dünyaya ihraç ediliyor: Fiyatı 1000 liraya kadar çıktı",
-      "link": "https://www.sozcu.com.tr/yalova-dan-dunyaya-ihrac-ediliyor-fiyati-1000-tl-yi-buluyor-p395383"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Sevilen oyuncu diziye veda etti: ''Yeraltı dünyasında fazla uzun yaşanmıyor malum''",
-      "link": "https://www.sozcu.com.tr/sevilen-oyuncu-diziye-veda-etti-yeralti-dunyasinda-fazla-uzun-yasanmiyor-malum-p395380"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Beşiktaş yeni yıl bombasını patlatıyor: Italiano eski gol makinesini getiriyor",
-      "link": "https://www.sozcu.com.tr/besiktas-yeni-yil-bombasini-patlatiyor-italiano-eski-gol-makinesini-getiriyor-p395379"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Milli Piyango 2027 büyük ikramiye hangi ile çıktı? İşte 1 milyar TL'yi kazanan talihli biletin adresi",
-      "link": "https://www.sozcu.com.tr/milli-piyango-2027-buyuk-ikramiye-hangi-ile-cikti-iste-1-milyar-tl-yi-kazanan-talihli-biletin-adresi-p395378"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Yapay zeka saldırıya geçti: 5 eyalette acil durum ilan edildi",
-      "link": "https://www.sozcu.com.tr/yapay-zeka-saldiriya-gecti-5-eyalette-acil-durum-ilan-edildi-p395376"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Bir oyuncu daha Tuzlu Kahve'ye veda etti: 4 ayda 7 oyuncu apar topar ayrıldı",
-      "link": "https://www.sozcu.com.tr/bir-oyuncu-daha-tuzlu-kahve-ye-veda-etti-4-ayda-7-oyuncu-apar-topar-ayrildi-p395375"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Bugün Müge Anlı var mı? 1 Ocak Cuma ATV yayın akışında Müge Anlı yayınlanacak?",
-      "link": "https://www.sozcu.com.tr/bugun-muge-anli-var-mi-1-ocak-cuma-atv-yayin-akisinda-muge-anli-yayinlanacak-p395372"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "\"İrlandalı boksör\" hem dövdü hem tazminat kazandı",
-      "link": "https://www.sozcu.com.tr/irlandali-boksor-hem-dovdu-hem-tazminat-kazandi-p395371"
+      "title": "ABD'de organ nakli üzerinden yüksek kazanç iddiası! Hastanenin anlaşması sızdı",
+      "link": "https://www.milliyet.com.tr/dunya/son-dakika-abdde-organ-nakli-uzerinden-yuksek-kazanc-iddiasi-hastanenin-anlasmasi-sizdi-7837423"
     },
     {
       "paper": "Milliyet",
@@ -292,50 +310,32 @@
     {
       "paper": "Milliyet",
       "group": "national",
-      "title": "Patronu tuvalet molalarını bile takip etti! Hayatı kabusa döndü: Mahkemeden dikkat çeken karar",
-      "link": "https://www.milliyet.com.tr/dunya/patronu-tuvalet-molalarini-bile-takip-etti-hayati-kabusa-dondu-mahkemeden-dikkat-ceken-karar-7837306"
+      "title": "73 yaşında yeniden öğrenci oldu! Telefonuna gelen mesaj hayatını değiştirdi: Biraz zor ama ne yapayım",
+      "link": "https://www.milliyet.com.tr/gundem/73-yasinda-yeniden-ogrenci-oldu-telefonuna-gelen-mesaj-hayatini-degistirdi-biraz-zor-ama-ne-yapayim-7837478"
     },
     {
       "paper": "Milliyet",
       "group": "national",
-      "title": "İsrail'den gizli istihbarat! Trump ilk kez açıkladı: 'Evimi vuracaklardı'",
-      "link": "https://www.milliyet.com.tr/dunya/son-dakika-israilden-gizli-istihbarat-trump-ilk-kez-acikladi-evimi-vuracaklardi-7837288"
+      "title": "Üçüncü kez aynı hatayı yaptı! Bu kez 372 bin lira ceza yedi",
+      "link": "https://www.milliyet.com.tr/gundem/ucuncu-kez-ayni-hatayi-yapti-bu-kez-372-bin-lira-ceza-yedi-7837477"
     },
     {
       "paper": "Milliyet",
       "group": "national",
-      "title": "Alman basınından çarpıcı iddia! 'Mekke İttifakı'na yeni ülke, yeşil ışık yaktılar'",
-      "link": "https://www.milliyet.com.tr/dunya/son-dakika-alman-basinindan-carpici-iddia-mekke-ittifakina-yeni-ulke-yesil-isik-yaktilar-7837171"
+      "title": "Gördüğü rüya 20 yılını değiştirdi! Karşılığında para istemedi",
+      "link": "https://www.milliyet.com.tr/gundem/gordugu-ruya-20-yilini-degistirdi-karsiliginda-para-istemedi-7837450"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "Bir mahalle diken üstünde! Her aileden en az biri aynı şeyi yaşıyor: ‘Torunum 24 saat sonra öldü'",
+      "link": "https://www.milliyet.com.tr/gundem/bir-mahalle-diken-ustunde-her-aileden-en-az-biri-ayni-seyi-yasiyor-torunum-24-saat-sonra-oldu-7837424"
     },
     {
       "paper": "Milliyet",
       "group": "national",
       "title": "Kahramanmaraş'ta feci kaza! Sağlık çalışanı hayatını kaybetti",
       "link": "https://www.milliyet.com.tr/gundem/kahramanmarasta-feci-kaza-saglik-calisani-hayatini-kaybetti-7837393"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "44 yaşında hayallerine kavuştu! Çöpe atılan kotlardan otomobil aldı: İçimde bir hırs vardı",
-      "link": "https://www.milliyet.com.tr/gundem/44-yasinda-hayallerine-ulasti-cope-atilan-kotlardan-otomobil-aldi-icimde-bir-hirs-vardi-7837295"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Erzurum'daki otobüs faciasında hayatını kaybedenler son yolculuklarına uğurlanıyor",
-      "link": "https://www.milliyet.com.tr/gundem/live-erzurumdaki-otobus-faciasinda-hayatini-kaybedenler-son-yolculuklarina-ugurlaniyor-7837175"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Galata Köprüsü'ndeki Gazze yürüyüşüne 670 bin kişilik katıldı",
-      "link": "https://www.milliyet.com.tr/gundem/galata-koprusundeki-gazze-yuruyusune-670-bin-kisilik-katildi-7837305"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "TÜGVA Başkanı Beşinci'den Gazze mesajı: Sizi asla yalnız bırakmayacağız",
-      "link": "https://www.milliyet.com.tr/gundem/tugva-baskani-besinciden-gazze-mesaji-sizi-asla-yalniz-birakmayacagiz-7837301"
     },
     {
       "paper": "Milliyet",
@@ -388,6 +388,84 @@
     {
       "paper": "Cumhuriyet",
       "group": "national",
+      "title": "Pencereden düşüp ölmüştü: Özge'nin ölümüne ilişkin soruşturmada yeni gelişme",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/pencereden-dusup-olmustu-ozge-nin-olumune-iliskin-sorusturmada-yeni-gelisme-2569787"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Yunanistan Başbakanı Miçotakis İstanbul'da: Fener Rum Patrikhanesi'ndeki ayine katıldı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/yunanistan-basbakani-micotakis-istanbul-da-fener-rum-patrikhanesi-ndeki-ayine-katildi-2569785"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Trump, Lee Zeldin’i ABD’nin BM Daimi Temsilcisi Vekili olarak görevlendirdi",
+      "link": "https://www.cumhuriyet.com.tr/dunya/trump-lee-zeldin-i-abd-nin-bm-daimi-temsilcisi-vekili-olarak-gorevlendirdi-2569786"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "1 Ocak itibarıyla başladı: Tavuk eti üreticilerinden Türkiye genelinde üretimi durdurma kararı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/1-ocak-itibariyla-basladi-tavuk-eti-ureticilerinden-turkiye-genelinde-uretimi-durdurma-karari-2569783"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Bugün AVM’ler açık mı? Ocak Cuma bugün yılbaşında AVM'ler saat kaçta açılacak?",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/bugun-avm-ler-acik-mi-ocak-cuma-bugun-yilbasinda-avm-ler-saat-kacta-acilacak-2569784"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Gazze’de yeni yılın ilk saatlerinde saldırı: 13 Filistinli hayatını kaybetti",
+      "link": "https://www.cumhuriyet.com.tr/dunya/gazze-de-yeni-yilin-ilk-saatlerinde-saldiri-13-filistinli-hayatini-kaybetti-2569782"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Afyonkarahisar’da çıkan yangında çiftlik evi kullanılamaz hale geldi",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/afyonkarahisar-da-cikan-yanginda-ciftlik-evi-kullanilamaz-hale-geldi-2569781"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Erzurum'daki otobüs kazasında hayatını kaybetmişti: Mardin'de toprağa verildi",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-kazasinda-hayatini-kaybetmisti-mardin-de-topraga-verildi-2569780"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "MHP, Bahçeli'nin doğum gününü kutladı",
+      "link": "https://www.cumhuriyet.com.tr/siyaset/mhp-bahceli-nin-dogum-gununu-kutladi-2569779"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Karaman'da kaçak içki ve uyuşturucu ele geçirildi: 13 tutuklama",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/karaman-da-kacak-icki-ve-uyusturucu-ele-gecirildi-13-tutuklama-2569778"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Trabzonspor duyurdu: Richarlison'un geliş saati belli oldu",
+      "link": "https://www.cumhuriyet.com.tr/spor/trabzonspor-duyurdu-richarlison-un-gelis-saati-belli-oldu-2569777"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Banka ve sigorta şirketlerinin adını kullanıyorlar: 'İade işleminiz onaylandı' mesajına dikkat!",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/banka-ve-sigorta-sirketlerinin-adini-kullaniyorlar-iade-isleminiz-onaylandi-mesajina-dikkat-2569776"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Yılın ilk trafik cezası yeni tarifeden kesildi: Alkollü sürücü 31 bin 957 lira ödeyecek",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/yilin-ilk-trafik-cezasi-yeni-tarifeden-kesildi-alkollu-surucu-31-bin-957-lira-odeyecek-2569775"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
       "title": "Grip vakalarında dikkat çeken artış: Vakalar zirveye ulaştı, hastanelerde yoğunluk arttı",
       "link": "https://www.cumhuriyet.com.tr/saglik/grip-vakalarinda-dikkat-ceken-artis-vakalar-zirveye-ulasti-hastanelerde-yogunluk-artti-2569774"
     },
@@ -416,82 +494,58 @@
       "link": "https://www.cumhuriyet.com.tr/turkiye/uzmanindan-izmir-icin-su-krizi-uyarisi-yer-alti-suyu-seviyeleri-dusmeye-devam-ediyor-2569770"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Muğla'da motosiklet kazası: 18 yaşındaki Batuhan kurtarılamadı",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/mugla-da-motosiklet-kazasi-18-yasindaki-batuhan-kurtarilamadi-2569769"
+      "title": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
+      "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Samsun'da 28 yaşındaki Sibel'in şüpheli ölümü: Kardeşinden dikkat çeken açıklamalar",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/samsun-da-28-yasindaki-sibel-in-supheli-olumu-kardesinden-dikkat-ceken-aciklamalar-2569768"
+      "title": "Adalet Bakanı Gürlek, Galata Köprüsü'ndeki Filistin'e destek yürüyüşüne katıldı",
+      "link": "https://www.trthaber.com/haber/gundem/adalet-bakani-gurlek-galata-koprusundeki-filistine-destek-yuruyusune-katildi-968750.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Fon vurgununun ardından TBMM'de SMS kararı: Milletvekillerine ait veriler imha edilecek",
-      "link": "https://www.cumhuriyet.com.tr/siyaset/fon-vurgununun-ardindan-tbmm-de-sms-karari-milletvekillerine-ait-veriler-imha-edilecek-2569767"
+      "title": "Kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
+      "link": "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek-968749.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Tutuklu gazeteci Murat Ağırel'den yeni yıl mesajı: 'Adil bir yıl olsun'",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/tutuklu-gazeteci-murat-agirel-den-yeni-yil-mesaji-adil-bir-yil-olsun-2569766"
+      "title": "Sahil Güvenlik 2026'da 9 bin 929 düzensiz göçmeni yakaladı",
+      "link": "https://www.trthaber.com/haber/turkiye/sahil-guvenlik-2026da-9-bin-929-duzensiz-gocmeni-yakaladi-968748.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Kazada kullanılamaz hale gelen araçtan burnu bile kanamadan çıktı",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/kazada-kullanilamaz-hale-gelen-aractan-burnu-bile-kanamadan-cikti-2569765"
+      "title": "Filistin'e Destek Platformu Başkanı Kabaktepe: Zaman İsrail'in aleyhine işlemektedir",
+      "link": "https://www.trthaber.com/haber/gundem/filistine-destek-platformu-baskani-kabaktepe-zaman-israilin-aleyhine-islemektedir-968747.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Kahramanmaraş'ta feci kaza... Otomobil duvara çarptı: 1 ölü, 1 yaralı",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/kahramanmaras-ta-feci-kaza-otomobil-duvara-carpti-1-olu-1-yarali-2569764"
+      "title": "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı",
+      "link": "https://www.trthaber.com/haber/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti-968746.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Konya'da yılbaşı denetimleri: 14 eğlence yeri mühürlendi",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/konya-da-yilbasi-denetimleri-14-eglence-yeri-muhurlendi-2569763"
+      "title": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Charlotte Hornets'ı mağlup etti: San Antonio Spurs'ten üst üste 7. galibiyet",
-      "link": "https://www.cumhuriyet.com.tr/spor/charlotte-hornets-i-maglup-etti-san-antonio-spurs-ten-ust-uste-7-galibiyet-2569762"
+      "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
+      "link": "https://www.trthaber.com/haber/turkiye/antalya-kis-doneminde-1650-futbol-takimina-ev-sahipligi-yapacak-968744.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Bilal Erdoğan, 'Filistin' mitinginde: 'Öfkemiz, kinimiz kaynadıkça kaynıyor'",
-      "link": "https://www.cumhuriyet.com.tr/siyaset/bilal-erdogan-filistin-mitinginde-ofkemiz-kinimiz-kaynadikca-kayniyor-2569761"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "TV yayın akışı 1 Ocak Cuma! Bugün hangi kanalda ne var?",
-      "link": "https://www.cumhuriyet.com.tr/tv-rehberi/tv-yayin-akisi-1-ocak-cuma-bugun-hangi-kanalda-ne-var-2569760"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Futbolda ara transfer dönemi resmen başladı",
-      "link": "https://www.cumhuriyet.com.tr/spor/futbolda-ara-transfer-donemi-resmen-basladi-2569758"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Edirne'de yoğun sis etkili oldu",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/edirne-de-yogun-sis-etkili-oldu-2569759"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Amasya'da feci kaza! Otomobil Yeşilırmak Nehri'ne uçtu",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/amasya-da-feci-kaza-otomobil-yesilirmak-nehri-ne-uctu-2569757"
+      "title": "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
+      "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-euroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-euroyu-asti-968743.html"
     },
     {
       "paper": "TRT Haber",
@@ -546,60 +600,6 @@
       "group": "national",
       "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
       "link": "https://www.trthaber.com/haber/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-bagimsizlik-atesini-sonduremeyeceksiniz-968733.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Soykırımcı İsrail'in yeni yılın ilk saatlerinde Gazze'ye düzenlediği saldırıda 9 Filistinli hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/guncel/soykirimci-israilin-yeni-yilin-ilk-saatlerinde-gazzeye-duzenledigi-saldirida-9-filistinli-hayatini-kaybetti-968732.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Kapadokya'da sıcak hava balonları Filistin için kefiye ile havalandı",
-      "link": "https://www.trthaber.com/haber/turkiye/kapadokyada-sicak-hava-balonlari-filistin-icin-kefiye-ile-havalandi-968731.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "AB dönem başkanlığı Litvanya'ya geçti",
-      "link": "https://www.trthaber.com/haber/dunya/ab-donem-baskanligi-litvanyaya-gecti-968730.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Katil İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 12 Filistinli hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-12-filistinli-hayatini-kaybetti-968729.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Türkiye Gazze'nin sesi oluyor: Yüz binlerce kişi Galata Köprüsü'nde",
-      "link": "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-yuz-binlerce-kisi-galata-koprusunde-968728.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "ABD'de farklı bir diyabet türü resmen tanındı",
-      "link": "https://www.trthaber.com/haber/dunya/abdde-farkli-bir-diyabet-turu-resmen-tanindi-968727.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Macron'dan veda konuşması: 10 yıllık görev süremi tarih yargılayacak",
-      "link": "https://www.trthaber.com/haber/dunya/macrondan-veda-konusmasi-10-yillik-gorev-suremi-tarih-yargilayacak-968726.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Trump'ın saldırı emrinden günler sonra Küba ordusu Havana'daki varlığını artırdı",
-      "link": "https://www.trthaber.com/haber/dunya/trumpin-saldiri-emrinden-gunler-sonra-kuba-ordusu-havanadaki-varligini-artirdi-968725.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Anthropic'in yeni yıl kararı: Bilgisayar korsanlarını durdurmak için gerekirse yapay zeka yavaşlatılacak",
-      "link": "https://www.trthaber.com/haber/dunya/anthropicin-yeni-yil-karari-bilgisayar-korsanlarini-durdurmak-icin-gerekirse-yapay-zeka-yavaslatilacak-968724.html"
     },
     {
       "paper": "NTV",
@@ -928,6 +928,12 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
+      "title": "Gaziantep'te dev AVM açılıyor - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnI1TExVSkcyU20zMmFjRnlJMW9DTzJUb2s0dEY5WVI1UWlmMk91aHZPWVdRWEg2T29jXzBHdVBlOEdvUVZGRkhGSm82ZEtmMGQtM3VOakhOekZreHdLZ2FhY2h0VmdZRDVWWlkwN0c5NUJMRDJUZmdfenVLcUVFTtIBhgFBVV95cUxPV0hCemZfbFhoQi1WdnBqVDItblY5clBEVEF4bEF4dS0wSkRWZnQ5ZnM0Tm4yWi04S2NDTjNpbFlSR3BxclltazhHWVJ1MnZuX3lSRzRSVkQ4bTJkd1J2SXRVM1VFUGxBMjJvOGh5SzdRNEtaTXBjUVkyM0Mxelhmd2hET1ljZw?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
       "title": "Gaziantep Büyükşehir'den yüzmede büyük başarı - Haber 7",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnB2a0VsT01vYWNyU0pQdlA1cTQyM2hycGhWUHlWUC05cmE0bVU0bHdXRGhyRkVQUGI3SXU4WVdvY3ptTlZfNmRzbks3WnA4bFMxOVcyYjRWUVVBX0NGWDlLNU9palU5Umd2UVg5OC11STlIN3FYS0lmc1prUnV0NklGdWZvOUhiYURlX3J1ck1ZcjQ5TUJ4elV5RDZ3WHVRQlp4dtIBpAFBVV95cUxNRnB2a0VsT01vYWNyU0pQdlA1cTQyM2hycGhWUHlWUC05cmE0bVU0bHdXRGhyRkVQUGI3SXU4WVdvY3ptTlZfNmRzbks3WnA4bFMxOVcyYjRWUVVBX0NGWDlLNU9palU5Umd2UVg5OC11STlIN3FYS0lmc1prUnV0NklGdWZvOUhiYURlX3J1ck1ZcjQ5TUJ4elV5RDZ3WHVRQlp4dg?oc=5"
     },
@@ -936,12 +942,6 @@
       "group": "local",
       "title": "Gaziantep FK'da yeni yılın ilk sürprizi geldi - Gaziantep Oluşum Gazetesi",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDYwNngxOHFtRjlMcmxMWUNKTjZNd0N1U1dDWFE5R2t1UnFQZ3poMmJRZ1FjTUlvMzNoZGU1U1FncXFIRE1NOGZ5Q0tqWVd4RnZaOGkwa1dXb2c0UHc2Zk1MWjJoSE1EbjBlMXlXcm5sUTJOV3N2Q0VIYkMyZ1JURjREWnQwQmpRM0RqdXE2U3hFUzJMYUHSAZsBQVVfeXFMTWtiaEFScmVycXVmWUdiTGhBQ2EzdV9ZY1JkRTN2MFRwRGR4VGlxc1ZQVTNHOWlMa0VlOFNLOUx3NVRrWThnV1Eyc2QxWElIaVZpSUNqX280bnlzZE1CRkFYTWxwQXRWcF8xcnNMbjlHVkU4LVI5T213dG1sd1hLT0pIM2Y4T21MYW5fWEdTMW9mQUxwN3ItTGMwa0k?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Gaziantep FK'nın yıldızı Gazianteplileri kızdırdı - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbUliZlNKV3IzZ3N0YzIxdkV4NDk1TVo0dW9iWHpfZmJoTmhPMjBHdURyVzFoMWJCZVJTdk5KV09xaDA5eGhPS0N0QWVmSnFZcjlFdWNYSlBUQzF4YmVTNXV2N19UbllYcFRpelY5X05XY3lfNHl0R1MtUHlZTFkxaHkzRzRWOG0zeGxGN05WTkNueW5XUWNzWGJvZ9IBoAFBVV95cUxPZUZBTldtZnJyZ3NWTHI5RS1FUlg2bG9xNW9BLVpMZVpUVkdpVzVORUo0SzM3eFBsWjVfd2U2R29XODFYXzU3aG9zdmUtNXdITWlIZHFac2lqaVpRQnlBMS14a2pMcC1ad0xhdnQtT1hUM3Q4SUNlLTFBZUp2TERGNE5ZMnhNOVdXR3RUZ0ZaN1JwRTlOanFJWURVd0t5YUp1?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -964,20 +964,32 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep Haberleri - Gaziantep’te marketlerde yılbaşı denetimleri - Yerel Haberler - Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEZhVHR0emtYTnM4aDEwODB4NFNfWm9TSW8xV2pUTjNVRkpEeW4zYURYZnhvbk8yUF9XV1ZvYnhhRUE5SjkxeFk5bklmT2UydW8tU0RZUTBxQk42VVRXM3V1a2FRZmNKRzV5anB4SUlTWnEycHpTN1gxNWR5THQxN2R5a2o2Z0pjNV9wc2lLbFFJTk5USjBkc0tsUTJqRTVmWlFzUlFCN0k?oc=5"
+      "title": "Son Dakika Gaziantep'te işçiler ŞOK yaşadı - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0dBR0tleXl4eUVWb1hFTjFNUkhDbDNpV1dzSUY5czlhVTRUcEI5V3VNNU45LUtDRzc4Ukd3dEV4LVZROGUwWlRaYUxBLUdheUs2Y19tSEZYOEVGN1FibE44Q25uYXBNbG5KYXN3LXlEMXBrekNXVFVCOEw2WWxIcGFGUnZKTFV1WkpsLW5ReEdRd9IBlwFBVV95cUxQaHhhRU9aT2JlclZuSHd0RHZ6SmNHYW1NZ1lEQkJZZFNrYUZFYjREbHUtd29EMXJabjZNbDZla1dnT1RWOTUtQkN1WG1TeXZyZEZrbl9VMEFGM1R3OHJab2FQNEMzWnk4cFV0QUpEQXJ2NzJkMVFpTlJuOGRtRW1ubENMaWFOT1ZPV1dvZmFBQXlBQXZSYnE0?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te dev AVM açılıyor - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnI1TExVSkcyU20zMmFjRnlJMW9DTzJUb2s0dEY5WVI1UWlmMk91aHZPWVdRWEg2T29jXzBHdVBlOEdvUVZGRkhGSm82ZEtmMGQtM3VOakhOekZreHdLZ2FhY2h0VmdZRDVWWlkwN0c5NUJMRDJUZmdfenVLcUVFTtIBhgFBVV95cUxPV0hCemZfbFhoQi1WdnBqVDItblY5clBEVEF4bEF4dS0wSkRWZnQ5ZnM0Tm4yWi04S2NDTjNpbFlSR3BxclltazhHWVJ1MnZuX3lSRzRSVkQ4bTJkd1J2SXRVM1VFUGxBMjJvOGh5SzdRNEtaTXBjUVkyM0Mxelhmd2hET1ljZw?oc=5"
+      "title": "Gaziantep Büyükşehir Belediyesi, 2026 yılında ulusal ve uluslararası alanda ödüllerle taçlandırıldı - Habertürk",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdHllUmxuRm1xb1ZpTXBmSGN1anotb2VWV09VVnktUXA4LTNLbjlCSHNOb2c0RlpxRjJlbUR1S0NVU0lrQ2dXa05sZWxnNnhtQ0FGUVdyaERDYTZsTzZtZFltM1VRY0NNVHBieWNPWWMxaEVWS1BObFIycVh5TGpRR2dCNzRIaDFQT3o2NHlpc2Fkc1hXMDBTVnRlYzZCa3FlUnExRGs3WWgyQVlBOGk1VEdrSjZuQUVJbXNmNTFqT1RKbks2ZW91MmdFNnBkOWo4TDkyRFlrX0JWbkN5eXN3ZjhqZUdBdw?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
       "title": "Gaziantep’te yılbaşı için 13 bin personel görev yapıyor - DHA | Demirören Haber Ajansı",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzJoRzJPT282TUFLbEVrLW5nUFp5dzI2X1BnWWpZNEV5NmNpWHRFSnZFZXo1SWVsQkN0bkhGek13Q3lzLV9mdWZyN2h0bkdvZmVyUHpSenY4aGpjSHlOaTlSVFhGZllObE5KWEs5SGNxeEQ2R1kzRzFyZzVFUk55ZnlBNHhhYnpPR0M1cDFGN3lId21aNmluWjJ2b2pnUWJtNVZXVA?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
+      "title": "Gaziantep’te marketlerde yılbaşı denetimleri - CNN Türk",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmtIVk9nX0NhbEJ6dkhzZmpfMkdENzNMSTFvTGh5Z0xxYnFlaUZhZ0FJS2F0LTd4NERmWVdVOUJRRVNPeTlnc2VIU05QemZ1VHFEWXpUOE12NGIyM1puUG80UHFaR1FKMmtETW9WYjlJcjRfMk56a2pXTlRLNTlRRnBuZGg0T2FCQ0ZCVy1oaXc3RjRpdWpQYXljd3duMnV1VEE?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
+      "title": "Gaziantep Büyükşehir'den 2026'da engelli ve yaşlı bireylere kapsamlı destek - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9wa3dtcWpSZUNqeFhuRkk1U1pGM0FvOUo0NU1HdW5oeWZrazdva2VrZWp4RElDV1JvVUhNNlc5c1N1TXV5b2NFUzhmZmFOWmYxWUEyaFFKV3dHSVB5SFRmUDVYZ3Nmakt1S2RTbkk3ZlFwRFNmYzRPZ2wtMjFhS0lfU2FmUXkzWXZTdnhPci1JcGdhUXoyeDdsajVlUHdWUFluUG9hNG5vc2h5VkduVl81V2xVdG540gHAAUFVX3lxTE5DbEpVQWFPOHJmSWpBeDlGWWpYSFMtdnR1RWJEQVRYOXNNSlNRUWRJeElfRkl3aV9kbWgxbmRqVFFkWWs2RU84cDZxNTQ4UUVPalItLUNwSURXNk85eTNrZlMtcnctWUpBWnZvLU82UHlScjFsQjdJcDJwZlNFVDJwYV9LUXctLVVpOWpDU0Q1SUxWVDBMNHMtOHdmOGF6LVBWZFliNEJ4OC02TF9LMUo5X1k2S01IVmkxeW1GeFNoOA?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1001,7 +1013,7 @@
       "paper": "Gaziantep gündemi",
       "group": "local",
       "title": "Gaziantep Şahinbey'de Geri Dönüşüm Ürünleriyle Kadın Girişimci Araba Aldı - Mersin Haber",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdG1qR1pxdVdTVjAyWUR4bDVnVDlYNlZ0TzRIbC1Wbk8zdE8wckJrMGdkREdKWk1CVUgwWTByVEI5THNJQ2ZMdDFKaTZJZnlIVU1rTFpaMmdzX01lWVVhSURwdWtQRVFITjd3eUdfYzRabXBWYk92WldHWFo4dmo1ZDVTMkx2MG9yLUp6MWJMcEhMeHFaS2J5M2NTci1lZWFhLVJiY01uMWdReU1BY3JwUXBIMNIBV0FVX3lxTFBFSVlNY0RlV29vUDk5eXFWY1NEMGlOMTNMOUNDYzYzN1VOeHlDcXdMYURrR1lWVU5qdEJ1VXc5dU41NXhySkg5S1V6OUNNTUJCQzA3NjhZMA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkNXVDNuRnJ2dlpuY2ZWUGhVZE1yRFg3SzhZU25uSk5kZzUxUGhiN1g1THhUcWpHa3M1ekplTjFqaDF3alhCeThZYmhFYW95TWFKNjhONUFNS1JiRG04Q2pGRnU1V1BpeG1sNU1jRFhCdURyN3RGZzJTeVpMVE10dDNraUlzS3VqdXpnNmRUVUhjTEVpRWNlXzBUbURUU0FrSDJMatIBV0FVX3lxTFBFSVlNY0RlV29vUDk5eXFWY1NEMGlOMTNMOUNDYzYzN1VOeHlDcXdMYURrR1lWVU5qdEJ1VXc5dU41NXhySkg5S1V6OUNNTUJCQzA3NjhZMA?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1018,20 +1030,8 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te yeni yıl davul zurna ile karşılandı - Habertürk",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXFKdndORnF3cUdXNWNwOXBRQ0gxOUVHdzlMT3hUZTdDc1hEVmxmc21xMkxZdmNxUFpWdkY4VzRJTi11aUtsSXpWZC1qb1d2VUFDTlBvMmdQOGtuM3dPVXU0Ql84WU1xbV9FQnpjTVBoUXAzVU1EX1pyb1I0T0Y5WkRmSDJ4MkktSUt2eUV6SjNaY0c3bVFELUMtTXBmY1F0ang1MkwycC1tSS1NZGtTbkoySTI?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Mehmet Kaya'dan yeni yıl mesajı - Habertürk",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVdnVXlfS2lMZ3NWNTB0ZXhoT0QwOWxWMUE2Wk5fbkc4NEk4SjNpZHBlQ05NVHl0ZzU5YzdFb0hvS2VYNjlJUTdJbkdBTW1LUEdiRmF1UFhmVjB6VzllbXpnVl9nak1QeXBEOWtUeHJZUkdfaFFiWEJLdldZdzNXalNxYlBiNzFJdFFfOGdxYVpmQnlCQUp5YWVxN0UwQQ?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Gaziantep ve Kahramanmaraş'ta yaklaşık 2 milyon fidan toprakla buluşturuldu - Habertürk",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUtOTmx2N3ZRSmZBeHlMOFQ0U0puTFFBeEphN2NJNXRibkp1b21sbURHNWowMUtjblZmNEtXd2I3WXk4Z19LTVd2Z3RucElXcTRhNllvZzh3ejRDaHc2MXVHQ2stX1A5RTRYQkdzMF9CT1BYSWdFaFlhSHI2eTB5UW5sSXhmcUN2SWhzdFh1bXdhUDViaHF6aG82WlNwdkhsdUctWUJkc1BCa3J3Q2xIbFB6NjZNd3JITDIwdlN3c0I1TTlQbjJ5UG1wVGVfYktFWTZ6QXRNQVZ2M2YyaXc?oc=5"
+      "title": "Gaziantep'te büyük azim! Üç çocuk annesi kadın geri dönüşümden kazandığı parayla önce ehliyet, sonra araba aldı! - Yeni Akit Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWGh2UEswUGpJNGJDb0ZkcGNuZU53T3M5Vmp5bmpHU2lvY2xwaDZnUG5CYlhzUExsbUxIamZZYkIweXVkYjc0bjUxNE9HamJqOHdCQVZOaVV4RVpVWjFWNTE5dHV2VWZ3WXFhdDZoNExnTHV2V3EtTG5WaVNnVy1aMzJMVXNZUENMd1lTTUd3SjlzY3YwUnVkc2tUYmttOWU4cDVid3FEa2ZFemtfN0RCa1FuTXRvQ3RoeFgyelozd3dvTXc3Q1MtUU41RGZ0b1NUQmVsb0tzUWgza3AybkZYdE10M0pkSUFuVkJZ0gHnAUFVX3lxTE9ET0ZobktyWnhtOE1KWjN1RGpCaTQ4dGg2ZlAtUmg1cjZyb09XNDRVY1VHYllOeFFDLU9Nd0VVMzk3eXBuU2YxRHpaTkVORnlZVHlheFV4NnJabkRIdUdlUmZwS2YweTdvOFZ4Y1lSbVpVS3NrUEF4SUNvbm92R3h3MjZHbEpCdUJJU2JJWS1saFVmN1BJbGFKZy1zdDZXbFQ4dlZ2NzVCWmpZNEJkR01rS1ZLNl9EdHYzRVBYcElRck5nLUY5dDlTTnlFV2FnVE5SOFZWdDBmanJSYkxqaHFubmtISFhCYw?oc=5"
     },
     {
       "paper": "Araban gündemi",

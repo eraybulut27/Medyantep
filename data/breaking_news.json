@@ -5,14 +5,14 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T06:26:00+00:00",
     "timestamp": 1798784760.0,
-    "importance_score": 171
+    "importance_score": 170
   },
   {
     "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
     "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-01-ocak-2027-1758192",
     "source": "NTV Son Dakika",
-    "date": "2027-01-01T08:00:00+00:00",
-    "timestamp": 1798790400.0,
+    "date": "2027-01-01T09:00:01+00:00",
+    "timestamp": 1798794001.0,
     "importance_score": 169
   },
   {
@@ -21,7 +21,7 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T07:59:11+00:00",
     "timestamp": 1798790351.0,
-    "importance_score": 165
+    "importance_score": 163
   },
   {
     "title": "Son dakika deprem 1 Ocak 2027: Az önce deprem mi oldu, nerede? AFAD ve Kandilli Rasathanesi son depremler listesi - Hürriyet",
@@ -29,7 +29,7 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T06:31:59+00:00",
     "timestamp": 1798785119.0,
-    "importance_score": 162
+    "importance_score": 160
   },
   {
     "title": "Son dakika depremler! Deprem mi oldu? 1 Ocak 2027 nerede, ne zaman deprem oldu? - Cumhuriyet",
@@ -37,7 +37,7 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T05:59:00+00:00",
     "timestamp": 1798783140.0,
-    "importance_score": 161
+    "importance_score": 159
   },
   {
     "title": "SON DAKİKA DEPREM: Az önce deprem mi oldu, nerede, kaç büyüklüğünde? 1 Ocak 2027 AFAD ve Kandilli son depremler listesi - İstanbul Ticaret Gazetesi",
@@ -45,23 +45,7 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2026-12-31T23:37:32+00:00",
     "timestamp": 1798760252.0,
-    "importance_score": 148
-  },
-  {
-    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
-    "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-31-aralik-2026-1758048",
-    "source": "NTV Son Dakika",
-    "date": "2026-12-31T20:30:00+00:00",
-    "timestamp": 1798749000.0,
     "importance_score": 146
-  },
-  {
-    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
-    "link": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-31-aralik-2026-1758188",
-    "source": "NTV Son Dakika",
-    "date": "2026-12-31T20:10:00+00:00",
-    "timestamp": 1798747800.0,
-    "importance_score": 145
   },
   {
     "title": "Türkiye'de yeni salgın mı var, son durum nedir? Covid 19 (Coronavirüs) yeniden mi başladı, geri mi geldi? Sağlık Bakanlığı'ndan açıklama! - Hürriyet",
@@ -72,20 +56,44 @@
     "importance_score": 145
   },
   {
+    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
+    "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-31-aralik-2026-1758048",
+    "source": "NTV Son Dakika",
+    "date": "2026-12-31T20:30:00+00:00",
+    "timestamp": 1798749000.0,
+    "importance_score": 144
+  },
+  {
+    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+    "link": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-31-aralik-2026-1758188",
+    "source": "NTV Son Dakika",
+    "date": "2026-12-31T20:10:00+00:00",
+    "timestamp": 1798747800.0,
+    "importance_score": 143
+  },
+  {
+    "title": "Türkiye genelinde kanatlı eti üretimi 1 Ocak'ta üreticiler tarafından durduruluyor - Son Dakika",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWHpQUndFTkxjZ2Ryb25IYzBFazBfdmdrN2x6ZHRRT2VNRklqT3BaUUY3Tkp0Zm5PQUJHQVFTSXBockt6Wl9HZlpOZkFrSkppZWJSejgxWlFrTXJtWE1UbTBpSjZVVUcwSFpqeHhGWmk4SDFqZXZDSlhpSHdPWUMtTTZDOWJ5bzZjV0dkLW1CVkFhYkNwS0VsSmlUblfSAZgBQVVfeXFMTmNGMzJMaUt6WGk1Y3NaWklVaWFENnpsak5taW00U2wzSHF3OVduWGRrTFpEdWxLWGQxTHRyaTN3Tk93Rm1sSHJ0ek9ZMTNXdUlkcFA3OGl5TmRGUG1yMnlhaktwWElfTU1USkZjUDRGMVV5U3VQZXhRdXdyQVdUS0Yya2tOMDVURWZJTW5iTmNMaVdwTS1TMDI?oc=5",
+    "source": "Google Haberler - Son Dakika Türkiye",
+    "date": "2027-01-01T08:58:49+00:00",
+    "timestamp": 1798793929.0,
+    "importance_score": 140
+  },
+  {
+    "title": "Ukrayna Parlamentosu Başkanvekili, Türkiye ile ekonomik işbirliğinde büyük adımlar attıklarını söyledi: - Son Dakika",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVJsUEV5WVdLTnBTaWFjYk5YTWtCR2ZpNzhOb2J4ZFlYX0RlR0Y4cWdGbUxXdU80SVVHT25TUGpMalRpQmlPdjJmSl96bEdVUF9nQmttQjJUMGYtaXRXNEV6eGRQalNnXzM1bkxOZVZ3TmV2LTVEbnBWUkh0TUxQbHFlM2pNNFphUUdYTXVBREtjZjdGQXM0MkZ30gGWAUFVX3lxTFBUVWRha3JyRmlYaUNCVWNNWnF1RGM4a3RLNVctd3dmQ2l4MGVUZE1HdGlYeFNla0l3aGUzeW5saEtEdy0yY0xNNXlROWxzb1JBUGlWN3ZLWkgzUFVOXzVBUTdOOEs0TEpBTUQ4bk1ocGx0WW9LQl9PdEtJTlVfTUxTYjZTajZtME8ySDl6RXk1c1VUMnlmUQ?oc=5",
+    "source": "Google Haberler - Son Dakika Türkiye",
+    "date": "2027-01-01T08:09:03+00:00",
+    "timestamp": 1798790943.0,
+    "importance_score": 138
+  },
+  {
     "title": "Son dakika | Akdeniz durulmuyor: Yılın son gecesinde peş peşe depremler! AFAD açıkladı - Halk TV",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDlIVm5TWHFfNlprc3lRaFVDSHRLbWJQcG0yRGlfWW5ndnRxZE9NQmQxaUNCSEhmSDNESjFvRkkxY0hHc2xmYXppTFJZTGJJQi1XdkprT2ZwWDNfNDJhRWp5RVoyT2puU1J6TXlWTjFObFVCTXR5VWJiUVJvVl9leHVqbHhaZUFpVzU5WUJzbzBpT3lIcFVUM1R5akVvVk5TTDBfUlJIWkYtNXg4Zk5BNEV0TkY3VnVwb1VzR1ZB?oc=5",
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2026-12-31T19:51:00+00:00",
     "timestamp": 1798746660.0,
-    "importance_score": 140
-  },
-  {
-    "title": "Türkiye Gazze için tek yürek! Vatandaşlar Galata Köprüsü'nde toplandı - Son Dakika",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVQ1dER6QWNHMU5OVi1URFNFRlRrNmNkVzJmN3JJUnhqQTR3N1ZETmc0QkcydXpNdWR0TUd1M3VNbnRhZkVTU3VHcEc5NzY1VWFzU3B4andfbmM4OHoyU3psVWozRDZMOTM0YU9TNVBTYlVCdy04TG9YWkJFOHJueGlaMUR6T1N1Y0t3OWFzei1ZemU2UlkwcnhTY9IBmAFBVV95cUxOcjNaZTdta3pHTGd6ZWRKSFNnQ0QxSU1IMUlrMmlGYU9SQ2lJenZvR1lnUXFZSGFQLS1lUUgzYkpxMkpqelZMSk1rWW1Hb3p5dDZtUjBFUDcwUF9YS3E3aUdlUENkaFNpOGQ3VUF0MWZmcWVQZi1hM1JLZEZaY0lpQTBISVd2dVAwbWYyVVNmbXdaMEkzVlg5RA?oc=5",
-    "source": "Google Haberler - Son Dakika Türkiye",
-    "date": "2027-01-01T05:38:00+00:00",
-    "timestamp": 1798781880.0,
-    "importance_score": 135
+    "importance_score": 138
   },
   {
     "title": "Son dakika depremler! Deprem mi oldu? 31 Aralık 2026 nerede, ne zaman deprem oldu? - Cumhuriyet",
@@ -112,12 +120,28 @@
     "importance_score": 135
   },
   {
+    "title": "Türkiye Gazze için tek yürek! Vatandaşlar Galata Köprüsü'nde toplandı - Son Dakika",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVQ1dER6QWNHMU5OVi1URFNFRlRrNmNkVzJmN3JJUnhqQTR3N1ZETmc0QkcydXpNdWR0TUd1M3VNbnRhZkVTU3VHcEc5NzY1VWFzU3B4andfbmM4OHoyU3psVWozRDZMOTM0YU9TNVBTYlVCdy04TG9YWkJFOHJueGlaMUR6T1N1Y0t3OWFzei1ZemU2UlkwcnhTY9IBmAFBVV95cUxOcjNaZTdta3pHTGd6ZWRKSFNnQ0QxSU1IMUlrMmlGYU9SQ2lJenZvR1lnUXFZSGFQLS1lUUgzYkpxMkpqelZMSk1rWW1Hb3p5dDZtUjBFUDcwUF9YS3E3aUdlUENkaFNpOGQ3VUF0MWZmcWVQZi1hM1JLZEZaY0lpQTBISVd2dVAwbWYyVVNmbXdaMEkzVlg5RA?oc=5",
+    "source": "Google Haberler - Son Dakika Türkiye",
+    "date": "2027-01-01T05:38:00+00:00",
+    "timestamp": 1798781880.0,
+    "importance_score": 133
+  },
+  {
     "title": "Türkiye Gazze için tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor - Son Dakika",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWEVlMEswWkxybG0xY29kbWNWcmZ3Sk0xTXZwV29zTlB4V3lDdlBSYkppUWx6RHhFSHpYMHFrdFd0VTU4d1M5eVFxWldUbVZocF9mV0t4Wi1veW0zdFFWV1VZdXdydnE0VWV6MWQwb3NMaFowLWh0VC1sYURHYml6RzNkcURUR0F5VHBvdmF5MXpUaGdPWVB5WUNtY9IBmAFBVV95cUxOeDJMYVNxd1pFTnR0bkZ1U2NYX3VqaVM5SnhfWkdtNkh6bG4ycU1QRkNiZG9OUzh3NGY4Zks3bW1xS3RFY05ELVRRaFZHRE5qZ2ljYjk1a0pYeFFJQkpxaFRmdzMyMnVIdmtDemg0NTZmbHVQMEY4YlphckpxMy1fUUpuTWE1TkNXd013dmFGWE5NdjJyNEs4cA?oc=5",
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T04:36:18+00:00",
     "timestamp": 1798778178.0,
-    "importance_score": 133
+    "importance_score": 131
+  },
+  {
+    "title": "1 Ocak 2027 Cuma gününün son dakika önemli gelişmeleri! (CNN TÜRK 11.30 bülteni) - CNN Türk",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT0lMUWZ5Y2FNZkNLemRRbkV1NzNlM1ZfNkQwTE42ekNFR1owTHpmRnI0VjJfSUN0T2c0blJTZnpZWk01aW96TzYxeEdfZ3JQM1loQmNfZFRoOE9PUG9oSFFxU18wcGtSMmoyNFg2MUhPQ2JSRTRJYWlpSEp3OWhfOWd0TTVEbjc5dnNzemtHMXZfT1NTclFEaUMwSUMyQ2RFanVOOE8wdWRCR2NoWUxYRElmQlpaYXpk?oc=5",
+    "source": "Google Haberler - Son Dakika Türkiye",
+    "date": "2027-01-01T08:24:21+00:00",
+    "timestamp": 1798791861.0,
+    "importance_score": 129
   },
   {
     "title": "Filistin için Galata Köprüsü'nde yürüyüş yapılacak - Son Dakika Flaş Haberler - Habertürk",
@@ -125,14 +149,14 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T07:58:32+00:00",
     "timestamp": 1798790312.0,
-    "importance_score": 130
+    "importance_score": 128
   },
   {
-    "title": "EMEKLİ MAAŞ ZAMMI SON DAKİKA: 2027 Emekli maaşı ne kadar olacak? En düşük emekli maaşı ne kadar olacak, yüzde kaç zam gelir? Emekli zammı son durum - Uzmanpara",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb1didW9WeHZHOWF4dVpQUllNSFdIQ0paVmpWb2d1Y3lnRXZiNDB0eFo0VE9reHUwSGgwaF9NN01PZUcwNG1BdlJYZUdYMXhjVkkxMUtvWnZrVlJBZ1hacHA3cHhfRU5RTWl3OWMwMFMtWDgwRVNPcEEyek1BT2ltWXpCRUlCQ1pBUFNWdXdaM2RIdUtZWHBCT2pOQktxdW9CNFpPM3RUYjUzQnFEUF93aXJMd0JMNTZ1Z1U2XzJ0ZXU3b185M1NjdHlGZ2NZcXFQRVdUQXU5aDlhODlZekx6N0Y0bXNzcTVnb1pEeFcyYnR0TGdyYm50NEV4aXZoeloxOVRZakh2V2VGZUU?oc=5",
+    "title": "Son dakika: S-400'ler hangi ülkeye gönderildi? MSB'den kritik açıklama geldi... - Haber 7",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGxQVXp6anRSdXV0WVkyZmpKcXJmNHMxNjZQUkhmcVpBbmFXRk8xa3VQdDRRN242YUZMZktKWnhDUGVvVGE0UTI4bFJ2QV9NQkt2N0VDMVBqSTZNWmFoYnEzN3ZZLVYyMmF6QUJwUE1PYlhRLU5aWEZkQjl2Zi02V2lGbzRMOE9PZHdNVFRmem0yZDVWemdxTDNseDBmd0Z1Z0xabEo1Y0xqY1hXZEVFMzdGaUJoekXSAb8BQVVfeXFMTnphaExiRlJxM0JaTHF6akVvU3RLcmdFQnVSalRDbUtBVnhsX09MdVFyT3E0cXZYT09ybzNfWWdJR1NVN0dydmNBa0VheFZ4ekdEYVhaXzBQbVlyR2Vad3I2ZlpOMWNPQXJ1eDB0OGxuTmltZ2w1WmZWcjJMUGo2bFc1eHpSbF93ZnVDRmg2V3ppU1dLd1ZZUV8xVEJBb1JTdUtOelZ6RHRfY2ZBanl5bkZoRFNKb0t4VlZSOFBFOUU?oc=5",
     "source": "Google Haberler - Son Dakika Türkiye",
-    "date": "2026-12-31T22:07:50+00:00",
-    "timestamp": 1798754870.0,
+    "date": "2026-12-31T14:28:00+00:00",
+    "timestamp": 1798727280.0,
     "importance_score": 110
   },
   {
@@ -160,14 +184,6 @@
     "importance_score": 110
   },
   {
-    "title": "Son dakika: S-400'ler hangi ülkeye gönderildi? MSB'den kritik açıklama geldi... - Haber 7",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGxQVXp6anRSdXV0WVkyZmpKcXJmNHMxNjZQUkhmcVpBbmFXRk8xa3VQdDRRN242YUZMZktKWnhDUGVvVGE0UTI4bFJ2QV9NQkt2N0VDMVBqSTZNWmFoYnEzN3ZZLVYyMmF6QUJwUE1PYlhRLU5aWEZkQjl2Zi02V2lGbzRMOE9PZHdNVFRmem0yZDVWemdxTDNseDBmd0Z1Z0xabEo1Y0xqY1hXZEVFMzdGaUJoekXSAb8BQVVfeXFMTnphaExiRlJxM0JaTHF6akVvU3RLcmdFQnVSalRDbUtBVnhsX09MdVFyT3E0cXZYT09ybzNfWWdJR1NVN0dydmNBa0VheFZ4ekdEYVhaXzBQbVlyR2Vad3I2ZlpOMWNPQXJ1eDB0OGxuTmltZ2w1WmZWcjJMUGo2bFc1eHpSbF93ZnVDRmg2V3ppU1dLd1ZZUV8xVEJBb1JTdUtOelZ6RHRfY2ZBanl5bkZoRFNKb0t4VlZSOFBFOUU?oc=5",
-    "source": "Google Haberler - Son Dakika Türkiye",
-    "date": "2026-12-31T08:59:00+00:00",
-    "timestamp": 1798707540.0,
-    "importance_score": 110
-  },
-  {
     "title": "ABD'den son dakika Türkiye duyurusu! S-400 kararı sonrası açıklama geldi! F-35 mesajı - Haber 7",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0hsSzQ2VFg3RFFKaHNtaEdvbHMybk5QV1RNSkN5N2xDVGhrWW56RXFPWERNUE1pRzRFS01Kb1k1Mnd0dmU5M0xqVGZ0QkVOM1lNNWk5VWVvUmE3QmFVWHBJN0QzQ1lYQ1pGWF81Y2k4aVh6Sm80MmVSVGc1MnBnMUdjS0FFTDNlUy1KNGtVWno4ZTI1czl2WWFxdlYxV0FyR1NZWVdmN3BpdGY0QnpERjRKZmVtTmlJVG5VQTA4cFM2TGvSAcsBQVVfeXFMT29zam9CdVJfLVpZX2NEYzFtS1FETGFQb0ltcUZYRDJDbG9iZG8zTWx4ay1aUXJzVmMyZnQ5MjJCejc4M3lKWE9rdngyb0hnQUpFZS0yVTNuMkYxS0puZzJkYnF1cHpHRW53aHd0Y2lfZm03cFRlUXNCdWtkTlRMMmtNNDNTTW5nWk5uNDZaNXd5WTlKb2tsTDRrazBJZTE4cG1MaWU5RkVxV0VJbFpMZ08wamxEeUU2emVCbVVSREFUd0x3SHMwb3pJbVU?oc=5",
     "source": "Google Haberler - Son Dakika Türkiye",
@@ -184,20 +200,20 @@
     "importance_score": 110
   },
   {
+    "title": "EMEKLİ MAAŞ ZAMMI SON DAKİKA: 2027 Emekli maaşı ne kadar olacak? En düşük emekli maaşı ne kadar olacak, yüzde kaç zam gelir? Emekli zammı son durum - Uzmanpara",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb1didW9WeHZHOWF4dVpQUllNSFdIQ0paVmpWb2d1Y3lnRXZiNDB0eFo0VE9reHUwSGgwaF9NN01PZUcwNG1BdlJYZUdYMXhjVkkxMUtvWnZrVlJBZ1hacHA3cHhfRU5RTWl3OWMwMFMtWDgwRVNPcEEyek1BT2ltWXpCRUlCQ1pBUFNWdXdaM2RIdUtZWHBCT2pOQktxdW9CNFpPM3RUYjUzQnFEUF93aXJMd0JMNTZ1Z1U2XzJ0ZXU3b185M1NjdHlGZ2NZcXFQRVdUQXU5aDlhODlZekx6N0Y0bXNzcTVnb1pEeFcyYnR0TGdyYm50NEV4aXZoeloxOVRZakh2V2VGZUU?oc=5",
+    "source": "Google Haberler - Son Dakika Türkiye",
+    "date": "2026-12-31T22:07:50+00:00",
+    "timestamp": 1798754870.0,
+    "importance_score": 108
+  },
+  {
     "title": "\"COP31'de ülke sanayii için yeni kazanımların önünü açtık\" - Son Dakika Haberleri - TRT Haber",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTll1dm9PUmZXcGhqWk9wZUtva3N4WnF6TVdKS1lqZERHYUpxNC1DMlZOVkNKRTJUTnFyRXdMZXE2elJPeER2QlozZzgxTUZqTEZUQ0FQWHJtdDBfZ3dBTGwzZXZWVDVILUpnTGdIS1NmZVJjanRIMjZkbFNhZXdCZ3lDYWZaTGtYUmZ4YzVlTWNqUTZiajZiaGVqVk55MXRjUWQ2NURkSkJyRU1kU0JXNFpEVU4wdHNwZVE?oc=5",
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2026-12-31T20:48:00+00:00",
     "timestamp": 1798750080.0,
-    "importance_score": 107
-  },
-  {
-    "title": "Çin 2027'ye böyle girdi! Biraz daha zıplasalar dünya yan yatacak - Son Dakika",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRzdnNm1TTkdUbGxlWGhvck9yR0JKOTBDSzVjeXl2SndkazJEX0hLT2JsY25nTkN3b05MMi12dkVkbGFvN2pqWHhFWG1zdWdiZXFNc0gyWjNhakdqR0FkdWM1dFpaSVNETXluaTFQRmtGYzBBZ0hWNUpDWGFEOTl3enVkVUdubHZGekhXcDZBVXpPdmF2cmhtNkZiSzFJWDjSAZwBQVVfeXFMTUZhWFk1dXdEM0E0UkxVNVhDamVaOTZ0cS1BZ0ltS3drZl90akM4N2REcUVpWklyWHlnelhsSmJFYXpZdmlwMURrWlpEVkNPSXNjSHRqOUdIdWdLVmllZG1VdUlhSE9VVkVZRGR2X3pMYjl5U0swVVFjcVplWG9fOHBYU01ZelM5NXRVY1VQbDF4SjFEcDFRdVVuRWtf?oc=5",
-    "source": "Google Haberler - Son Dakika Türkiye",
-    "date": "2026-12-31T20:10:13+00:00",
-    "timestamp": 1798747813.0,
-    "importance_score": 106
+    "importance_score": 105
   },
   {
     "title": "Son dakika... Gabar'da yeni rekor! Bakan Bayraktar: Günlük petrol üretimi 86 bin 600 varile çıktı - Milliyet",
@@ -205,14 +221,6 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2026-12-31T16:40:00+00:00",
     "timestamp": 1798735200.0,
-    "importance_score": 100
-  },
-  {
-    "title": "Son dakika... Milli Muharip Uçak KAAN'dan bir başarı daha! P1 prototipi ikinci uçuşunu tamamladı - Milliyet",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbHpMcGdkbzNwM0xKb0VGTGNha0tiTDhKWHRkN0VzbTBWQURoNi1oYlY2UzktQkZsVlg4cDdUQ01mUWd6a3IxWTRiWkEtb3VrMGZHMzJKOXhWbGVhOXllSlpEY1ZweHhZd3hTZG4xTnNFbFJScDhyb3ZqRWZWU2h1M0l4emlRUVZNSU1kRDNVQm83NW1iUjJudFpGOThrSEhwS1A0cUJ2LTQya1l2Y1o4ODMyUklLNEhVbFg3bkJObnA5M2RCWnFkQjFQa0p4aDA?oc=5",
-    "source": "Google Haberler - Son Dakika Türkiye",
-    "date": "2026-12-31T13:39:00+00:00",
-    "timestamp": 1798724340.0,
     "importance_score": 100
   },
   {
@@ -240,12 +248,28 @@
     "importance_score": 100
   },
   {
-    "title": "2027'de Orta Doğu: Bir yıllık savaştan barış sınavına",
-    "link": "https://www.aa.com.tr/tr/analiz/2027de-orta-dogu-bir-yillik-savastan-baris-sinavina/4177750",
+    "title": "Endonezya'da meydana gelen sellerde 4 kişi öldü, 13 kişi kayboldu",
+    "link": "https://www.aa.com.tr/tr/dunya/endonezyada-meydana-gelen-sellerde-4-kisi-oldu-13-kisi-kayboldu/4177823",
     "source": "Anadolu Ajansı Güncel",
-    "date": "2027-01-01T08:13:48+00:00",
-    "timestamp": 1798791228.0,
+    "date": "2027-01-01T08:54:08+00:00",
+    "timestamp": 1798793648.0,
     "importance_score": 69
+  },
+  {
+    "title": "Sahil Güvenlik 2026'da 9 bin 929 düzensiz göçmeni yakaladı",
+    "link": "https://www.trthaber.com/haber/turkiye/sahil-guvenlik-2026da-9-bin-929-duzensiz-gocmeni-yakaladi-968748.html",
+    "source": "TRT Haber Son Dakika",
+    "date": "2027-01-01T08:43:00+00:00",
+    "timestamp": 1798792980.0,
+    "importance_score": 68
+  },
+  {
+    "title": "Memurun gözü aralık ayı enflasyonunda",
+    "link": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778",
+    "source": "Anadolu Ajansı Güncel",
+    "date": "2027-01-01T08:24:46+00:00",
+    "timestamp": 1798791886.0,
+    "importance_score": 68
   },
   {
     "title": "Enerji sektöründe dijitalleşmenin yaygınlaşmasıyla siber güvenlik ihtiyacı artıyor",
@@ -253,14 +277,14 @@
     "source": "Anadolu Ajansı Güncel",
     "date": "2027-01-01T08:08:00+00:00",
     "timestamp": 1798790880.0,
-    "importance_score": 69
+    "importance_score": 67
   },
   {
-    "title": "Türk devletleri afetlere karşı güç birliği yapacak - Marmara Haber",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEM5SkQ1ZFFBQmNtYTcyN3I2N3pwS2dVVjVjT1pWemNvRXhvcHJIajFSd1RoeTByODBvMURrT0s1UmV0WFZhR2tKX0UtaEJjX0RGakYybXR0OTZZOU5iTVpyWjJzbTdOUHNPM0tEOGhMYjcwSTNkMTVESWV0VnJBOUxaNHg?oc=5",
+    "title": "Afyonkarahisar’da çıkan yangında çiftlik evi kullanılamaz hale geldi - Cumhuriyet",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2tmWXNLOTZSMUpNX2dlcml2di1xMTJ3OE1YQUdiNEVveldIcnhwTkdXNm9BTVdfRkNta3pZVGM3STVRTDhWNFQ0U3pial9uM2xqal83UDVEWktsV0FRNXVFbWh6WkNzUkMtUk5TT19maEdGVzlzVDFpV1p1cDgtVEljdUZUemVrUnRlWXdWSjZTd1NFblZqbUt1X2FhUXdMQ2pNQkxOZGhyWnJXX0tYYUFfZTE?oc=5",
     "source": "Google Haberler - Son Dakika Türkiye",
-    "date": "2027-01-01T08:01:00+00:00",
-    "timestamp": 1798790460.0,
+    "date": "2027-01-01T08:57:00+00:00",
+    "timestamp": 1798793820.0,
     "importance_score": 65
   },
   {
@@ -269,7 +293,7 @@
     "source": "Google Haberler - Son Dakika Türkiye",
     "date": "2027-01-01T06:28:00+00:00",
     "timestamp": 1798784880.0,
-    "importance_score": 62
+    "importance_score": 60
   },
   {
     "title": "1 milyar sterlinlik Kraliyet Donanması savaş gemisi su almaya başladı",
@@ -277,7 +301,7 @@
     "source": "TRT Haber Son Dakika",
     "date": "2027-01-01T03:35:00+00:00",
     "timestamp": 1798774500.0,
-    "importance_score": 60
+    "importance_score": 58
   },
   {
     "title": "İngiltere'de 18 yaş altı için ömür boyu sigara yasağı başladı",
@@ -285,7 +309,7 @@
     "source": "TRT Haber Son Dakika",
     "date": "2027-01-01T03:30:00+00:00",
     "timestamp": 1798774200.0,
-    "importance_score": 60
+    "importance_score": 58
   },
   {
     "title": "ABD ile Kanada arasındaki ticaret savaşında yeni kriz",
@@ -293,30 +317,6 @@
     "source": "TRT Haber Son Dakika",
     "date": "2027-01-01T03:27:00+00:00",
     "timestamp": 1798774020.0,
-    "importance_score": 59
-  },
-  {
-    "title": "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasasının uygulanması için kararname imzaladı",
-    "link": "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
-    "source": "TRT Haber Son Dakika",
-    "date": "2027-01-01T03:21:00+00:00",
-    "timestamp": 1798773660.0,
-    "importance_score": 59
-  },
-  {
-    "title": "Sıcaklıklar yükseliyor, Ege'de yağış bekleniyor: Hafta sonu hava nasıl olacak?",
-    "link": "https://www.trthaber.com/haber/turkiye/sicakliklar-yukseliyor-egede-yagis-bekleniyor-hafta-sonu-hava-nasil-olacak-968717.html",
-    "source": "TRT Haber Son Dakika",
-    "date": "2027-01-01T03:17:00+00:00",
-    "timestamp": 1798773420.0,
-    "importance_score": 59
-  },
-  {
-    "title": "ASELSAN 2026'da ilklere imza attı",
-    "link": "https://www.trthaber.com/haber/savunma/aselsan-2026da-ilklere-imza-atti-968711.html",
-    "source": "TRT Haber Son Dakika",
-    "date": "2027-01-01T02:12:00+00:00",
-    "timestamp": 1798769520.0,
-    "importance_score": 57
+    "importance_score": 58
   }
 ]
