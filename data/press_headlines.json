@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:04:45.265011+00:00",
+  "updated_at": "2027-01-01T18:45:09.459919+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -112,6 +112,12 @@
     {
       "paper": "Sabah",
       "group": "national",
+      "title": "ABD'den İran'a yeni saldırı sinyali: Trump, Eisenkot ile askeri harekatı görüştü! İngiltere'den kritik adım",
+      "link": "https://www.sabah.com.tr/dunya/abdden-irana-yeni-saldiri-sinyali-trump-eisenkot-ile-askeri-harekati-gorustu-ingiltereden-kritik-adim-7734418"
+    },
+    {
+      "paper": "Sabah",
+      "group": "national",
       "title": "Terör devleti İsrail'de iç savaş korkusu! Tel Aviv'i saran tehlike anketlere de yansıdı",
       "link": "https://www.sabah.com.tr/dunya/teror-devleti-israilde-ic-savas-korkusu-tel-avivi-saran-tehlike-anketlere-de-yansidi-7734355"
     },
@@ -130,12 +136,6 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-      "link": "https://www.sabah.com.tr/yasam/baskan-erdogan-cuma-namazini-rize-sahil-camiinde-kildi-baba-ocaginda-sevgi-seli-7734245"
-    },
-    {
-      "paper": "Sabah",
-      "group": "national",
       "title": "Gebze-Darıca Metro Hattı için bahar planı! Başkan Erdoğan’ın katılımı planlanıyor",
       "link": "https://www.sabah.com.tr/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-cumhurbaskani-erdoganin-katilimi-planlaniyor-7734265"
     },
@@ -148,14 +148,14 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "KKTC’de yayın yapan gazeteden tepki çeken manşet: Rum bayrağıyla hasret ilanı!",
-      "link": "https://www.sabah.com.tr/dunya/kktcde-yayin-yapan-gazeteden-tepki-ceken-manset-rum-bayragiyla-hasret-ilani-7734396"
+      "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+      "link": "https://www.sabah.com.tr/yasam/baskan-erdogan-cuma-namazini-rize-sahil-camiinde-kildi-baba-ocaginda-sevgi-seli-7734245"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "İstanbul’daki Filistin eylemi dünya basınında: Soğuğa rağmen meydanlara indiler!",
-      "link": "https://www.sabah.com.tr/dunya/istanbuldaki-filistin-eylemi-dunya-basininda-soguga-ragmen-meydanlara-indiler-7734230"
+      "title": "KKTC’de yayın yapan gazeteden tepki çeken manşet: Rum bayrağıyla hasret ilanı!",
+      "link": "https://www.sabah.com.tr/dunya/kktcde-yayin-yapan-gazeteden-tepki-ceken-manset-rum-bayragiyla-hasret-ilani-7734396"
     },
     {
       "paper": "Sabah",
@@ -166,20 +166,32 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Gram altında 2027 yol haritası! Son 4 yılı unutun: İslam Memiş ve Tonguç Erbaş tarih ve rakam verdi",
-      "link": "https://www.sabah.com.tr/ekonomi/gram-altinda-2027-yol-haritasi-son-4-yili-unutun-islam-memis-ve-tonguc-erbas-tarih-ve-rakam-verdi-7734280"
+      "title": "İstanbul’daki Filistin eylemi dünya basınında: Soğuğa rağmen meydanlara indiler!",
+      "link": "https://www.sabah.com.tr/dunya/istanbuldaki-filistin-eylemi-dunya-basininda-soguga-ragmen-meydanlara-indiler-7734230"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Herkes sahalara dönmesini bekliyordu! Icardi’den büyük sürpriz: Evleniyor",
+      "link": "https://www.sozcu.com.tr/herkes-sahalara-donmesini-bekliyordu-icardi-den-buyuk-surpriz-evleniyor-p395537"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "İngiltere'de öğretmensiz eğitim modeli başlıyor",
+      "link": "https://www.sozcu.com.tr/ingiltere-de-ogretmensiz-egitim-modeli-basliyor-p395536"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Başsavcılıktan Fatma Betül Sayan Kaya açıklaması",
+      "link": "https://www.sozcu.com.tr/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-p395535"
     },
     {
       "paper": "Sözcü",
       "group": "national",
       "title": "Son dakika...ABD basını yazdı: Trump İran'a saldıracak: İngiltere büyükelçilik personelini İran'dan çekti",
       "link": "https://www.sozcu.com.tr/son-dakika-abd-basini-yazdi-trump-iran-a-saldiracak-ingiltere-buyukelcilik-personelini-iran-dan-p395534"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Uykusunda boğarak öldürdü: Akrabasını arayınca cinayet ortaya çıktı",
-      "link": "https://www.sozcu.com.tr/uykusunda-bogarak-oldurdu-akrabasini-arayinca-cinayet-ortaya-cikti-p395533"
     },
     {
       "paper": "Sözcü",
@@ -266,16 +278,10 @@
       "link": "https://www.sozcu.com.tr/kojo-oppong-dan-super-kupa-aciklamasi-trabzonspor-maci-zor-olacak-p395513"
     },
     {
-      "paper": "Sözcü",
+      "paper": "Milliyet",
       "group": "national",
-      "title": "ABD saldırısı sonrası Çin’den Küba kararı: ABD’yi rahatsız edecek gelişme",
-      "link": "https://www.sozcu.com.tr/abd-saldirisi-sonrasi-cin-den-kuba-karari-abd-yi-rahatsiz-edecek-gelisme-p395511"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Galata Köprüsü'ndeki buluşma, dünya basınında yankılandı",
-      "link": "https://www.sozcu.com.tr/galata-koprusu-ndeki-bulusma-dunya-basininda-yankilandi-p395510"
+      "title": "Trump 2027'nin ilk gününde Eisenkot ile görüştü: Yeni askeri harekat mı geliyor?",
+      "link": "https://www.milliyet.com.tr/dunya/trump-2027nin-ilk-gununde-eisenkot-ile-gorustu-yeni-askeri-harekat-mi-geliyor-7837812"
     },
     {
       "paper": "Milliyet",
@@ -304,8 +310,8 @@
     {
       "paper": "Milliyet",
       "group": "national",
-      "title": "Fransa'da 'Eric' kabusu! Kırmızı alarm: 52 bin hane elektriksiz kaldı",
-      "link": "https://www.milliyet.com.tr/dunya/sin-dakika-fransada-eric-kabusu-kirmizi-alarm-52-bin-hane-elektriksiz-kaldi-7837665"
+      "title": "Bakan Çiftçi'den Mucur Belediyesinde memur alımına ilişkin iddiaların incelenmesi için talimat",
+      "link": "https://www.milliyet.com.tr/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-7837816"
     },
     {
       "paper": "Milliyet",
@@ -330,12 +336,6 @@
       "group": "national",
       "title": "İstanbul Havalimanı'nda operasyon: Korse yeleğin altından kilolarca uyuşturucu çıktı",
       "link": "https://www.milliyet.com.tr/gundem/istanbul-havalimaninda-operasyon-korse-yelegin-altindan-kilolarca-uyusturucu-cikti-7837755"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Esir düşen Sivaslı askerlerin yazdığı mektuplar belgesel oldu: Esaret",
-      "link": "https://www.milliyet.com.tr/gundem/esir-dusen-sivasli-askerlerin-yazdigi-mektuplar-belgesel-oldu-esaret-7837754"
     },
     {
       "paper": "Milliyet",
@@ -384,6 +384,42 @@
       "group": "national",
       "title": "Zenginleri ‘inek gibi sağdı’, jet özür geldi",
       "link": "https://www.milliyet.com.tr/ekonomi/zenginleri-inek-gibi-sagdi-jet-ozur-geldi-7836531"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Şırnak Valisi Murat Sefa Demiryürek’in X hesabına erişim engeli!",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/sirnak-valisi-murat-sefa-demiryurek-in-x-hesabina-erisim-engeli-2569931"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "2026 yılında bilim dünyasında önemli gelişmeler yaşandı",
+      "link": "https://www.cumhuriyet.com.tr/bilim-teknoloji/2026-yilinda-bilim-dunyasinda-onemli-gelismeler-yasandi-2569928"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Cumhur İttifakı ortağı belediyede torpil iddiası! Bakan Çiftçi'den inceleme talimatı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/cumhur-ittifaki-ortagi-belediyede-torpil-iddiasi-bakan-ciftci-den-inceleme-talimati-2569929"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Ulaş Karasu, Bakan Uraloğlu'na Sivas-Ankara YHT'nin yolda kalmasını sordu: 'Bu mağduriyetin sorumlusu kim?'",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/ulas-karasu-bakan-uraloglu-na-sivas-ankara-yht-nin-yolda-kalmasini-sordu-bu-magduriyetin-sorumlusu-kim-2569926"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Yapay zeka otomobil kullanabildi",
+      "link": "https://www.cumhuriyet.com.tr/bilim-teknoloji/yapay-zeka-otomobil-kullanabildi-2569925"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Filenin Sultanları dünyanın en iyileri arasında",
+      "link": "https://www.cumhuriyet.com.tr/spor/filenin-sultanlari-dunyanin-en-iyileri-arasinda-2569924"
     },
     {
       "paper": "Cumhuriyet",
@@ -458,40 +494,22 @@
       "link": "https://www.cumhuriyet.com.tr/turkiye/konya-daki-bina-faciasinda-yeni-tutuklama-yapi-denetim-sorumlusu-cezaevine-gonderildi-2569913"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Basketbol Şampiyonlar Ligi MVP'si Galatasaray'dan",
-      "link": "https://www.cumhuriyet.com.tr/spor/basketbol-sampiyonlar-ligi-mvp-si-galatasaray-dan-2569912"
+      "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+      "link": "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Fernando Muslera'dan Kadıköy itirafı: 'Daha önce bana hiç saat atılmamıştı'",
-      "link": "https://www.cumhuriyet.com.tr/spor/fernando-muslera-dan-kadikoy-itirafi-daha-once-bana-hic-saat-atilmamisti-2569910"
+      "title": "Trump ve İsrailden kritik İran görüşmesi",
+      "link": "https://www.trthaber.com/haber/dunya/trump-ve-israilden-kritik-iran-gorusmesi-968809.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "YENİ Partili Emir’den zam tepkisi: ‘Yol aynı, köprü aynı, soygun tarifesi yeni!’",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-emir-den-zam-tepkisi-yol-ayni-kopru-ayni-soygun-tarifesi-yeni-2569909"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Çömez'den dikkat çeken iddia: Ev hapsindeki Fatma Betül Sayan Kaya AVM'de mi geziyor?",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/comez-den-dikkat-ceken-iddia-ev-hapsindeki-fatma-betul-sayan-kaya-avm-de-mi-geziyor-2569908"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Bakanlıktan beyaz et açıklaması: 'Tavuk üretiminde kesinti beklenmiyor!'",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-beyaz-et-aciklamasi-tavuk-uretiminde-kesinti-beklenmiyor-2569899"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Chelsea'de kadro sızıntısı krizi: Futbolculara FPL yasağı",
-      "link": "https://www.cumhuriyet.com.tr/spor/chelsea-de-kadro-sizintisi-krizi-futbolculara-fpl-yasagi-2569898"
+      "title": "İngiltere, güvenlik gerekçesiyle İran'daki personelini geçici olarak geri çekti",
+      "link": "https://www.trthaber.com/haber/dunya/ingiltere-guvenlik-gerekcesiyle-irandaki-personelini-gecici-olarak-geri-cekti-968808.html"
     },
     {
       "paper": "TRT Haber",
@@ -582,24 +600,6 @@
       "group": "national",
       "title": "Dünyanın ruhumun ruhu sözleriyle tanıdığı Gazzeli Rim'in babasından Türk halkına teşekkür",
       "link": "https://www.trthaber.com/haber/dunya/dunyanin-ruhumun-ruhu-sozleriyle-tanidigi-gazzeli-rimin-babasindan-turk-halkina-tesekkur-968793.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
-      "link": "https://www.trthaber.com/haber/dunya/abde-ilk-yunanistanda-15-yas-altina-sosyal-medya-yasagi-basladi-968792.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak",
-      "link": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
-      "link": "https://www.trthaber.com/haber/dunya/avusturyada-yilbasi-kutlamalarinda-en-az-30-kisi-yaralandi-968790.html"
     },
     {
       "paper": "NTV",
@@ -952,14 +952,14 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep FK'da kasaya ilk para girdi - Gaziantep27 Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JaHAwN1RxbFRxUk42UW52V3BqRGg1MmVDWFFKLVdWa193NV9RVzd3Y0pNT2dveUJmakJ2dlZ0Mm9FTkdCd2pFanlUajRBY0tHVHZRdEpoVkdVdjFSOFdRT180dC1uSFFkZDJxa215LW5tZw?oc=5"
+      "title": "Gaziantep'te oraya giden ilk 1.000 kişi hediyeyi alacak - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlRBZDFuXzc3cEVGWFIwTzU5Vkd5RzRvV3AtV0pXZlNxU3dDVWU0QjRPRDJKMHlDS2FJUmRkclpkaTRXYUx6eWZiUC1obVNIem94TVQwUDB3dDlFaEhCX1drajA4QVNxOFRhX29ZSGN0bXkweThFeUctN1VPQ1JzTVMzNzRKdTRvMXRWdDZDc0luVDFuZnlJTkVkQ25LdXNNalHSAacBQVVfeXFMTXdoVG9PQVBOdEdlZnNRZlI0YVJqV2FiczkxdXY3dmtmWWMyRGxXY2w4aktPbGlPcEN4M2VSUkxHMnRpNWtheGRjcmZPS0plQ2QzX0pERV94ZVViZ1ZmX1dnLTRYTnBqVnlEeGhPQW02cmxhZjJfX0NleHgzVWhKT3JuVEc1U0hlRlp1TE10MnpVQ01RcnZfcXF6RGxJeFB3dmR2NGFrV0k?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep FK Trabzonspor'un kalecisini istiyor - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVFhZDk1S1MxMzJPbmNOOXdFaFVyQVViTEtpOUhjckM1QkxyRm5BRlhxcTVKamVYWmFVd0FqeU5xM21TV3ZPeG9EYVdpWkZVLWZpOFRSMG1ObGs3NWc3S0pwRm5FYXV5OVpCby1aS01CcVktN1FfeV96OUtzTHFFMnJyMW1BWVhJUFJjYnA2b2owSVlQNUNZ0gGcAUFVX3lxTE9veVFRVlJnYlhFUkhLOEJGcTNxVndEYjhYV2czZW5SdXZtZTR6NndmUS12a3FUNlNpUEo3ZExUUl9UaXd1Ukdyd1JvS1FWclRQTTcxSVNpWGxzc2gzLUxZUHBWdFNfRGc1WTIwVFg5X1E4YmlFNnU2dDM3c082cFBSLWFJMm13cEo1SkRoQVllbWx4OWdienNHSkh5bA?oc=5"
+      "title": "SON DAKİKA! Gaziantep FK'da Volkan Demirel'i yıkan karar! - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVdTWVc2WVlQM0lwMEZ1UDA4dzIxcTQ1anhUUEdlQ01aSThpZlA0ejRjZkd4UFNscmVuQ292a241SUNzUl9RZmJIMXg1QWVmY0xCejFRR3AxUXRmT2pmUC1QYjVfUjg3ZkZMWUk3YWN0eEhZRC1paDI5VDR6SFl2dEV4U1JUclNqNjdzZGx4S05ISFA3TFRTQ2JsaHFIeTlaU0HSAacBQVVfeXFMTXh3TGk3VG9jdHBPc0hFUjh6LWhWa0djbkZVQmZXRm41M1VOMTRVcTM5T29iU3g3aHBoYk0zbXJDb3d1eEduTmVYVDhNQ1BaRTRyX2RndVJOZDJxNzFQdW16LXMwTnl0Y2k1NjRUNmNGUGZscmw1dFREYlF6MFdrMWQwMUE0N0ZTYjZIdnFnWGZfcTZGM18waDFDa29OZ2tlV1gxT3ZqSTg?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -976,8 +976,8 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te de uygulanacak! Gece yarısı hesaplar değişti.. - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGpuc3NXck1oVEZrVEtwMm10NXZXLThoTzRmeTVlbW5aVVc4ZWNybVhRSlFzSXphTGNwSGVrc2VwbXJfVFR4NjJBQng3cFI5dUcxNXkzSFYtZ1RyYW1jS0M0TllzOWU2cG5hZjJhakpjOHkxRWNPZks4Y1FOTTZmYjA0N2oyeDYtSFlvVkVPeE5hamREYnJhU1l4UExXNG1nbWMzctIBqgFBVV95cUxPUXlxNTJqcWNFWFpUcWVIOGt1RlBnTW5wM0dhSVpTSUNKNzlZS281dC0ta2VuY3pDWC1sNVBtU3Vtb0tEUHlKZThKWjRxTzl4U25OcHVmTUpYcTNvWklZSzd6eHlZZE0xaFJKNEk3Q1lEYmdBcGdJdkpJZERqLWRyLWZMQzNqM05OZGdrS0JsQ0sxUVlqdnBWRWZ3MDlKRFdoTXVZNVBkeWVzdw?oc=5"
+      "title": "Yılmaz, AK Parti Genel Merkezi'nde projelerini anlattı - Habertürk",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlpfdmYxaTlmM1lzWUdRZ0FoTFlscU92dWNfZlEwXzl0c3BQZEJ3OFlrY1B5TFhVUE12R05ESV9pYmNOOEVYVlJId1ZIRTRPSFNJWWRwNjNSMjlfczZadHdJMlRIWE1kUjBFb0RmRmY4Smk0MHZhd040Zi14STlKSF8yMWlfcFVrQmZHMkpqbTZMVER3MW0xcTk4Nl82dngxdU9CcWVqSGE3ekphUjZLeTI3UzhaT2FZcXlv?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1018,12 +1018,6 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep Şahinbey'de Geri Dönüşüm Ürünleriyle Kadın Girişimci Araba Aldı - Mersin Haber",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdG1qR1pxdVdTVjAyWUR4bDVnVDlYNlZ0TzRIbC1Wbk8zdE8wckJrMGdkREdKWk1CVUgwWTByVEI5THNJQ2ZMdDFKaTZJZnlIVU1rTFpaMmdzX01lWVVhSURwdWtQRVFITjd3eUdfYzRabXBWYk92WldHWFo4dmo1ZDVTMkx2MG9yLUp6MWJMcEhMeHFaS2J5M2NTci1lZWFhLVJiY01uMWdReU1BY3JwUXBIMNIBV0FVX3lxTFBFSVlNY0RlV29vUDk5eXFWY1NEMGlOMTNMOUNDYzYzN1VOeHlDcXdMYURrR1lWVU5qdEJ1VXc5dU41NXhySkg5S1V6OUNNTUJCQzA3NjhZMA?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
       "title": "SON DAKİKA: Gaziantep'te yaşlı adam evinde ölü bulundu.. - Gaziantep Oluşum Gazetesi",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0s4TnRtWGZlVWJfUUVqSVc1Tm9oOUFhWjBLMEdIMXZtMV9xYks1amZDSVZBOFNXaHJVZm4yY3pLZnBqeVpQLXIyTWVHLUJMWnU0QnNETlYyUVRjNFJybGs5Nmt4aWszVUt4dHpNRm9Qek9HOFluYTBNVld4bWR5OC1aTkdaZHhrODZkSGNSVHV4ZVNDZmYxMW5xV29WUzJr0gGmAUFVX3lxTE56cWo3RUk3V0dLTnhiRUZrdEF1aXNCNW5zeHRyVjZXSXdUdWRnZExzOFdzTU12WUhVNkEwTWtnb1N5NG5QQ2xMd1Y5b1VORy1pUVUyckhtd1dVUlNRNlBkekVGMGpTRjJOd2FMSi1IRHlPSFRKSXFGSW5BdWE0M1FnZ0xKSk5CazdoTTg2ck1Ha0pGMk1uYkRpY2x5czRnV01FR2FNSUE?oc=5"
     },
@@ -1032,6 +1026,12 @@
       "group": "local",
       "title": "2027 Gaziantep Yılı ilan edildi: Her ayın 27'sinde ücretsiz gezi ve indirim - Kent Haber 27",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmNTT05vZXRLYjRLamZ2dXM1ZklmQWFKYmwzbHp5aDZQOThBcXB1QWRGVmZldXQtOVBRNUw5NFZJQXNBQUVOSnBWV3ZpV1hQVlZEZFRraFgzRk1NdXJyV0VBd21LMzlRZW14VU9HUmpoYl93ZlotQ1JqVTNZYTRielp3XzIzbFptblhmcEgxZkY3b3ZXcU9sSHBRQjRwMjd0M0NjMTh6c2FvVG9kZWpCLVVrQ0pUVkpwQXg1a3V3?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
+      "title": "Gaziantep'te öğretim üyesi, üniversitenin bahçesinde ölü bulundu - NTV Haber",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnB4dkNISURVYkhOZEY4YllEOHg0dUFTajZnVllHQ1dDVG50aG5LWjlUMEFSbGNLX0RjYVU2czJ3VVhSMjRaazhKVURhbmVyTzB1bnZJUzVINld0c25LVnl5djRVS3d3ZHpyVFN0bV9oTkRyMS13Nll0cFIzWUF6NkxvRWFHbmdodTQtNUxySVhkLXF2cVU1RDhCd0k3UWhLVWJTREpKc2lNN2VQSFlMR1pBck0yQmNwUHc?oc=5"
     },
     {
       "paper": "Araban gündemi",
@@ -1060,12 +1060,6 @@
     {
       "paper": "Araban gündemi",
       "group": "local",
-      "title": "Atilla Sarıkaya'dan yeni yıl mesajı - Habertürk",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeGpoZ0pZbGhhdktibEg5RW5lTWRPOWxKVjlMWHpnV2VxU3pMOFZCSTRVVk9yWkhNVWJiX0JrRXZfQllrSFRld3Ywby1aM3Zfalc5cmQ1My1Ic0FtWVhMdndpc2EwSEw1QWRvSVV1X0dwX0Rid1NySG05dy12VGtSQzIwTXlseU44am1rUFZtSlhnSGNhTTduc3dQQzhfSnV5alow?oc=5"
-    },
-    {
-      "paper": "Araban gündemi",
-      "group": "local",
       "title": "Hasan Altun, Gaziantep Araban'da Yeni Yıl Mesajı Yayınladı - Mersin Haber",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeG5pX21HaUo0Xy1HeDNkUE1mMi14UkNQbzBZNkhGRUNKNU5wTFMwRUVWeXhnaXJyZ2l1TGhOVHZLMzQ1VTU4YVJZa3hVN1BmcjQ4ODE1eGowczd6RWdXUTZEU2dwTk9WWmE3QmpmclNnNzNPWFFMLUZWbFZ2ZVR6dGloR3Z2TDE3YmF5eFFQU1NOVnlGOW9JNk1qMjd2d9IBV0FVX3lxTE9yNFFqSkZrVXhENnlUVE9zTzg0bkwxZDZlX3pONnNoR2QwZGpCVnRseXFSRzhlcnhrbUgwdWU5V3Q4VndvSkYxWE9IWHRBTTBmY2l6aHVJOA?oc=5"
     },
@@ -1080,6 +1074,12 @@
       "group": "local",
       "title": "1 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KQWxLdEwtY3VZMFBESE9Zazc0NlhBYXI5a0hXYjE0NWM0UEl4Qm42dXd5NGZ6TmZnZkxwZ3M0RkZUSzJ0OEtpQjNSbkVPXzB3QkJHZ3FhWTdLb0syMEJhMFhEbGxsY042YVhGZEFQcHJFSC1ZUEN3RjVuWnRUQQ?oc=5"
+    },
+    {
+      "paper": "Araban gündemi",
+      "group": "local",
+      "title": "Gaziantep Araban Belediyesi 5 İşçi Alacak - Memurlar.Net",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEQzS3V2ZDVHWndtVDhJTTN4TDNBb3ItS1JEOGJRSXJ6ekpZN1A1RFlQLWRVTVVwbHpoODNvclN0S190d2ZuU1U2X093V1ZWMW1lbG9UNlhYUjk3N3I1SWpmYkhISGtEenU5alB6S0ZNZzhfaXZvMjVYQWR3TGlOSjNYNkhPR3dkS3fSAY8BQVVfeXFMUG9kdnlNdENMQndEYnQ5SXlJMEN5SWJkZjRJR3RCdTFsMUtLTVI2RzEyRm9qQWdKcDNCNDF0VTExWG1UYmJBMW0zMEtIUkxxTnRGb1BfVEg1VXA4TVkyeEZId091Sm96NTNMeWdRRlcxWkdkSnEwZ0F4NHo0QjhmNzRnc0I4STF6QTZMYXAtUU0?oc=5"
     }
   ]
 }
