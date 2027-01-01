@@ -18,9 +18,10 @@ CONFIG = "config/feeds.json"
 OUTPUT = "data/pending_news.json"
 ARCHIVE_OUTPUT = "data/news_archive.json"
 MAX_AGE_DAYS = 7
-MAX_IMAGE_LOOKUPS = 8
-MAX_FALLBACK_LOOKUPS = 6
-FEED_IMAGE_LOOKUP_LIMIT = 3
+# Her çalıştırmada daha geniş ama süre ve kaynak sınırlarına uygun görsel tamamlama.
+MAX_IMAGE_LOOKUPS = 24
+MAX_FALLBACK_LOOKUPS = 16
+FEED_IMAGE_LOOKUP_LIMIT = 10
 # Branch runs validate only; production data writes stay on main.
 # The scheduled validation also syntax-checks the browser bundle and service worker.
 # Bounded enrichment leaves time for RSS collection, validation, and safe publication.
@@ -1111,17 +1112,33 @@ def main():
                     continue
             except ValueError:
                 pass
-        image_url = get_article_image(item["link"])
-        if not image_url and fallback_lookups < MAX_FALLBACK_LOOKUPS:
+        image_url = get_article_image(get_publisher_url({}, item["link"]))
+        image_lookups += 1
+        item["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
+        item["image_attempts"] = int(item.get("image_attempts") or 0) + 1
+
+        # Makale fotoğrafı bulunamazsa yalnızca lisansı uygun, başlıkla ilişkili
+        # Wikimedia/Openverse görseli kullan. Başarısız denemeleri de kaydet.
+        fallback_last_attempt = str(item.get("fallback_last_attempt") or "")
+        fallback_allowed = True
+        if fallback_last_attempt:
+            try:
+                fallback_time = datetime.fromisoformat(fallback_last_attempt.replace("Z", "+00:00"))
+                fallback_allowed = datetime.now(timezone.utc) - fallback_time >= timedelta(hours=6)
+            except ValueError:
+                fallback_allowed = True
+        if (not image_url and fallback_allowed
+                and fallback_lookups < MAX_FALLBACK_LOOKUPS):
+            item["fallback_last_attempt"] = datetime.now(timezone.utc).isoformat()
+            item["fallback_attempts"] = int(item.get("fallback_attempts") or 0) + 1
+            item["fallback_version"] = "4"
             image_url = get_entity_image(
                 item.get("title", ""),
                 item.get("category", "Gaziantep"),
                 set(image_usage)
             )
             fallback_lookups += 1
-        image_lookups += 1
-        item["image_last_attempt"] = datetime.now(timezone.utc).isoformat()
-        item["image_attempts"] = int(item.get("image_attempts") or 0) + 1
+
         if image_url and image_usage.get(image_url, 0) == 0:
             item["image_url"] = image_url
             image_usage[image_url] = 1
