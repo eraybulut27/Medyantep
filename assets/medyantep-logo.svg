@@ -8,7 +8,7 @@
  <text x="16" y="145" font-size="139" letter-spacing="-7" fill="#fff">MEDY</text>
  <path d="M411 9 Q414 0 430 0 H526 Q548 0 547 20 L535 144 Q533 158 515 160 L407 160 Q389 158 392 140 L404 22 Q405 13 411 9Z" fill="url(#red)"/>
  <text x="397" y="145" font-size="154" letter-spacing="-10" fill="#fff">a</text>
- <text x="538" y="145" font-size="139" letter-spacing="-7" fill="url(#red)">NTEP</text>
+ <text x="538" y="145" font-size="125" letter-spacing="-6" fill="url(#red)">NTEP</text>
 </g>
 <path d="M392 169 Q467 148 547 165" fill="none" stroke="#e10d20" stroke-width="8" stroke-linecap="round"/>
 <g fill="none" stroke="#e10d20" stroke-width="5" stroke-linecap="round"><path d="M4 181 H102"/><path d="M783 181 H881"/></g>
