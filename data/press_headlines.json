@@ -1,6 +1,12 @@
 {
-  "updated_at": "2027-01-01T18:45:09.459919+00:00",
+  "updated_at": "2027-01-01T19:29:52.458901+00:00",
   "items": [
+    {
+      "paper": "Hürriyet",
+      "group": "national",
+      "title": "Bakan Çiftçi izin verdi! Kırşehir Mucur'daki memur alımı iddiaları incelenecek",
+      "link": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-izin-verdi-kirsehir-mucurdaki-memur-alimi-iddialari-incelenecek-43434767"
+    },
     {
       "paper": "Hürriyet",
       "group": "national",
@@ -104,18 +110,6 @@
       "link": "https://www.hurriyet.com.tr/gundem/izmirde-kacakcilik-operasyonunda-parmak-maymun-ele-gecirildi-43434475"
     },
     {
-      "paper": "Hürriyet",
-      "group": "national",
-      "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
-      "link": "https://www.hurriyet.com.tr/gundem/bbcnin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-43434432"
-    },
-    {
-      "paper": "Sabah",
-      "group": "national",
-      "title": "ABD'den İran'a yeni saldırı sinyali: Trump, Eisenkot ile askeri harekatı görüştü! İngiltere'den kritik adım",
-      "link": "https://www.sabah.com.tr/dunya/abdden-irana-yeni-saldiri-sinyali-trump-eisenkot-ile-askeri-harekati-gorustu-ingiltereden-kritik-adim-7734418"
-    },
-    {
       "paper": "Sabah",
       "group": "national",
       "title": "Terör devleti İsrail'de iç savaş korkusu! Tel Aviv'i saran tehlike anketlere de yansıdı",
@@ -126,6 +120,12 @@
       "group": "national",
       "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
       "link": "https://www.sabah.com.tr/dunya/abdde-siber-guvenlik-endiseleri-artiyor-5-eyalette-ohal-ilan-edildi-acil-durum-yetkileri-kullanildi-7734370"
+    },
+    {
+      "paper": "Sabah",
+      "group": "national",
+      "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
+      "link": "https://www.sabah.com.tr/dunya/gazze-yeni-yila-katliamla-uyandi-katil-israilin-saldirilarinda-20-filistinli-hayatini-kaybetti-7734384"
     },
     {
       "paper": "Sabah",
@@ -148,14 +148,14 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-      "link": "https://www.sabah.com.tr/yasam/baskan-erdogan-cuma-namazini-rize-sahil-camiinde-kildi-baba-ocaginda-sevgi-seli-7734245"
+      "title": "Yer: Arnavutköy! Korkunç kazanın görüntüleri ortaya çıktı: Hayatını kaybeden sürücü ile ilgili yürek burkan detay",
+      "link": "https://www.sabah.com.tr/yasam/yer-arnavutkoy-korkunc-kazanin-goruntuleri-ortaya-cikti-hayatini-kaybeden-surucu-ile-ilgili-yurek-burkan-detay-7734443"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "KKTC’de yayın yapan gazeteden tepki çeken manşet: Rum bayrağıyla hasret ilanı!",
-      "link": "https://www.sabah.com.tr/dunya/kktcde-yayin-yapan-gazeteden-tepki-ceken-manset-rum-bayragiyla-hasret-ilani-7734396"
+      "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+      "link": "https://www.sabah.com.tr/yasam/baskan-erdogan-cuma-namazini-rize-sahil-camiinde-kildi-baba-ocaginda-sevgi-seli-7734245"
     },
     {
       "paper": "Sabah",
@@ -166,20 +166,20 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "İstanbul’daki Filistin eylemi dünya basınında: Soğuğa rağmen meydanlara indiler!",
-      "link": "https://www.sabah.com.tr/dunya/istanbuldaki-filistin-eylemi-dunya-basininda-soguga-ragmen-meydanlara-indiler-7734230"
+      "title": "KKTC’de yayın yapan gazeteden tepki çeken manşet: Rum bayrağıyla hasret ilanı!",
+      "link": "https://www.sabah.com.tr/dunya/kktcde-yayin-yapan-gazeteden-tepki-ceken-manset-rum-bayragiyla-hasret-ilani-7734396"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Futbol dünyası şokta! Brezilyalı futbolcu 24 yaşında hayatını kaybetti",
+      "link": "https://www.sozcu.com.tr/futbol-dunyasi-sokta-brezilyali-futbolcu-24-yasinda-hayatini-kaybetti-p395540"
     },
     {
       "paper": "Sözcü",
       "group": "national",
       "title": "Herkes sahalara dönmesini bekliyordu! Icardi’den büyük sürpriz: Evleniyor",
       "link": "https://www.sozcu.com.tr/herkes-sahalara-donmesini-bekliyordu-icardi-den-buyuk-surpriz-evleniyor-p395537"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "İngiltere'de öğretmensiz eğitim modeli başlıyor",
-      "link": "https://www.sozcu.com.tr/ingiltere-de-ogretmensiz-egitim-modeli-basliyor-p395536"
     },
     {
       "paper": "Sözcü",
@@ -280,6 +280,12 @@
     {
       "paper": "Milliyet",
       "group": "national",
+      "title": "ABD İran'a yeniden saldıracak mı? Türkiye barış için devrede",
+      "link": "https://www.milliyet.com.tr/dunya/abd-irana-yeniden-saldiracak-mi-turkiye-baris-icin-devrede-7837822"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
       "title": "Trump 2027'nin ilk gününde Eisenkot ile görüştü: Yeni askeri harekat mı geliyor?",
       "link": "https://www.milliyet.com.tr/dunya/trump-2027nin-ilk-gununde-eisenkot-ile-gorustu-yeni-askeri-harekat-mi-geliyor-7837812"
     },
@@ -304,8 +310,8 @@
     {
       "paper": "Milliyet",
       "group": "national",
-      "title": "Yunanistan'dan AB'de bir ilk! 15 yaş altına sosyal medya yasaklandı",
-      "link": "https://www.milliyet.com.tr/dunya/son-dakika-yunanistandan-abde-bir-ilk-15-yas-altina-sosyal-medya-yasaklandi-7837682"
+      "title": "Polisten kaçarken 2 araca çarptı! Ehliyetsiz sürücü ve araç sahibine 421 bin lira ceza",
+      "link": "https://www.milliyet.com.tr/gundem/polisten-kacarken-2-araca-carpti-ehliyetsiz-surucu-ve-arac-sahibine-421-bin-lira-ceza-7837833"
     },
     {
       "paper": "Milliyet",
@@ -330,12 +336,6 @@
       "group": "national",
       "title": "Konya'da çöken binada 3 kişi hayatını kaybetmişti: Yapı denetim sorumlusu tutuklandı",
       "link": "https://www.milliyet.com.tr/gundem/konyada-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu-tutuklandi-7837760"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "İstanbul Havalimanı'nda operasyon: Korse yeleğin altından kilolarca uyuşturucu çıktı",
-      "link": "https://www.milliyet.com.tr/gundem/istanbul-havalimaninda-operasyon-korse-yelegin-altindan-kilolarca-uyusturucu-cikti-7837755"
     },
     {
       "paper": "Milliyet",
@@ -384,6 +384,42 @@
       "group": "national",
       "title": "Zenginleri ‘inek gibi sağdı’, jet özür geldi",
       "link": "https://www.milliyet.com.tr/ekonomi/zenginleri-inek-gibi-sagdi-jet-ozur-geldi-7836531"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Körfez Basket'ten nefes kesen geri dönüş",
+      "link": "https://www.cumhuriyet.com.tr/spor/korfez-basket-ten-nefes-kesen-geri-donus-2569950"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Al Hilal, Ronaldo'lu Al Nassr'ı devirdi",
+      "link": "https://www.cumhuriyet.com.tr/spor/al-hilal-ronaldo-lu-al-nassr-i-devirdi-2569949"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "2027 EKPSS tercih ekranı açıldı mı? ÖSYM EKPSS tercih tarihleri ve kadroları belli oldu mu?",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/2027-ekpss-tercih-ekrani-acildi-mi-osym-ekpss-tercih-tarihleri-ve-kadrolari-belli-oldu-mu-2569947"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Şanslı numaralar belli oldu: 1 Ocak 2027 Milli Piyango On Numara kazandıran numaralar açıklandı!",
+      "link": "https://www.cumhuriyet.com.tr/yasam/sansli-numaralar-belli-oldu-1-ocak-2027-on-numara-kazandiran-numaralar-aciklandi-2569941"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Avrupa'da yılbaşı gecesi olaylı geçti! 4 kişi öldü, 450'den fazla kişi yaralandı",
+      "link": "https://www.cumhuriyet.com.tr/dunya/avrupa-da-yilbasi-gecesi-olayli-gecti-4-kisi-oldu-450-den-fazla-kisi-yaralandi-2569943"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "İngiltere, İran'daki personelini geri çekti",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/ingiltere-iran-daki-personelini-geri-cekti-2569940"
     },
     {
       "paper": "Cumhuriyet",
@@ -458,40 +494,10 @@
       "link": "https://www.cumhuriyet.com.tr/yasam/2027-de-ilk-cemre-ne-zaman-dusecek-ilk-cemre-nereye-dusecek-2569918"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Çay saatlerinin yeni gözdesi: Ankara sarması tarifi",
-      "link": "https://www.cumhuriyet.com.tr/gurme/cay-saatlerinin-yeni-gozdesi-ankara-sarmasi-tarifi-2569917"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Futbol dünyasını yasa boğan ölüm: 24 yaşında hayatını kaybetti",
-      "link": "https://www.cumhuriyet.com.tr/spor/futbol-dunyasini-yasa-bogan-olum-24-yasinda-hayatini-kaybetti-2569916"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Yeni yılın ilk dizisi Hamal ekranlara geliyor: 1. bölüm ne zaman, saat kaçta, konusu ne?",
-      "link": "https://www.cumhuriyet.com.tr/tv-rehberi/yeni-yilin-ilk-dizisi-hamal-ekranlara-geliyor-1-bolum-ne-zaman-saat-kacta-konusu-ne-2569915"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Elektrikli bisikletiyle 1,5 metreden beton zemine düştü! 34 yaşındaki adam hayatını kaybetti",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/elektrikli-bisikletiyle-1-5-metreden-beton-zemine-dustu-34-yasindaki-adam-hayatini-kaybetti-2569914"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Yeni sezonlar ve merakla beklenen filmler geliyor: Netflix'in Ocak 2027 takviminde neler var?",
-      "link": "https://www.cumhuriyet.com.tr/kultur-sanat/yeni-sezonlar-ve-merakla-beklenen-filmler-geliyor-netflix-in-ocak-2027-takviminde-neler-var-2569911"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Konya'daki bina faciasında yeni tutuklama! Yapı denetim sorumlusu cezaevine gönderildi",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/konya-daki-bina-faciasinda-yeni-tutuklama-yapi-denetim-sorumlusu-cezaevine-gonderildi-2569913"
+      "title": "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası",
+      "link": "https://www.trthaber.com/haber/gundem/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-968811.html"
     },
     {
       "paper": "TRT Haber",
@@ -594,12 +600,6 @@
       "group": "national",
       "title": "İlkokul öğrencilerinin KAAN sevinci",
       "link": "https://www.trthaber.com/haber/turkiye/ilkokul-ogrencilerinin-kaan-sevinci-968794.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Dünyanın ruhumun ruhu sözleriyle tanıdığı Gazzeli Rim'in babasından Türk halkına teşekkür",
-      "link": "https://www.trthaber.com/haber/dunya/dunyanin-ruhumun-ruhu-sozleriyle-tanidigi-gazzeli-rimin-babasindan-turk-halkina-tesekkur-968793.html"
     },
     {
       "paper": "NTV",
@@ -952,14 +952,14 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te oraya giden ilk 1.000 kişi hediyeyi alacak - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlRBZDFuXzc3cEVGWFIwTzU5Vkd5RzRvV3AtV0pXZlNxU3dDVWU0QjRPRDJKMHlDS2FJUmRkclpkaTRXYUx6eWZiUC1obVNIem94TVQwUDB3dDlFaEhCX1drajA4QVNxOFRhX29ZSGN0bXkweThFeUctN1VPQ1JzTVMzNzRKdTRvMXRWdDZDc0luVDFuZnlJTkVkQ25LdXNNalHSAacBQVVfeXFMTXdoVG9PQVBOdEdlZnNRZlI0YVJqV2FiczkxdXY3dmtmWWMyRGxXY2w4aktPbGlPcEN4M2VSUkxHMnRpNWtheGRjcmZPS0plQ2QzX0pERV94ZVViZ1ZmX1dnLTRYTnBqVnlEeGhPQW02cmxhZjJfX0NleHgzVWhKT3JuVEc1U0hlRlp1TE10MnpVQ01RcnZfcXF6RGxJeFB3dmR2NGFrV0k?oc=5"
+      "title": "SON DAKİKA! Gaziantep FK'da Volkan Demirel'i yıkan karar! - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVdTWVc2WVlQM0lwMEZ1UDA4dzIxcTQ1anhUUEdlQ01aSThpZlA0ejRjZkd4UFNscmVuQ292a241SUNzUl9RZmJIMXg1QWVmY0xCejFRR3AxUXRmT2pmUC1QYjVfUjg3ZkZMWUk3YWN0eEhZRC1paDI5VDR6SFl2dEV4U1JUclNqNjdzZGx4S05ISFA3TFRTQ2JsaHFIeTlaU0HSAacBQVVfeXFMTXh3TGk3VG9jdHBPc0hFUjh6LWhWa0djbkZVQmZXRm41M1VOMTRVcTM5T29iU3g3aHBoYk0zbXJDb3d1eEduTmVYVDhNQ1BaRTRyX2RndVJOZDJxNzFQdW16LXMwTnl0Y2k1NjRUNmNGUGZscmw1dFREYlF6MFdrMWQwMUE0N0ZTYjZIdnFnWGZfcTZGM18waDFDa29OZ2tlV1gxT3ZqSTg?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "SON DAKİKA! Gaziantep FK'da Volkan Demirel'i yıkan karar! - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVdTWVc2WVlQM0lwMEZ1UDA4dzIxcTQ1anhUUEdlQ01aSThpZlA0ejRjZkd4UFNscmVuQ292a241SUNzUl9RZmJIMXg1QWVmY0xCejFRR3AxUXRmT2pmUC1QYjVfUjg3ZkZMWUk3YWN0eEhZRC1paDI5VDR6SFl2dEV4U1JUclNqNjdzZGx4S05ISFA3TFRTQ2JsaHFIeTlaU0HSAacBQVVfeXFMTXh3TGk3VG9jdHBPc0hFUjh6LWhWa0djbkZVQmZXRm41M1VOMTRVcTM5T29iU3g3aHBoYk0zbXJDb3d1eEduTmVYVDhNQ1BaRTRyX2RndVJOZDJxNzFQdW16LXMwTnl0Y2k1NjRUNmNGUGZscmw1dFREYlF6MFdrMWQwMUE0N0ZTYjZIdnFnWGZfcTZGM18waDFDa29OZ2tlV1gxT3ZqSTg?oc=5"
+      "title": "Gaziantep FK Trabzonspor'un kalecisini istiyor - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVFhZDk1S1MxMzJPbmNOOXdFaFVyQVViTEtpOUhjckM1QkxyRm5BRlhxcTVKamVYWmFVd0FqeU5xM21TV3ZPeG9EYVdpWkZVLWZpOFRSMG1ObGs3NWc3S0pwRm5FYXV5OVpCby1aS01CcVktN1FfeV96OUtzTHFFMnJyMW1BWVhJUFJjYnA2b2owSVlQNUNZ0gGcAUFVX3lxTE9veVFRVlJnYlhFUkhLOEJGcTNxVndEYjhYV2czZW5SdXZtZTR6NndmUS12a3FUNlNpUEo3ZExUUl9UaXd1Ukdyd1JvS1FWclRQTTcxSVNpWGxzc2gzLUxZUHBWdFNfRGc1WTIwVFg5X1E4YmlFNnU2dDM3c082cFBSLWFJMm13cEo1SkRoQVllbWx4OWdienNHSkh5bA?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -970,14 +970,14 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep Valisi Akkoyun duyurdu - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVWlfemZxWFVEN1lIRHA1WFVYMkRrMHJVM1JORktuUHVYbzN1LUNBQUVTQ3lRQldEaHd5OHVIQW1fekRZMkliajBBTmFsMXdJVEI0TVFkdUJJc1VIdHZqdldBUVBWSF9JVHMwRllGeWl1bk9EQUhaMkdIcmI0VWh6c2wzc2tlUdIBiwFBVV95cUxNX1dyVHZvX3RZazRNdGdTSEZDYUtNVTFsaEZGM0cwUXJrVzBSa25RdE4xdmllZm4xei1DUXViWkdOUE1IUkxCaHpaUEM1bGE4Y3pId2h5Ti1NVlM1c0Q4b1VxUy1ESmFVNlN1SGl0S2JxYkFTakVnR2ZaTWhBN3FudVRzOXpLRl9oQXE4?oc=5"
+      "title": "Yılmaz, AK Parti Genel Merkezi'nde projelerini anlattı - Habertürk",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlpfdmYxaTlmM1lzWUdRZ0FoTFlscU92dWNfZlEwXzl0c3BQZEJ3OFlrY1B5TFhVUE12R05ESV9pYmNOOEVYVlJId1ZIRTRPSFNJWWRwNjNSMjlfczZadHdJMlRIWE1kUjBFb0RmRmY4Smk0MHZhd040Zi14STlKSF8yMWlfcFVrQmZHMkpqbTZMVER3MW0xcTk4Nl82dngxdU9CcWVqSGE3ekphUjZLeTI3UzhaT2FZcXlv?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Yılmaz, AK Parti Genel Merkezi'nde projelerini anlattı - Habertürk",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlpfdmYxaTlmM1lzWUdRZ0FoTFlscU92dWNfZlEwXzl0c3BQZEJ3OFlrY1B5TFhVUE12R05ESV9pYmNOOEVYVlJId1ZIRTRPSFNJWWRwNjNSMjlfczZadHdJMlRIWE1kUjBFb0RmRmY4Smk0MHZhd040Zi14STlKSF8yMWlfcFVrQmZHMkpqbTZMVER3MW0xcTk4Nl82dngxdU9CcWVqSGE3ekphUjZLeTI3UzhaT2FZcXlv?oc=5"
+      "title": "Başkan Şahin: 2027, her yönüyle Gaziantep'in yılı olacak - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW9QdlRBcXlqY1NjV1ZUUE03T1ZESHhTbXREWEw3cllZcWZGQWxITUZLYzZidVRjUnJFQkc3ZGtaRGY5SWpVdGJnWHpXcjF2VWNwZFI5MVdTYUdaVWZQQ3dJRkIwQVJPZmlGNm1NX1h3bFRScWMydGZOTFFtQWVpOF9fRUFKOGptN2tXVlVRUmg5dXJGc0Zpbi1B0gGqAUFVX3lxTE9COVVNRzFrWjdmelpCVW0tc2xYZXV1VVFEWGxmcXpJcGRoMnhkTnktWUl6VFduZUNrVjEzTWpFS21ZdTg4TU5RQk9pTGt2NENUQkUzRVJyMjdmcDZRRUdtUThjNUUzLWRxQTBUWi1uV1pLS21sLXpjYWhmMU9KajFsZ1c0cHJMaG44WE1US0tLSFdVWTRYTDlsaXhubEV1V1ExLVRqQkZEempB?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1012,14 +1012,14 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te yeni yılın ilk bebeği 10 yıllık hasreti bitirdi - 61SAAT",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUEJJb0FGblU3ZlNaZWhXS2ZkSjBxSUY2V2ZSWDI1YmNZMnRMeHJDZzRZaHViSVU0bG8weS1GZFRCbldxYTFQMm1BaHBJMGtXWkpsLUtqZzRFT0hvd2lLZUtzTWNjbFlNZGdMMF80OWNiQnpXSDNOM1g4ZTBRaTgtYkhHVjZJcTlQb3c?oc=5"
+      "title": "Gaziantep'te oraya giden ilk 1.000 kişi hediyeyi alacak - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlRBZDFuXzc3cEVGWFIwTzU5Vkd5RzRvV3AtV0pXZlNxU3dDVWU0QjRPRDJKMHlDS2FJUmRkclpkaTRXYUx6eWZiUC1obVNIem94TVQwUDB3dDlFaEhCX1drajA4QVNxOFRhX29ZSGN0bXkweThFeUctN1VPQ1JzTVMzNzRKdTRvMXRWdDZDc0luVDFuZnlJTkVkQ25LdXNNalHSAacBQVVfeXFMTXdoVG9PQVBOdEdlZnNRZlI0YVJqV2FiczkxdXY3dmtmWWMyRGxXY2w4aktPbGlPcEN4M2VSUkxHMnRpNWtheGRjcmZPS0plQ2QzX0pERV94ZVViZ1ZmX1dnLTRYTnBqVnlEeGhPQW02cmxhZjJfX0NleHgzVWhKT3JuVEc1U0hlRlp1TE10MnpVQ01RcnZfcXF6RGxJeFB3dmR2NGFrV0k?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "SON DAKİKA: Gaziantep'te yaşlı adam evinde ölü bulundu.. - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0s4TnRtWGZlVWJfUUVqSVc1Tm9oOUFhWjBLMEdIMXZtMV9xYks1amZDSVZBOFNXaHJVZm4yY3pLZnBqeVpQLXIyTWVHLUJMWnU0QnNETlYyUVRjNFJybGs5Nmt4aWszVUt4dHpNRm9Qek9HOFluYTBNVld4bWR5OC1aTkdaZHhrODZkSGNSVHV4ZVNDZmYxMW5xV29WUzJr0gGmAUFVX3lxTE56cWo3RUk3V0dLTnhiRUZrdEF1aXNCNW5zeHRyVjZXSXdUdWRnZExzOFdzTU12WUhVNkEwTWtnb1N5NG5QQ2xMd1Y5b1VORy1pUVUyckhtd1dVUlNRNlBkekVGMGpTRjJOd2FMSi1IRHlPSFRKSXFGSW5BdWE0M1FnZ0xKSk5CazdoTTg2ck1Ha0pGMk1uYkRpY2x5czRnV01FR2FNSUE?oc=5"
+      "title": "Gaziantep'te yeni yılın ilk bebeği 10 yıllık hasreti bitirdi - 61SAAT",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUEJJb0FGblU3ZlNaZWhXS2ZkSjBxSUY2V2ZSWDI1YmNZMnRMeHJDZzRZaHViSVU0bG8weS1GZFRCbldxYTFQMm1BaHBJMGtXWkpsLUtqZzRFT0hvd2lLZUtzTWNjbFlNZGdMMF80OWNiQnpXSDNOM1g4ZTBRaTgtYkhHVjZJcTlQb3c?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
