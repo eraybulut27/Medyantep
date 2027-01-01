@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:32:33.573713+00:00",
+  "updated_at": "2027-01-01T22:06:28.932815+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -172,6 +172,12 @@
     {
       "paper": "Sözcü",
       "group": "national",
+      "title": "Beşiktaş büyük aşama katetmişti! Fenerbahçe gece yarısı devreye girdi",
+      "link": "https://www.sozcu.com.tr/besiktas-buyuk-asama-katetmisti-fenerbahce-gece-yarisi-devreye-girdi-p395558"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
       "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
       "link": "https://www.sozcu.com.tr/rusya-ukrayna-arasindaki-ateskes-sona-erdi-p395556"
     },
@@ -272,12 +278,6 @@
       "link": "https://www.sozcu.com.tr/arda-guler-i-isyan-ettiren-olay-collere-getirdiler-internet-yok-p395523"
     },
     {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Başakşehir'in golcüsü Bundesliga yolunda! Bonservis bedeli belli oldu",
-      "link": "https://www.sozcu.com.tr/basaksehir-in-golcusu-bundesliga-yolunda-bonservis-bedeli-belli-oldu-p395521"
-    },
-    {
       "paper": "Milliyet",
       "group": "national",
       "title": "Güney Kıbrıs'ta İsrail alarmı! Rum basınından çarpıcı analiz: Sessiz işgal",
@@ -310,6 +310,12 @@
     {
       "paper": "Milliyet",
       "group": "national",
+      "title": "Vali Demiryürek'in sosyal medya hesabına erişim engeli getirildiği iddiasına ilişkin açıklama",
+      "link": "https://www.milliyet.com.tr/gundem/vali-demiryurekin-sosyal-medya-hesabina-erisim-engeli-getirildigi-iddiasina-iliskin-aciklama-7837894"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
       "title": "Anadolu Otoyolu'nda tahıl yüklü iki tır çarpıştı: 2 kişi ağır yaralandı",
       "link": "https://www.milliyet.com.tr/gundem/anadolu-otoyolunda-tahil-yuklu-iki-tir-carpisti-2-kisi-agir-yaralandi-7837867"
     },
@@ -330,12 +336,6 @@
       "group": "national",
       "title": "Bakan Çiftçi'den Mucur Belediyesinde memur alımına ilişkin iddiaların incelenmesi için talimat",
       "link": "https://www.milliyet.com.tr/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-7837816"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Yer: Antalya! Elektrikli bisikletiyle 2 metreden düşüp hayatını kaybetti",
-      "link": "https://www.milliyet.com.tr/gundem/yer-antalya-elektrikli-bisikletiyle-2-metreden-dusup-hayatini-kaybetti-7837768"
     },
     {
       "paper": "Milliyet",
@@ -384,6 +384,12 @@
       "group": "national",
       "title": "Zenginleri ‘inek gibi sağdı’, jet özür geldi",
       "link": "https://www.milliyet.com.tr/ekonomi/zenginleri-inek-gibi-sagdi-jet-ozur-geldi-7836531"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Kayseri’de bağ evindeki konteynerde yangın: 1 ölü",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/kayseri-de-bag-evindeki-konteynerde-yangin-1-olu-2569969"
     },
     {
       "paper": "Cumhuriyet",
@@ -488,10 +494,22 @@
       "link": "https://www.cumhuriyet.com.tr/dunya/avrupa-da-yilbasi-gecesi-olayli-gecti-4-kisi-oldu-450-den-fazla-kisi-yaralandi-2569943"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "İngiltere, İran'daki personelini geri çekti",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/ingiltere-iran-daki-personelini-geri-cekti-2569940"
+      "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
+      "link": "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Guterres'in veda raporunda GKRY'nin ateşkes ihlalleri yer aldı",
+      "link": "https://www.trthaber.com/haber/dunya/guterresin-veda-raporunda-gkrynin-ateskes-ihlalleri-yer-aldi-968819.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "New York Post: Trump, İran'a karşı yeni hava saldırılarına yeşil ışık yakabilir",
+      "link": "https://www.trthaber.com/haber/dunya/new-york-post-trump-irana-karsi-yeni-hava-saldirilarina-yesil-isik-yakabilir-968818.html"
     },
     {
       "paper": "TRT Haber",
@@ -582,24 +600,6 @@
       "group": "national",
       "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
       "link": "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "ROKETSAN 2026'yı küresel başarı ve rekorlarla kapattı",
-      "link": "https://www.trthaber.com/haber/gundem/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti-968802.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
-      "link": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Tuzla'da kaçak silah imalathanesine operasyon",
-      "link": "https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html"
     },
     {
       "paper": "NTV",
@@ -946,38 +946,44 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
+      "title": "SON DAKİKA ! Gaziantepli Holding patronu tahliye edildi - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlZibG45R01VWXJrQ0dmdk9zazlyM0V6V3VwN3pvd1Faak8xRDlDcVY2SzRZWEVNWm52SGtQMjdlbDA3QnRydXk4b29hbG5KNzQ1VzVfakhUdkFKYlFpRkZib193OXNSOWw5TU9JWTJ5eF8tU1E0RUU1aVNmM3NMdV81QVdxRXY2UWt3VDIxaEYzZjhZNFhraUJhdkRnVlhOMkHSAacBQVVfeXFMTVVrNnROUFF4eUNmU3F1LTF2RWxYcFpscjVQUHNjUHpYdmRuT3lTMnA5U1JwUFNmSlFMSkhfWS1VWTFNckdhZ3FLcHg1NXNWS2x5RkdvbDNvNmRoOFVQRnZocFlUZFZmVlpZeGNtVFdiZmc4TlpLZ2JnRDJDa2xYd0xnWDhkUHdUTGwwWElncjluelVRY2Y4V01lcXVjVC1VMldLcU1UOTg?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
+      "title": "Gaziantep’te Yılın ilk kanlı olayı: 2027'ye Acil Servis'te girdi - Gaziantep Haber",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDkwa3lkenNDTHRheGVxdjFsQ1F6YlkwN1hEeEJQQTRTMVdNZklGeEc5SmQ2WU5sNDRQeU9WSDZGVTAySXljaWpOcllnUVQyNHJxc0dCOFhFRk9vbVBJTWgzdGxPVU8tdWpmaWhRLUM1WUMzTWdUX19jMDA3RW9wR3AyajlxTnFkbXlyTVdiVDlXOGZZajFRN3NCVmFDQzDSAZwBQVVfeXFMT2R1YjVwWnhyUWQyWU5JQzFBbXNkd0wzWFc4RlF3QWhCNmFJWnlaNjQzQ3FJNF9uanNxV21JUkRQMUFJVWsyMDFDLWZjT2tSeGdkUDZyTHQyZE95VmNFTlNoQ3AtX2taRGxMbmljWTVjcENuUl9TbHdxSFY5dEwxUkh5OFZ4ZEFGa29WYkQ1cmw1Y0VMT0ZPNlc0TU5w?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
       "title": "Gaziantep Belediye Spor Kulübü'nden 2026 yılında 701 sportif başarı Yetenek kaşifi projesi ile 24 bin 500 çocuğa ulaşıldı - Habertürk",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2FkQ1BvV3g5Y1JBVTYwQTNEX3IwUExBX0JZY29qUHpFLUNYS1NDTC11SElCN3lFQm1JOFZidHI2WlgyaHJzNkIzQVJDTDFwSEZFN09Kd1BZYmRiQko1bW5vSlpmeTAwQjBqZUJoa3dJUk5La1puZnVUc2pVM0ZNNXZ4SlA4R054YTV1MzdBWlVRYkNKYjA2NDQtbDNMUFBHN0o5SmJTUFo1WlhhbGEtR2ZQZ2llQWYxZ1JObzJpZmJCZ0F3MGtfVkVNOXlqaXplbGY5TlpWYU4tdktuV2ptNVpHbk92c3Fza1UwLQ?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "SON DAKİKA! Gaziantep FK'da Volkan Demirel'i yıkan karar! - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVdTWVc2WVlQM0lwMEZ1UDA4dzIxcTQ1anhUUEdlQ01aSThpZlA0ejRjZkd4UFNscmVuQ292a241SUNzUl9RZmJIMXg1QWVmY0xCejFRR3AxUXRmT2pmUC1QYjVfUjg3ZkZMWUk3YWN0eEhZRC1paDI5VDR6SFl2dEV4U1JUclNqNjdzZGx4S05ISFA3TFRTQ2JsaHFIeTlaU0HSAacBQVVfeXFMTXh3TGk3VG9jdHBPc0hFUjh6LWhWa0djbkZVQmZXRm41M1VOMTRVcTM5T29iU3g3aHBoYk0zbXJDb3d1eEduTmVYVDhNQ1BaRTRyX2RndVJOZDJxNzFQdW16LXMwTnl0Y2k1NjRUNmNGUGZscmw1dFREYlF6MFdrMWQwMUE0N0ZTYjZIdnFnWGZfcTZGM18waDFDa29OZ2tlV1gxT3ZqSTg?oc=5"
+      "title": "Gaziantep FK'ya Fenerbahçe'den 3 futbolcu geliyor - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUtiZXo1ZlVlUFYtNHBhTTJxeWdIUTdBczZUTWhVRFNJaEtsanRkVTUzVmF3Z3dEY2M3X0M1VUc0SkdxRHEwQnlwQkRkUnlwblV3Qy1Ock9kNTBCdGlIZklBblpQWF92N0VtaE1HOHlFS2ZLUUk5WURwLU01TTJGbHdQUU85WVZGVjA0eC10SGRSenNMd1NDVDVn0gGfAUFVX3lxTE1SUVg1WmhaTUt0TlBqWlIwVzlleDNGSDdtU1BwS0YtMHRrQm1jZHN5bkdxZ3d4WEN4WW9INmpWSS1HMTFNdlF2VHkyeVYxRThENEFjTmU2bEZMYnFCOW8zeGVlVFEwbTVvZHRrWS1iY0JETzlTTHl2dXJkRmlaR3lWNFZoNlJlMFZycnlWNkF2bjZicmFLOVNvQUFmWmlqdw?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te 10 dakikaya inecek - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHdyY0RFME8wUzhmRVZUU29lekQzM2RZVlFlaWFETG4wTHhwNDQwbUhxcmxUU3Nfd09uM3owbDdYblJSUzlWX0UwcEZSZ1VFUnRWZkJHeXVIVF9Tc0FIQ3NicXdYYU5hc3pSMmhkeHctZ2JNUVNjUVotWmtLdGJ4VnVrWdIBiAFBVV95cUxOczczRXFsZ1hNTGxZeG9IdzZZeGZmM0NFZnZHNDhWTG1rbmdJWlFwamRyTlRHN2F2Z1YzdzZsWDllV0VMYzVjMW1KY3hsQ1Z5UlAzMWJmNkI1WGNpMTRiZGEwSmVxZGdsMkp1R3NIZTBzNlE1RUhQd3p4QlhLZ1JnOTVWTXFia0hO?oc=5"
+      "title": "Gaziantep FK'da kasaya ilk para girdi - Gaziantep27 Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JaHAwN1RxbFRxUk42UW52V3BqRGg1MmVDWFFKLVdWa193NV9RVzd3Y0pNT2dveUJmakJ2dlZ0Mm9FTkdCd2pFanlUajRBY0tHVHZRdEpoVkdVdjFSOFdRT180dC1uSFFkZDJxa215LW5tZw?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
       "title": "Gaziantep'in 2026 gurur tablosu! Japonya'dan Avrupa'ya ödülleri topladı - Haber 7",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWY5d1hLaUVSRXFDUEVzek9pdzhReHA5WHFZU1g1ZF9HbnRVTlZyLXhFZmh0LU1sZUhzSWZfQlduUjM3bUUzN0s5dXlMS1dXV0dfelpfTGJKN29CZ0lBRFBFeS1rTWlIZGlYUXpCU0V0ODYzLThueTZ2YzNLVUozb0J5a25hUWsteHp6RldIaW5CWWFlRlIteFhINUxFclE0bG5Nb1Z4ZWJwdnFGT0U2WE9TdnhoTmPSAboBQVVfeXFMTUtiekFhTmtLV2RsYzNpRkY2aUZrX0wwMzF0TGZrTDFDdkxheU9sX1loS2V3Rm96cDljeUlpLWxIQXlmaHVUVUZHSldWYlBkaWdZNVA1NlZrQ05mUHc1Tm9sNE9kd1BVU01fd1pjTENwOUNaMUhabk9ZNkxRMlhvSFdyYXRWWnZURVc3ZEFFQ1RxU0NGbHdfaUsyU3Rqc0xPZmR2enZYOFZkaExiXzdjNHktR3lvTlZadkJB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEszejY5b25MZjVuRkZBZXlBZEl2M3J4cjFwM1VkQlVxR21ncU5XSEM0NW91TXhoUThjWkMycEMxbFJiZkpLS3lSQ25YX3EzeW5pbWNLR2w1czVrR0Z4VjJrNE9KSDExUVFjc3pIT05PWlk0MVJqM09IYTQtWi1QUHVxQlUxRXBEV3ZXbV9mZ3lvbWpvT3ZOcnJ0ZWlsSmhJWEdCSzdVLWtzczBoNy0waVpQZDhIMENrVzdpbVd6WTJveVR0bWfSAboBQVVfeXFMTUtiekFhTmtLV2RsYzNpRkY2aUZrX0wwMzF0TGZrTDFDdkxheU9sX1loS2V3Rm96cDljeUlpLWxIQXlmaHVUVUZHSldWYlBkaWdZNVA1NlZrQ05mUHc1Tm9sNE9kd1BVU01fd1pjTENwOUNaMUhabk9ZNkxRMlhvSFdyYXRWWnZURVc3ZEFFQ1RxU0NGbHdfaUsyU3Rqc0xPZmR2enZYOFZkaExiXzdjNHktR3lvTlZadkJB?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
       "title": "Yılmaz, AK Parti Genel Merkezi'nde projelerini anlattı - Habertürk",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTlpfdmYxaTlmM1lzWUdRZ0FoTFlscU92dWNfZlEwXzl0c3BQZEJ3OFlrY1B5TFhVUE12R05ESV9pYmNOOEVYVlJId1ZIRTRPSFNJWWRwNjNSMjlfczZadHdJMlRIWE1kUjBFb0RmRmY4Smk0MHZhd040Zi14STlKSF8yMWlfcFVrQmZHMkpqbTZMVER3MW0xcTk4Nl82dngxdU9CcWVqSGE3ekphUjZLeTI3UzhaT2FZcXlv?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Başkan Şahin: 2027, her yönüyle Gaziantep'in yılı olacak - Haber 7",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW9QdlRBcXlqY1NjV1ZUUE03T1ZESHhTbXREWEw3cllZcWZGQWxITUZLYzZidVRjUnJFQkc3ZGtaRGY5SWpVdGJnWHpXcjF2VWNwZFI5MVdTYUdaVWZQQ3dJRkIwQVJPZmlGNm1NX1h3bFRScWMydGZOTFFtQWVpOF9fRUFKOGptN2tXVlVRUmg5dXJGc0Zpbi1B0gGqAUFVX3lxTE9COVVNRzFrWjdmelpCVW0tc2xYZXV1VVFEWGxmcXpJcGRoMnhkTnktWUl6VFduZUNrVjEzTWpFS21ZdTg4TU5RQk9pTGt2NENUQkUzRVJyMjdmcDZRRUdtUThjNUUzLWRxQTBUWi1uV1pLS21sLXpjYWhmMU9KajFsZ1c0cHJMaG44WE1US0tLSFdVWTRYTDlsaXhubEV1V1ExLVRqQkZEempB?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1028,12 +1034,6 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmNTT05vZXRLYjRLamZ2dXM1ZklmQWFKYmwzbHp5aDZQOThBcXB1QWRGVmZldXQtOVBRNUw5NFZJQXNBQUVOSnBWV3ZpV1hQVlZEZFRraFgzRk1NdXJyV0VBd21LMzlRZW14VU9HUmpoYl93ZlotQ1JqVTNZYTRielp3XzIzbFptblhmcEgxZkY3b3ZXcU9sSHBRQjRwMjd0M0NjMTh6c2FvVG9kZWpCLVVrQ0pUVkpwQXg1a3V3?oc=5"
     },
     {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
-      "title": "Gaziantep'te öğretim üyesi, üniversitenin bahçesinde ölü bulundu - NTV Haber",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWnB4dkNISURVYkhOZEY4YllEOHg0dUFTajZnVllHQ1dDVG50aG5LWjlUMEFSbGNLX0RjYVU2czJ3VVhSMjRaazhKVURhbmVyTzB1bnZJUzVINld0c25LVnl5djRVS3d3ZHpyVFN0bV9oTkRyMS13Nll0cFIzWUF6NkxvRWFHbmdodTQtNUxySVhkLXF2cVU1RDhCd0k3UWhLVWJTREpKc2lNN2VQSFlMR1pBck0yQmNwUHc?oc=5"
-    },
-    {
       "paper": "Araban gündemi",
       "group": "local",
       "title": "Hasan Altun'dan yeni yıl mesajı - Habertürk",
@@ -1072,14 +1072,14 @@
     {
       "paper": "Araban gündemi",
       "group": "local",
-      "title": "Gaziantep Araban Belediyesi 5 İşçi Alacak - Memurlar.Net",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEQzS3V2ZDVHWndtVDhJTTN4TDNBb3ItS1JEOGJRSXJ6ekpZN1A1RFlQLWRVTVVwbHpoODNvclN0S190d2ZuU1U2X093V1ZWMW1lbG9UNlhYUjk3N3I1SWpmYkhISGtEenU5alB6S0ZNZzhfaXZvMjVYQWR3TGlOSjNYNkhPR3dkS3fSAY8BQVVfeXFMUG9kdnlNdENMQndEYnQ5SXlJMEN5SWJkZjRJR3RCdTFsMUtLTVI2RzEyRm9qQWdKcDNCNDF0VTExWG1UYmJBMW0zMEtIUkxxTnRGb1BfVEg1VXA4TVkyeEZId091Sm96NTNMeWdRRlcxWkdkSnEwZ0F4NHo0QjhmNzRnc0I4STF6QTZMYXAtUU0?oc=5"
+      "title": "1 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KQWxLdEwtY3VZMFBESE9Zazc0NlhBYXI5a0hXYjE0NWM0UEl4Qm42dXd5NGZ6TmZnZkxwZ3M0RkZUSzJ0OEtpQjNSbkVPXzB3QkJHZ3FhWTdLb0syMEJhMFhEbGxsY042YVhGZEFQcHJFSC1ZUEN3RjVuWnRUQQ?oc=5"
     },
     {
       "paper": "Araban gündemi",
       "group": "local",
-      "title": "1 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KQWxLdEwtY3VZMFBESE9Zazc0NlhBYXI5a0hXYjE0NWM0UEl4Qm42dXd5NGZ6TmZnZkxwZ3M0RkZUSzJ0OEtpQjNSbkVPXzB3QkJHZ3FhWTdLb0syMEJhMFhEbGxsY042YVhGZEFQcHJFSC1ZUEN3RjVuWnRUQQ?oc=5"
+      "title": "Gaziantep Araban Belediyesi 5 İşçi Alacak - Memurlar.Net",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEQzS3V2ZDVHWndtVDhJTTN4TDNBb3ItS1JEOGJRSXJ6ekpZN1A1RFlQLWRVTVVwbHpoODNvclN0S190d2ZuU1U2X093V1ZWMW1lbG9UNlhYUjk3N3I1SWpmYkhISGtEenU5alB6S0ZNZzhfaXZvMjVYQWR3TGlOSjNYNkhPR3dkS3fSAY8BQVVfeXFMUG9kdnlNdENMQndEYnQ5SXlJMEN5SWJkZjRJR3RCdTFsMUtLTVI2RzEyRm9qQWdKcDNCNDF0VTExWG1UYmJBMW0zMEtIUkxxTnRGb1BfVEg1VXA4TVkyeEZId091Sm96NTNMeWdRRlcxWkdkSnEwZ0F4NHo0QjhmNzRnc0I4STF6QTZMYXAtUU0?oc=5"
     }
   ]
 }
