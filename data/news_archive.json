@@ -465,5 +465,45 @@
       "Türkiye Siyaset"
     ],
     "trend_score": 1
+  },
+  {
+    "id": "17fe6839252174541f7d",
+    "title": "Mehmet Kaya’dan Kaymakam Bilir’e hayırlı olsun ziyareti - İhlas Haber Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0hEZzJLb19wdk9uRE1Cb2pZSUtjQzZJQWpIRFhrbDZUZ2pvdm4yZlpWV3Mza1Y1NTlyYzNKcWxVWmsxbmFZZllMVlgtcE1rU1BuTnZOZS0xRjV4anNZY1VjamFiZUhrd2FuOW9SYmdmaWdLaEZZZm5SWlpQSFRNd0JZaHFyRUhnSmlrQS03T1VsanozaFUxcmdrNTFzcUQ4RXZjNXlXZ3FaNWc?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "",
+    "image_url": "",
+    "video_url": "",
+    "image_last_attempt": "",
+    "image_attempts": 0,
+    "fallback_last_attempt": "",
+    "fallback_attempts": 0,
+    "fallback_version": "2",
+    "date": "Fri, 25 Dec 2026 07:01:34 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-31T13:54:53.802333+00:00",
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
+  },
+  {
+    "id": "c790dcd5f9b4c8be5247",
+    "title": "Gaziantep’te Görev Değişikliği: Şehitkamil ve Araban Kaymakamları Değişti - Narkoz Haber",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTFFV0p2RGd2QktJS1BCSGI3SEtIdHRDSmZSbTZDZi1KY2I3RXhOdVZBek94ZjVveG9MbE5udVJCbXBONk9OM3pXRHlQTDZzT0EtTERjdU5wa1RqakJwRFphU3lJSGdWV1BDcG1EMkV5bGVaRmsxZ2ZWanN5RDQzci1NWjNib3JrVkNKVHVKM3BSZU9jUXlTSVFBQ1hiSENnWEE?oc=5",
+    "source": "Araban Haberleri",
+    "category": "Araban",
+    "district": "Şehitkamil",
+    "image_url": "https://www.narkozhaber.com/wp-content/uploads/2026/04/son-dakika.jpg",
+    "date": "Fri, 25 Dec 2026 06:51:12 GMT",
+    "status": "approved",
+    "collected_at": "2026-12-30T03:35:47.773107+00:00",
+    "image_last_attempt": "2026-12-30T23:27:49.595735+00:00",
+    "image_attempts": 1,
+    "trend_sources": [
+      "Araban Haberleri"
+    ],
+    "trend_score": 1
   }
 ]
