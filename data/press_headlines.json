@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:47:39.231600+00:00",
+  "updated_at": "2027-01-02T00:17:13.220214+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -388,6 +388,18 @@
     {
       "paper": "Cumhuriyet",
       "group": "national",
+      "title": "İran Başsavcılığından 10 maddelik savaş uyarısı: Starlink kullanımı ve saldırı görüntüleri yasaklandı",
+      "link": "https://www.cumhuriyet.com.tr/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-starlink-kullanimi-ve-saldiri-goruntuleri-yasaklandi-2569975"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "İran'dan İsrail'e misilleme: Balistik füzeler ateşlendi",
+      "link": "https://www.cumhuriyet.com.tr/dunya/iran-dan-israil-e-misilleme-balistik-fuzeler-ateslendi-2569974"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
       "title": "ABD’nin İran saldırısı sonrası Trump’tan ilk açıklama: 'İran asla nükleer silaha sahip olamayacak'",
       "link": "https://www.cumhuriyet.com.tr/dunya/abd-nin-iran-saldirisi-sonrasi-trump-tan-aciklama-2569973"
     },
@@ -482,22 +494,46 @@
       "link": "https://www.cumhuriyet.com.tr/turkiye/77-barodan-cmk-ucret-tarifesine-ortak-tepki-adalet-avukatin-emegi-yok-sayilarak-tesis-edilemez-2569958"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "KYK yurdunda toplu zehirlenme: Yaklaşık 150 öğrenci etkilendi",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/kyk-yurdunda-toplu-zehirlenme-yaklasik-150-ogrenci-etkilendi-2569951"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Körfez Basket'ten nefes kesen geri dönüş",
-      "link": "https://www.cumhuriyet.com.tr/spor/korfez-basket-ten-nefes-kesen-geri-donus-2569950"
+      "title": "İran Başsavcılığından 10 maddelik savaş uyarısı",
+      "link": "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html"
     },
     {
       "paper": "TRT Haber",
       "group": "national",
-      "title": "İran'da 6 kentte patlama sesleri duyuldu",
-      "link": "https://www.trthaber.com/haber/dunya/iranda-6-kentte-patlama-sesleri-duyuldu-968821.html"
+      "title": "Lübnan Başbakanı Selam, ülkesinin yeniden savaşa sürüklenmemesi için birlik çağrısında bulundu",
+      "link": "https://www.trthaber.com/haber/dunya/lubnan-basbakani-selam-ulkesinin-yeniden-savasa-suruklenmemesi-icin-birlik-cagrisinda-bulundu-968827.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Irak basını: Başkent Bağdat'ta patlama sesi duyuldu",
+      "link": "https://www.trthaber.com/haber/dunya/irak-basini-baskent-bagdatta-patlama-sesi-duyuldu-968826.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İsrail'in birçok bölgesinde sirenler çalarken, hava savunma sistemleri devreye girdi",
+      "link": "https://www.trthaber.com/haber/dunya/israilin-bircok-bolgesinde-sirenler-calarken-hava-savunma-sistemleri-devreye-girdi-968825.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İran devlet televizyonu, İsrail'e yeni füze saldırıları başlatıldığını duyurdu",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "ABD Başkanı Trump: Bu akşam ABD, İran'a karşı eşine az rastlanır bir füze ve İHA saldırısı düzenledi",
+      "link": "https://www.trthaber.com/haber/dunya/abd-baskani-trump-bu-aksam-abd-irana-karsi-esine-az-rastlanir-bir-fuze-ve-iha-saldirisi-duzenledi-968823.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "ABD ve İsrail, İran'a yeni saldırı başlattı",
+      "link": "https://www.trthaber.com/haber/dunya/abd-ve-israil-irana-yeni-saldiri-baslatti-968821.html"
     },
     {
       "paper": "TRT Haber",
@@ -564,42 +600,6 @@
       "group": "national",
       "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
       "link": "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Trump ve İsrailden kritik İran görüşmesi",
-      "link": "https://www.trthaber.com/haber/dunya/trump-ve-israilden-kritik-iran-gorusmesi-968809.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İngiltere, güvenlik gerekçesiyle İran'daki personelini geçici olarak geri çekti",
-      "link": "https://www.trthaber.com/haber/dunya/ingiltere-guvenlik-gerekcesiyle-irandaki-personelini-gecici-olarak-geri-cekti-968808.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israilin-yeni-yilin-ilk-gununde-gazzeye-yaptigi-saldirilarda-20-kisi-hayatini-kaybetti-968807.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Filenin Sultanları 'dünyanın en iyi 9. takımı'",
-      "link": "https://www.trthaber.com/haber/gundem/filenin-sultanlari-dunyanin-en-iyi-9-takimi-968806.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Sivaslı öğrencilerden Gazze'ye 100 bin TLlik destek",
-      "link": "https://www.trthaber.com/haber/turkiye/sivasli-ogrencilerden-gazzeye-100-bin-tllik-destek-968805.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
-      "link": "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html"
     },
     {
       "paper": "NTV",
@@ -1036,6 +1036,12 @@
     {
       "paper": "Araban gündemi",
       "group": "local",
+      "title": "Gaziantep Araban Belediyesi 5 İşçi Alacak - Memurlar.Net",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEQzS3V2ZDVHWndtVDhJTTN4TDNBb3ItS1JEOGJRSXJ6ekpZN1A1RFlQLWRVTVVwbHpoODNvclN0S190d2ZuU1U2X093V1ZWMW1lbG9UNlhYUjk3N3I1SWpmYkhISGtEenU5alB6S0ZNZzhfaXZvMjVYQWR3TGlOSjNYNkhPR3dkS3fSAY8BQVVfeXFMUG9kdnlNdENMQndEYnQ5SXlJMEN5SWJkZjRJR3RCdTFsMUtLTVI2RzEyRm9qQWdKcDNCNDF0VTExWG1UYmJBMW0zMEtIUkxxTnRGb1BfVEg1VXA4TVkyeEZId091Sm96NTNMeWdRRlcxWkdkSnEwZ0F4NHo0QjhmNzRnc0I4STF6QTZMYXAtUU0?oc=5"
+    },
+    {
+      "paper": "Araban gündemi",
+      "group": "local",
       "title": "1 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KQWxLdEwtY3VZMFBESE9Zazc0NlhBYXI5a0hXYjE0NWM0UEl4Qm42dXd5NGZ6TmZnZkxwZ3M0RkZUSzJ0OEtpQjNSbkVPXzB3QkJHZ3FhWTdLb0syMEJhMFhEbGxsY042YVhGZEFQcHJFSC1ZUEN3RjVuWnRUQQ?oc=5"
     },
@@ -1066,20 +1072,14 @@
     {
       "paper": "Araban gündemi",
       "group": "local",
+      "title": "Gaziantep Araban Belediyesi 13 İşçi Alacak - Memurlar.Net",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3NJQUdHT2pwZ29JTDA0Z2RIdkxSTU1NQ3FObkJKYmRlUEM3M2tTanFoSkw4YS05YUxrNzVOOWlhN3BHMy15TDNwU3dkeWhyd2ZjREpvTFBrbjN0c09YQXkwU0dPamd1RWt0UE1XRlN4dzBkTm1yQXh6LWlHXzlsalNyQ1NVMTUwZTdz0gGQAUFVX3lxTE1xSHZIbVY0UDB4dHI1X0JkV3RoSWl0cnFtV3hwMnpEZE5XZEVNdFB0bThXdGxxTVUzdEpHT0JtSEE5YWVoRFlWbnFtN2ZaZEs2N2hoYWJrdF9rdkZQekxhQlVuanlyR0doM1c3TzYtSzAycGl6T3NFU09wdGRqbTRTUU1Sem5vWFlUZVdJS3hiMA?oc=5"
+    },
+    {
+      "paper": "Araban gündemi",
+      "group": "local",
       "title": "Araban'da yılbaşı tedbirleri toplantısı yapıldı - Milliyet",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2x6WlNxdTZYeEZZb1hiMlNxMXNpRDIwSl83WDdvZDBxdlBDVlNzNzRDbzhSY1QzcGJCSGNmdjJ6WlFiT1c0NktDLWdBdWJhQ1FxWlFDbk5IYWdxLTltNGg2Y2RKVUgwR1ZjZGRqYVpKUGxlVzZBbkJFZ3dCM3VsTVNFem5zMzMyMHVHVld1Qm5saDJBalRneXZtQUo3am9uQUlpRno2QWN4YlE?oc=5"
-    },
-    {
-      "paper": "Araban gündemi",
-      "group": "local",
-      "title": "ARABAN SARIMSAĞI GAZİANTEP BÜYÜKŞEHİR‘İN GİRİŞİMİYLE AB COĞRAFİ İŞARET TESCİLİNİ ALDI - Gaziantep Büyükşehir Belediyesi",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1JHejR1Z05YbDFJekU5RkZvUnpDYkw2b211R0NOUkRkYl9DTC1ua2ttX29DaExBdzl2THJxTzBWb3dhN05WUnNkemNQQThOM1psZFd5aE1pQkpLeDE2cVpvZmxzSjhBXzRnd2pwV3hFTEM4eS1VdFZIZGZwelBjUzVRdmpaNGljdlJBcEFpQVE0eWNZTEsxbnBZZHRpNTdVemdGQWtScEZPaXpkNHJZY2JGZE1FcjNVSlhocEpPUWZ0OHM?oc=5"
-    },
-    {
-      "paper": "Araban gündemi",
-      "group": "local",
-      "title": "Mehmet Kaya’dan yeni yıl mesajı - İhlas Haber Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0ZmT3hyYmhSTkZvanp0c0RwSGJ1YmhYY21XOTZMNFJ3U2hKWVY1SUNVVDJqb0VMZ1lYMXg2TkhBUXRKbnRTWFRVMEgyNU1fVW5OTm5iY0hZMUdNQWxQRW5JY2c2WjJ0akk2UlJ1bkx0NVFVNHdGQUJqeGp1RktTOWV1SmN2Y2RPM2FaZg?oc=5"
     }
   ]
 }
