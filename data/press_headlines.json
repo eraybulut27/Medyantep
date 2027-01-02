@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:48:35.231590+00:00",
+  "updated_at": "2027-01-02T03:27:24.723998+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -172,6 +172,18 @@
     {
       "paper": "Sözcü",
       "group": "national",
+      "title": "Trump: İran'ı savaşarak yenmek, anlaşmaktan daha kolay",
+      "link": "https://www.sozcu.com.tr/trump-iran-i-savasarak-yenmek-anlasmaktan-daha-kolay-p395567"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Son Dakika! İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili ve ailesi, saldırılarda hayatını kaybetti",
+      "link": "https://www.sozcu.com.tr/son-dakika-iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ve-ailesi-p395566"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
       "title": "Son Dakika:... Trump: Mücteba Hamaney % 70 öldü",
       "link": "https://www.sozcu.com.tr/son-dakika-trump-mucteba-hamaney-70-oldu-p395565"
     },
@@ -264,18 +276,6 @@
       "group": "national",
       "title": "Başsavcılıktan Fatma Betül Sayan Kaya açıklaması",
       "link": "https://www.sozcu.com.tr/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-p395535"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Fenerbahçe’den kiralık gitti, başka birine dönüştü! Performansıyla İngiltere’yi salladı",
-      "link": "https://www.sozcu.com.tr/fenerbahce-den-kiralik-gitti-baska-birine-donustu-performansiyla-ingiltere-yi-salladi-p395532"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "3 kişi hayatını kaybetmişti: Talha sitesinin çökmesinde yapı denetim sorumlusu tutuklandı",
-      "link": "https://www.sozcu.com.tr/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-p395530"
     },
     {
       "paper": "Milliyet",
@@ -496,8 +496,38 @@
     {
       "paper": "TRT Haber",
       "group": "national",
-      "title": "İran: ABD ve İsrail'in düzenlediği saldırılarda Bender Abbas kentinde 4 kişi hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/dunya/iran-abd-ve-israilin-duzenledigi-saldirilarda-bender-abbas-kentinde-4-kisi-hayatini-kaybetti-968848.html"
+      "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+      "link": "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İrandan ABD ve İsrail'e sert karşılık verileceği mesajı",
+      "link": "https://www.trthaber.com/haber/dunya/irandan-abd-ve-israile-sert-karsilik-verilecegi-mesaji-968852.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+      "link": "https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Trump, İran'ı savaşarak yenmenin anlaşmaktan daha kolay olduğunu söyledi",
+      "link": "https://www.trthaber.com/haber/dunya/trump-irani-savasarak-yenmenin-anlasmaktan-daha-kolay-oldugunu-soyledi-968850.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için yasa dışı ve ahlak dışı nitelemesi",
+      "link": "https://www.trthaber.com/haber/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi-968849.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İran: ABD/İsrail'in düzenlediği saldırılarda Bender Abbas ve Tebriz kentinde 7 kişi yaşamını yitirdi",
+      "link": "https://www.trthaber.com/haber/dunya/iran-abdisrailin-duzenledigi-saldirilarda-bender-abbas-ve-tebriz-kentinde-7-kisi-yasamini-yitirdi-968848.html"
     },
     {
       "paper": "TRT Haber",
@@ -520,8 +550,8 @@
     {
       "paper": "TRT Haber",
       "group": "national",
-      "title": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili, ailesiyle birlikte ABDİsrail saldırılarında hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ailesiyle-birlikte-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html"
+      "title": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Celili, ABDİsrail saldırılarında hayatını kaybetti",
+      "link": "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html"
     },
     {
       "paper": "TRT Haber",
@@ -570,36 +600,6 @@
       "group": "national",
       "title": "NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı",
       "link": "https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Ürdün: Füze saldırısı nedeniyle hava savunma sistemleri devreye girdi",
-      "link": "https://www.trthaber.com/haber/dunya/urdun-fuze-saldirisi-nedeniyle-hava-savunma-sistemleri-devreye-girdi-968835.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Birleşik Arap Emirlikleri: Hava savunma sistemleri ülkemize yönelik bir füze tehdidi tespit etti",
-      "link": "https://www.trthaber.com/haber/dunya/birlesik-arap-emirlikleri-hava-savunma-sistemleri-ulkemize-yonelik-bir-fuze-tehdidi-tespit-etti-968832.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İsrail ordusu: İrandan İsraile doğru üçüncü kez füzeler ateşlendi",
-      "link": "https://www.trthaber.com/haber/dunya/israil-ordusu-irandan-israile-dogru-ucuncu-kez-fuzeler-ateslendi-968831.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İnternet izleme kuruluşu Netblocks: İran'da internete erişim neredeyse tamamen kesildi",
-      "link": "https://www.trthaber.com/haber/dunya/internet-izleme-kurulusu-netblocks-iranda-internete-erisim-neredeyse-tamamen-kesildi-968830.html"
     },
     {
       "paper": "NTV",
@@ -1036,13 +1036,7 @@
     {
       "paper": "Araban gündemi",
       "group": "local",
-      "title": "Gaziantep Araban Belediyesi 5 İşçi Alacak - Memurlar.Net",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbEQzS3V2ZDVHWndtVDhJTTN4TDNBb3ItS1JEOGJRSXJ6ekpZN1A1RFlQLWRVTVVwbHpoODNvclN0S190d2ZuU1U2X093V1ZWMW1lbG9UNlhYUjk3N3I1SWpmYkhISGtEenU5alB6S0ZNZzhfaXZvMjVYQWR3TGlOSjNYNkhPR3dkS3fSAY8BQVVfeXFMUG9kdnlNdENMQndEYnQ5SXlJMEN5SWJkZjRJR3RCdTFsMUtLTVI2RzEyRm9qQWdKcDNCNDF0VTExWG1UYmJBMW0zMEtIUkxxTnRGb1BfVEg1VXA4TVkyeEZId091Sm96NTNMeWdRRlcxWkdkSnEwZ0F4NHo0QjhmNzRnc0I4STF6QTZMYXAtUU0?oc=5"
-    },
-    {
-      "paper": "Araban gündemi",
-      "group": "local",
-      "title": "1 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
+      "title": "2 Ocak Gaziantep Araban Bugün Saatlik Hava Durumu - Onedio",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KQWxLdEwtY3VZMFBESE9Zazc0NlhBYXI5a0hXYjE0NWM0UEl4Qm42dXd5NGZ6TmZnZkxwZ3M0RkZUSzJ0OEtpQjNSbkVPXzB3QkJHZ3FhWTdLb0syMEJhMFhEbGxsY042YVhGZEFQcHJFSC1ZUEN3RjVuWnRUQQ?oc=5"
     },
     {
@@ -1074,6 +1068,12 @@
       "group": "local",
       "title": "Araban'da yılbaşı tedbirleri toplantısı yapıldı - Milliyet",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2x6WlNxdTZYeEZZb1hiMlNxMXNpRDIwSl83WDdvZDBxdlBDVlNzNzRDbzhSY1QzcGJCSGNmdjJ6WlFiT1c0NktDLWdBdWJhQ1FxWlFDbk5IYWdxLTltNGg2Y2RKVUgwR1ZjZGRqYVpKUGxlVzZBbkJFZ3dCM3VsTVNFem5zMzMyMHVHVld1Qm5saDJBalRneXZtQUo3am9uQUlpRno2QWN4YlE?oc=5"
+    },
+    {
+      "paper": "Araban gündemi",
+      "group": "local",
+      "title": "Gaziantep Araban Belediyesi 13 İşçi Alacak - Memurlar.Net",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3NJQUdHT2pwZ29JTDA0Z2RIdkxSTU1NQ3FObkJKYmRlUEM3M2tTanFoSkw4YS05YUxrNzVOOWlhN3BHMy15TDNwU3dkeWhyd2ZjREpvTFBrbjN0c09YQXkwU0dPamd1RWt0UE1XRlN4dzBkTm1yQXh6LWlHXzlsalNyQ1NVMTUwZTdz0gGQAUFVX3lxTE1xSHZIbVY0UDB4dHI1X0JkV3RoSWl0cnFtV3hwMnpEZE5XZEVNdFB0bThXdGxxTVUzdEpHT0JtSEE5YWVoRFlWbnFtN2ZaZEs2N2hoYWJrdF9rdkZQekxhQlVuanlyR0doM1c3TzYtSzAycGl6T3NFU09wdGRqbTRTUU1Sem5vWFlUZVdJS3hiMA?oc=5"
     },
     {
       "paper": "Araban gündemi",
