@@ -1,15 +1,15 @@
 {
   "name": "Medyantep Yönetim Merkezi",
   "short_name": "Medyantep",
-  "description": "Medyantep haber portalı ve Medyantep TV yönetim merkezi",
-  "start_url": "./",
+  "description": "Medyantep Haber Portalı ve TV Stüdyosu yönetim uygulaması",
+  "start_url": "./?v=30",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#edf1f8",
+  "background_color": "#edf2fa",
   "theme_color": "#06132d",
   "icons": [
     {
-      "src": "./icon.svg?v=21",
+      "src": "./icon.svg?v=30",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
