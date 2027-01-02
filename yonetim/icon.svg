@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#00102d"/>
-<circle cx="256" cy="256" r="226" fill="none" stroke="#fff" stroke-width="13"/>
-<circle cx="256" cy="256" r="210" fill="none" stroke="#ed101b" stroke-width="10"/>
-<image href="../assets/medyantep-logo.svg" x="38" y="190" width="436" height="132" preserveAspectRatio="xMidYMid meet"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="#00102d"/><circle cx="256" cy="256" r="235" fill="none" stroke="#fff" stroke-width="12"/><circle cx="256" cy="256" r="218" fill="none" stroke="#ed101b" stroke-width="10"/><g transform="translate(28 187) scale(.52 .68)"><text x="16" y="145" font-family="Arial Black,Arial" font-size="139" font-weight="900" font-style="italic" fill="#fff">MEDY</text><path d="M411 9Q414 0 430 0H526Q548 0 547 20L535 144Q533 158 515 160H407Q389 158 392 140L404 22Z" fill="#ed101b"/><text x="397" y="145" font-family="Arial Black,Arial" font-size="154" font-weight="900" font-style="italic" fill="#fff">a</text><text x="538" y="145" font-family="Arial Black,Arial" font-size="125" font-weight="900" font-style="italic" fill="#ed101b">NTEP</text></g><text x="256" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="2" fill="#fff">GAZİANTEP’İN HABER MERKEZİ</text></svg>
