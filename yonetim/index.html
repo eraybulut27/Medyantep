@@ -241,6 +241,67 @@ body{background:#eaf0fa;color:#101b32}
 }
 @media(max-width:390px){.layout>.side{grid-template-columns:1fr}}
 
+
+/* FINAL REFERENCE MATCH — desktop dashboard */
+@media(min-width:1101px){
+ .appbar{height:104px;min-height:104px;padding:8px 28px 8px 270px;gap:20px}
+ .brand{flex:1;gap:18px}.brand img{width:390px;height:78px;max-width:29vw}
+ .brandcopy{min-width:250px;padding-left:20px}
+ .brandcopy h1{font-size:25px}.brandcopy p{font-size:14px}
+ .sidebar{top:104px;width:248px;padding:12px 14px 24px}
+ .sidebrand{height:160px;margin-bottom:12px}.sidebrand img{width:145px;height:145px}
+ .sidenav a{font-size:15px;min-height:44px;padding:11px 13px}
+ .shell{margin-left:248px;padding:0 20px 24px}
+ .welcome{height:174px;min-height:174px;margin:0 0 16px;padding:28px 32px;border-radius:0 0 18px 18px;background:linear-gradient(90deg,#07152f 0%,#32152d 34%,#7b2336aa 62%,#06132d33 100%),url('./castle-banner.svg') right center/auto 100% no-repeat!important}
+ .welcome:after{display:none!important}
+ .welcome h2{font-size:36px}.welcome p{font-size:17px}
+ .stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:0 0 20px}
+ .stat{min-height:88px;padding:15px 18px}.stat strong{font-size:28px}
+ .layout{grid-template-columns:minmax(0,1fr) 245px;gap:14px}
+ .section-title{font-size:23px;margin:16px 0 11px}
+ .modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .module{min-height:76px;padding:12px 15px;gap:14px}
+ .module .ico{width:52px;height:52px;font-size:27px}
+ .module h3{font-size:18px}.module p{font-size:13px}.arrow{display:block}
+ .side{display:flex;flex-direction:column;gap:13px}
+ .panel{padding:12px}.panel h3{font-size:15px;padding:10px 12px}
+ .status,.summary{font-size:12px;padding:9px 2px}
+ .quick{font-size:12px;padding:12px 5px}.quick b{font-size:21px}
+ .bottom a{font-size:13px;padding:13px 17px}
+ .foot{margin-top:18px;padding:15px 20px;border-radius:30px;font-size:13px}
+}
+@media(max-width:1100px){
+ .appbar{height:76px;min-height:76px;padding:7px 12px}
+ .sidebar{top:76px;width:min(290px,84vw);padding-top:10px}
+ .shell{margin:0;padding:0 14px 22px}
+ .welcome{min-height:150px;border-radius:0 0 16px 16px}
+ .layout{display:grid;grid-template-columns:minmax(0,1fr) 225px;gap:12px}
+ .layout>.side{display:flex;flex-direction:column}
+ .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .appbar{height:70px;min-height:70px;padding:6px 9px;gap:7px}
+ .brand{gap:7px}.brand img{width:clamp(112px,34vw,165px);height:42px}
+ .brandcopy{min-width:0;padding-left:7px}.brandcopy h1{font-size:11px}.brandcopy p{font-size:8px}
+ .bar-right:before,.bar-right:after{display:none}.date{display:none}
+ .install{font-size:9px;padding:7px 8px}.avatar{width:29px;height:29px}
+ .sidebar{top:70px}.shell{padding:0 10px 20px}
+ .welcome{min-height:145px;padding:20px 16px}
+ .welcome h2{font-size:20px;max-width:75%}.welcome p{font-size:11px;max-width:72%}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .stat{min-height:72px;padding:10px;border-radius:12px}.stat .symbol{width:35px;height:35px;font-size:18px}.stat strong{font-size:20px}.stat small{font-size:10px}
+ .layout{display:flex;flex-direction:column;gap:10px}.layout>div{order:1;width:100%}
+ .layout>.side{order:2;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .section-title{font-size:16px;margin:15px 0 8px}
+ .modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .module{min-height:88px;padding:9px 8px;gap:8px}.module .ico{width:35px;height:35px;font-size:18px}
+ .module h3{font-size:12px}.module p{font-size:9px}.arrow{display:none}
+ .panel{padding:9px}.panel h3{font-size:11px;padding:8px}.status,.summary{font-size:10px;padding:7px 1px}
+ .quick{font-size:10px;padding:9px 3px}.quick b{font-size:18px}
+ .bottom{gap:7px}.bottom a{font-size:10px;padding:10px 11px}
+}
+@media(max-width:390px){.layout>.side{grid-template-columns:1fr}.modules{grid-template-columns:1fr}.welcome h2,.welcome p{max-width:100%}}
+
 </style></head><body>
 <header class="appbar"><button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button><div class="brand"><img src="./wordmark.svg?v=9" alt="Medyantep Gaziantep’in Haber Merkezi"><div class="brandcopy"><h1>Medyantep Yönetim Merkezi</h1><p>Haber Portalı ve TV Stüdyosu · Tek Panel</p></div></div><div class="bar-right"><button class="install" id="installApp" type="button">＋ Uygulamayı yükle</button><div class="date" id="today"></div><div class="avatar" aria-label="Yönetici">EB</div></div></header>
 <nav class="sidebar"><div class="sidebrand"><img src="./icon.svg?v=8" alt="Medyantep"></div><div class="sidenav"><a class="active" href="./"><span>⌂</span>Ana Sayfa</a><a href="https://medyantep.com.tr/admin/"><span>▤</span>Haber Yönetimi　›</a><a href="https://medyantep.com.tr/"><span>◉</span>Haber Akışı　›</a><a href="https://medyantep.com.tr/"><span>▱</span>Kategoriler　›</a><a href="https://medyantep.com.tr/"><span>▧</span>Medya Kütüphanesi　›</a><a href="https://medyantep.com.tr/youtube-growth/"><span>▣</span>TV Stüdyosu　›</a><a href="https://medyantep.com.tr/youtube-growth/#productionBoard"><span>▷</span>Video Yönetimi　›</a><a href="https://studio.youtube.com/"><span>▶</span>YouTube Studio</a><a href="https://medyantep.com.tr/youtube-growth/"><span>▥</span>Kanal İstatistikleri</a><a href="#"><span>♙</span>Kullanıcılar</a><a href="#"><span>⚙</span>Site Ayarları</a><a href="#"><span>♧</span>Entegrasyonlar</a><a href="#"><span>▤</span>Raporlar</a></div></nav><div class="nav-scrim" id="navScrim"></div><main class="shell"><section class="welcome"><h2>Hoş Geldiniz, Eray Bulut 👋</h2><p>Medyantep Yönetim Merkezi’ne hoş geldiniz.</p></section>
