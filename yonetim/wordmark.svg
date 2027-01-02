@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260"><rect width="1200" height="260" rx="18" fill="#04132f"/><g font-family="Arial,sans-serif" font-style="italic" font-weight="900"><text x="55" y="172" font-size="170" fill="#fff" letter-spacing="-10">MEDY</text><path d="M495 35Q495 18 516 18H625Q646 18 646 39L633 174Q631 190 613 190H500Q480 190 482 170Z" fill="#ed101b"/><text x="493" y="174" font-size="180" fill="#fff">a</text><text x="640" y="172" font-size="170" fill="#ed101b" letter-spacing="-8">NTEP</text></g><path d="M60 208H165L60 216ZM1040 216H1140L1140 208H1040Z" fill="#ed101b"/><text x="600" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="9" fill="#fff">GAZİANTEP’İN HABER MERKEZİ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 391">
+<rect width="1536" height="391" rx="24" fill="#03132f"/>
+<g font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900">
+<text x="150" y="260" font-size="220" fill="#fff" letter-spacing="-12">MEDY</text>
+<path d="M730 65Q733 35 770 35H920Q953 35 950 70L929 260Q926 286 895 286H738Q704 283 708 250Z" fill="#ed101b"/>
+<text x="710" y="260" font-size="238" fill="#fff">a</text>
+<text x="925" y="260" font-size="220" fill="#ed101b" letter-spacing="-12">NTEP</text>
+</g>
+<path d="M135 302h140l-140 12zM1260 314h140l-140-12z" fill="#ed101b"/>
+<text x="768" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="12" fill="#fff">GAZİANTEP’İN HABER MERKEZİ</text>
+</svg>
