@@ -207,6 +207,40 @@ body{background:#eaf0fa;color:#101b32}
  .layout>.side{grid-template-columns:1fr}
 }
 
+
+/* 2027 dashboard cleanup: remove diagnostic setup blocks from the landing screen */
+.notice,.shell>section.panel{display:none!important}
+.welcome{background:linear-gradient(90deg,#06132deF 0%,#32152dce 38%,#7b2336a8 68%,#06132d66 100%),url('./castle-banner.svg') right center/auto 100% no-repeat!important}
+.welcome:after{display:none!important}
+@media(min-width:1101px){
+ .appbar{height:104px;min-height:104px;padding-left:270px}
+ .sidebar{top:104px}
+ .shell{margin-left:248px;padding:0 20px 24px}
+ .welcome{min-height:174px;padding-left:32px}
+ .layout{grid-template-columns:minmax(0,1fr) 245px}
+ .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .side{display:flex;flex-direction:column}
+}
+@media(max-width:1100px){
+ .sidebar{top:76px}
+ .shell{margin:0;padding:0 14px 24px}
+ .layout{display:grid;grid-template-columns:minmax(0,1fr) 225px}
+ .side{display:flex;flex-direction:column}
+}
+@media(max-width:760px){
+ .appbar{height:70px;min-height:70px}
+ .sidebar{top:70px}
+ .shell{padding:0 10px 20px}
+ .welcome{min-height:145px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .layout{display:flex;flex-direction:column}
+ .layout>div{order:1;width:100%}
+ .layout>.side{order:2;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .modules{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .module{min-height:90px}
+}
+@media(max-width:390px){.layout>.side{grid-template-columns:1fr}}
+
 </style></head><body>
 <header class="appbar"><button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button><div class="brand"><img src="./wordmark.svg?v=9" alt="Medyantep Gaziantep’in Haber Merkezi"><div class="brandcopy"><h1>Medyantep Yönetim Merkezi</h1><p>Haber Portalı ve TV Stüdyosu · Tek Panel</p></div></div><div class="bar-right"><button class="install" id="installApp" type="button">＋ Uygulamayı yükle</button><div class="date" id="today"></div><div class="avatar" aria-label="Yönetici">EB</div></div></header>
 <nav class="sidebar"><div class="sidebrand"><img src="./icon.svg?v=8" alt="Medyantep"></div><div class="sidenav"><a class="active" href="./"><span>⌂</span>Ana Sayfa</a><a href="https://medyantep.com.tr/admin/"><span>▤</span>Haber Yönetimi　›</a><a href="https://medyantep.com.tr/"><span>◉</span>Haber Akışı　›</a><a href="https://medyantep.com.tr/"><span>▱</span>Kategoriler　›</a><a href="https://medyantep.com.tr/"><span>▧</span>Medya Kütüphanesi　›</a><a href="https://medyantep.com.tr/youtube-growth/"><span>▣</span>TV Stüdyosu　›</a><a href="https://medyantep.com.tr/youtube-growth/#productionBoard"><span>▷</span>Video Yönetimi　›</a><a href="https://studio.youtube.com/"><span>▶</span>YouTube Studio</a><a href="https://medyantep.com.tr/youtube-growth/"><span>▥</span>Kanal İstatistikleri</a><a href="#"><span>♙</span>Kullanıcılar</a><a href="#"><span>⚙</span>Site Ayarları</a><a href="#"><span>♧</span>Entegrasyonlar</a><a href="#"><span>▤</span>Raporlar</a></div></nav><div class="nav-scrim" id="navScrim"></div><main class="shell"><section class="welcome"><h2>Hoş Geldiniz, Eray Bulut 👋</h2><p>Medyantep Yönetim Merkezi’ne hoş geldiniz.</p></section>
