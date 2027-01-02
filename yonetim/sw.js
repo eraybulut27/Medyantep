@@ -1,5 +1,5 @@
-const CACHE='medyantep-admin-v30';
-const CORE=['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg','./wordmark.svg','./castle-banner.svg'];
+const CACHE='medyantep-admin-v44';
+const CORE=['./','./index.html','./app.js','./manifest.webmanifest','./icon.svg','./castle-banner.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('medyantep-admin-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET')return;const u=new URL(q.url);if(u.origin!==location.origin)return;const live=q.mode==='navigate'||/\\.(?:js|json|webmanifest)(?:$|\\?)/i.test(u.pathname+u.search);if(live){e.respondWith(fetch(q,{cache:'no-store'}).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(q,copy))}return r}).catch(()=>caches.match(q).then(hit=>hit||caches.match('./index.html'))));return}e.respondWith(caches.match(q).then(hit=>hit||fetch(q).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(q,copy))}return r})))});
