@@ -55,11 +55,13 @@ function renderRecommendations(x){
 function downloadWeeklyReport(){
  const x=latestSummary;if(!x.views){status('Önce YouTube verilerini bağlayıp güncelleyin.','bad');return}
  const rows=[['Medyantep TV - Büyüme raporu'],['Metrik','Son 28 gün'],['Abone sayısı',x.subs],['Görüntüleme',x.views],['Kazanılan aboneler',x.gained],['İzlenme süresi (saat)',x.watchHours],['Günlük veri satırı',x.days],[],['Öneri','Aksiyon'],['Yerel haber','3 yerel Shorts ve saha haberi testi'],['Ulusal gündem','2 kısa gündem videosu testi'],['Röportaj','1 özel röportaj yayınlayıp performansını ölç']];
- const csv='\\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\\r\\n');
+ const csv='\\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\\r\
+');
  const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
  a.href=url;a.download='medyantep-tv-buyume-raporu.csv';a.click();URL.revokeObjectURL(url);
 }
-\nfunction status(t,cls='muted'){$('status').className='status '+cls;$('status').textContent=t}
+
+function status(t,cls='muted'){$('status').className='status '+cls;$('status').textContent=t}
 function auth(){
  const clientId=$('clientId').value.trim();
  if(!clientId){status('Önce Google OAuth İstemci Kimliği girin.','bad');return}
@@ -83,9 +85,12 @@ async function loadAnalytics(){
   const max=Math.max(1,...rows.map(r=>Number(r[1]||0)));$('chart').innerHTML='';
   rows.slice(-28).forEach(r=>{const b=document.createElement('div');b.className='bar';b.style.height=Math.max(3,Number(r[1]||0)/max*135)+'px';const s=document.createElement('span');s.textContent=String(r[0]).slice(5);b.appendChild(s);$('chart').appendChild(b)});
   $('chartNote').textContent='Son 28 gün: '+date(start)+' – '+date(end)+'. Günlük görüntüleme.';
-  latestSummary={views,gained,watchHours:Math.round(minutes/60),days:rows.length,subs:Number(c.statistics.subscriberCount||0)};\n  renderRecommendations(latestSummary);\n  status('Kanal başarıyla bağlandı. Veriler güncellendi.','good');
+  latestSummary={views,gained,watchHours:Math.round(minutes/60),days:rows.length,subs:Number(c.statistics.subscriberCount||0)};
+  renderRecommendations(latestSummary);
+  status('Kanal başarıyla bağlandı. Veriler güncellendi.','good');
  }catch(e){status(e.message,'bad')}
 }
-$('connect').addEventListener('click',auth);\n$('weeklyReport').addEventListener('click',downloadWeeklyReport);
+$('connect').addEventListener('click',auth);
+$('weeklyReport').addEventListener('click',downloadWeeklyReport);
 $('disconnect').addEventListener('click',()=>{if(accessToken&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(accessToken,()=>{});accessToken=null;tokenClient=null;['subs','views','gained','watch'].forEach(id=>$(id).textContent='—');$('chart').innerHTML='';status('Bağlantı kesildi.');});
 </script></body></html>
