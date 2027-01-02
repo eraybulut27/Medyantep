@@ -2,140 +2,46 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Medyantep TV | Büyüme Paneli</title>
-<meta name="description" content="Medyantep TV YouTube kanal analiz ve büyüme paneli">
+<title>Medyantep TV | İçerik ve Büyüme Stüdyosu</title>
+<meta name="description" content="Medyantep TV YouTube analiz, belgesel, video ve yayın planlama stüdyosu">
 <style>
-:root{font-family:Inter,system-ui,Arial,sans-serif;color:#172033;background:#f3f5f8}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1100px;margin:auto;padding:24px}.head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:12px;background:#d71920;color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}.muted{color:#667085}.panel,.metric{background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:20px}.panel{margin-top:18px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}.metric small{color:#667085}.metric strong{display:block;font-size:27px;margin-top:8px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}label{display:block;font-size:13px;font-weight:650;margin-bottom:7px}input{width:min(100%,440px);padding:12px;border:1px solid #d0d5dd;border-radius:9px;font:inherit}button,.linkbtn{border:0;border-radius:9px;background:#d71920;color:#fff;padding:12px 16px;font-weight:700;cursor:pointer}button.secondary{background:#263244}.status{margin-top:12px;font-size:14px}.good{color:#087443}.bad{color:#b42318}.chart{display:flex;align-items:end;gap:8px;height:170px;padding-top:15px}.bar{flex:1;min-width:8px;background:#e33b43;border-radius:6px 6px 0 0;position:relative}.bar span{position:absolute;bottom:-24px;left:50%;transform:translateX(-50%);font-size:10px;color:#667085}.note{font-size:13px;line-height:1.6;color:#667085}.pill{display:inline-block;background:#fff1f1;color:#b42318;border-radius:99px;padding:5px 10px;font-size:12px;font-weight:700}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.wrap{padding:16px}.metric strong{font-size:22px}}@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}}
+:root{font-family:Inter,system-ui,Arial,sans-serif;color:#172033;background:#f3f5f8}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1120px;margin:auto;padding:22px}.head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:12px;background:#d71920;color:white;display:grid;place-items:center;font-weight:900;font-size:20px}.muted,.note{color:#667085}.note{font-size:13px;line-height:1.6}.panel,.metric{background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:19px}.panel{margin-top:16px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}.metric small{color:#667085}.metric strong{display:block;font-size:25px;margin-top:7px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}label{display:block;font-size:13px;font-weight:650;margin-bottom:6px}input,select,textarea{width:100%;padding:11px;border:1px solid #d0d5dd;border-radius:9px;font:inherit;background:white;color:#172033}textarea{min-height:105px;resize:vertical}.field{flex:1;min-width:180px}button{border:0;border-radius:9px;background:#d71920;color:#fff;padding:11px 15px;font-weight:700;cursor:pointer}button.secondary{background:#263244}button.light{background:#eef1f5;color:#263244}.status{margin-top:10px;font-size:14px}.good{color:#087443}.bad{color:#b42318}.pill{display:inline-block;background:#fff1f1;color:#b42318;border-radius:99px;padding:5px 10px;font-size:12px;font-weight:700}.output{white-space:pre-wrap;background:#f8fafc;border:1px solid #e4e7ec;padding:14px;border-radius:10px;line-height:1.6;min-height:90px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.listitem{padding:11px 0;border-bottom:1px solid #eef0f3}.chart{display:flex;align-items:end;gap:6px;height:145px;padding-top:12px}.bar{flex:1;min-width:5px;background:#e33b43;border-radius:5px 5px 0 0;position:relative}.bar span{position:absolute;bottom:-21px;left:50%;transform:translateX(-50%);font-size:9px;color:#667085}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.wrap{padding:14px}.metric strong{font-size:21px}}@media(max-width:380px){.grid{grid-template-columns:1fr 1fr}}
 </style>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body><main class="wrap">
-<header class="head"><div class="brand"><div class="logo">MT</div><div><h1 style="margin:0;font-size:22px">Medyantep TV</h1><div class="muted">YouTube büyüme paneli</div></div></div><span class="pill">50.000 abone hedefi</span></header>
-<section class="panel">
-<h2 style="margin:0 0 8px">Kanal bağlantısı</h2>
-<p class="note">Kanalın özel analizlerini görüntülemek için Google hesabınızla güvenli şekilde yetki verin. Şifreniz bu panele girilmez. OAuth erişimi yalnızca tarayıcı belleğinde tutulur.</p>
-<div class="row"><div><label for="clientId">Google OAuth İstemci Kimliği</label><input id="clientId" placeholder="xxxx.apps.googleusercontent.com" autocomplete="off"></div><button id="connect">YouTube Studio verilerini bağla</button><button class="secondary" id="disconnect">Bağlantıyı kes</button></div>
-<div id="status" class="status muted">Henüz bağlantı kurulmadı.</div>
-</section>
-<section class="grid">
-<div class="metric"><small>Abone sayısı</small><strong id="subs">—</strong><span class="muted note">YouTube Analytics hesabından</span></div>
-<div class="metric"><small>Son 28 gün görüntüleme</small><strong id="views">—</strong></div>
-<div class="metric"><small>Kazanılan aboneler</small><strong id="gained">—</strong></div>
-<div class="metric"><small>İzlenme süresi</small><strong id="watch">—</strong><span class="muted note">Saat</span></div>
-</section>
-<section class="panel"><h2 style="margin-top:0">Son 28 günlük izlenme eğilimi</h2><div id="chart" class="chart"></div><p id="chartNote" class="note">Grafik, kanal bağlantısı kurulduğunda oluşturulur.</p></section>
-<section class="panel">
-<h2 style="margin-top:0">Medyantep içerik stratejisi</h2>
-<p class="note">Haber, belgesel, bilgilendirme, röportaj ve Shorts formatlarını birlikte değerlendiren yayın önerileri.</p>
-<div id="recommendations" class="note">Kanal verileri yenilendiğinde öneriler burada gösterilir.</div>
-</section>
-<section class="panel">
-<h2 style="margin-top:0">En iyi performanslı videolar</h2>
-<p class="note">Son 28 günde görüntüleme ve kazanılan aboneye göre sıralanır. Veriler yalnızca kanal sahibinin izniyle alınır.</p>
-<div style="overflow-x:auto"><table id="videoTable" style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:10px;border-bottom:1px solid #e4e7ec">Video</th><th style="text-align:right;padding:10px;border-bottom:1px solid #e4e7ec">Görüntüleme</th><th style="text-align:right;padding:10px;border-bottom:1px solid #e4e7ec">Abone</th><th style="text-align:right;padding:10px;border-bottom:1px solid #e4e7ec">Ort. izleme</th></tr></thead><tbody><tr><td colspan="4" class="note" style="padding:12px">Kanal bağlantısı kurulduğunda yüklenecek.</td></tr></tbody></table></div>
-</section>
-<section class="panel">
-<h2 style="margin-top:0">7 günlük içerik takvimi</h2>
-<p class="note">Medyantep TV için gerçek ve organik izleyici kazanımına yönelik yayın taslağı. Haberleri yayınlamadan önce doğrulayın.</p>
-<div id="contentPlan" class="note"></div>
-</section>
-<section class="panel">
-<section class="panel">
-<h2 style="margin-top:0">Belgesel ve bilgilendirme içerik atölyesi</h2>
-<p class="note">Medyantep TV yalnızca son dakika haberleriyle sınırlı kalmayacak. Kalıcı izlenme ve güven oluşturabilecek özgün, kaynaklı ve dikkat çekici anlatımlar da üretecek.</p>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-top:12px">
-<div class="metric"><small>Şehir hafızası</small><strong style="font-size:17px">Gaziantep’in bilinmeyen hikâyeleri</strong><p class="note">Tarihi yapılar, eski mahalleler, Zeugma, zanaatlar ve sözlü tarih.</p></div>
-<div class="metric"><small>Bilgilendirme</small><strong style="font-size:17px">Merak edilenler</strong><p class="note">Kamu hizmetleri, tüketici hakları, afet hazırlığı ve günlük yaşam rehberleri.</p></div>
-<div class="metric"><small>Mini belgesel</small><strong style="font-size:17px">İnsan ve emek</strong><p class="note">Yerel üreticiler, ustalar, çiftçiler ve mesleklerin perde arkası.</p></div>
-<div class="metric"><small>Bilim ve çevre</small><strong style="font-size:17px">Anlaşılır anlatım</strong><p class="note">Su, tarım, çevre, teknoloji ve bilimsel gelişmeleri güvenilir kaynaklarla açıklama.</p></div>
-</div>
-<p class="note"><b>Üretim yöntemi:</b> Her uzun belgeselden 2–4 kısa kesit çıkarılabilir. Her iddia kaynakla doğrulanmalı, arşiv görüntülerinin kullanım hakkı kontrol edilmeli, röportajlarda izin alınmalı ve canlandırmalar gerçek görüntü gibi sunulmamalıdır.</p>
-</section>
-<h2 style="margin-top:0">Haftalık büyüme raporu</h2>
-<p class="note">Güncel analiz özetini ve en iyi performanslı içeriklere yönelik çalışma notlarını CSV dosyası olarak indirebilirsiniz.</p>
-<button id="weeklyReport" class="secondary" type="button">Büyüme raporunu indir</button>
-</section>
-<section class="panel"><h2 style="margin-top:0">İlk büyüme planı</h2><ul class="note"><li>Yerel ve ulusal gündem için düzenli haber/Shorts yayın akışı.</li><li>Her video için güçlü ama yanıltıcı olmayan başlık ve kapak önerileri.</li><li>İzleyici tutma, tıklanma oranı ve abone dönüşümünün haftalık takibi.</li><li>Yayın saatlerini kanalın gerçek izleyici verilerine göre belirleme.</li></ul><p class="note">Bu panel bot abone, sahte izlenme, otomatik beğeni veya yorum üretmez. İçerik performansını artırmaya ve gerçek izleyici kazanmaya odaklanır.</p></section>
-<footer class="note" style="padding:20px 4px">Medyantep TV • Analiz verileri YouTube API üzerinden alınır. Bağlantı için Google Cloud Console'da YouTube Data API v3 ve YouTube Analytics API etkinleştirilmelidir.</footer>
+<header class="head"><div class="brand"><div class="logo">MT</div><div><h1 style="margin:0;font-size:22px">Medyantep TV</h1><div class="muted">İçerik ve büyüme stüdyosu</div></div></div><span class="pill">50.000 gerçek abone hedefi</span></header>
+<section class="panel"><h2 style="margin:0 0 7px">YouTube kanal bağlantısı</h2><p class="note">Google OAuth istemci kimliğini girin. Şifreniz istenmez; erişim belirteci yalnızca açık tarayıcı oturumunda tutulur. İstemci sırrını bu sayfaya kesinlikle koymayın.</p><div class="row"><div class="field"><label for="clientId">Google OAuth İstemci Kimliği</label><input id="clientId" placeholder="xxxx.apps.googleusercontent.com" autocomplete="off"></div><button id="connect">Kanalı bağla</button><button id="disconnect" class="secondary">Bağlantıyı kes</button></div><div id="status" class="status muted">Henüz bağlantı kurulmadı.</div></section>
+<section class="grid"><div class="metric"><small>Abone sayısı</small><strong id="subs">—</strong></div><div class="metric"><small>28 gün görüntüleme</small><strong id="views">—</strong></div><div class="metric"><small>Kazanılan aboneler</small><strong id="gained">—</strong></div><div class="metric"><small>İzlenme süresi (saat)</small><strong id="watch">—</strong></div></section>
+<section class="panel"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Kanal performansı</h2><button class="light" id="refresh">Şimdi yenile</button></div><div id="chart" class="chart"></div><p id="chartNote" class="note">Bağlantı kurulduğunda günlük görüntüleme grafiği gösterilir. Otomatik yenileme: 30 dakikada bir, panel açıkken.</p><div id="topVideos" class="note">En iyi videolar bağlantıdan sonra listelenir.</div></section>
+<section class="panel"><h2 style="margin-top:0">Video / belgesel senaryo atölyesi</h2><p class="note">Konu girerek taslak başlık, açılış, sahne akışı, anlatıcı metni, Shorts fikirleri ve yayın açıklaması oluşturun. Bu araç yerel bir taslak üreticisidir; doğrulanmamış olay veya kaynak uydurmaz.</p>
+<div class="two"><div><div class="field"><label for="topic">Video konusu</label><input id="topic" placeholder="Örn. Gaziantep Bakırcılar Çarşısı'nın hikâyesi"></div><div class="row" style="margin-top:10px"><div class="field"><label for="format">Format</label><select id="format"><option value="documentary">Belgesel</option><option value="explainer">Bilgilendirme / açıklayıcı</option><option value="news">Haber dosyası</option><option value="promo">Tanıtım filmi</option><option value="interview">Röportaj</option><option value="short">YouTube Shorts</option></select></div><div class="field"><label for="duration">Süre</label><select id="duration"><option>45-60 saniye</option><option>3-5 dakika</option><option selected>8-12 dakika</option><option>15-20 dakika</option></select></div></div><div class="field" style="margin-top:10px"><label for="angle">Özel vurgu / hedef kitle</label><input id="angle" placeholder="Örn. gençler, tarih meraklıları, aileler"></div><div class="actions"><button id="generate">İçerik taslağı oluştur</button><button id="saveDraft" class="secondary">Taslağı kaydet</button></div></div><div><label>Üretim kontrol listesi</label><div class="note"><div class="listitem">☐ Bilgileri en az iki güvenilir kaynaktan doğrula.</div><div class="listitem">☐ Röportaj ve görüntü çekimi izinlerini al.</div><div class="listitem">☐ Müzik, fotoğraf ve arşiv görüntüsü kullanım haklarını kontrol et.</div><div class="listitem">☐ Kişisel veri ve çocukların görüntüsü konusunda dikkatli ol.</div><div class="listitem">☐ Yayın öncesi tarih, isim ve altyazıları kontrol et.</div></div></div></div>
+<div style="margin-top:15px"><label for="scriptOutput">Oluşturulan çalışma dosyası</label><div id="scriptOutput" class="output">Konu yazıp “İçerik taslağı oluştur” düğmesine basın.</div><div class="actions"><button id="copyDraft" class="secondary">Metni kopyala</button><button id="downloadDraft" class="light">TXT indir</button></div></div></section>
+<section class="panel"><h2 style="margin-top:0">Yayın takvimi ve içerik havuzu</h2><p class="note">Haftalık yayın ritmi önerisi. Taslakları kaydedip içerik havuzunda takip edebilirsiniz. Otomatik yayınlama için ayrıca güvenli sunucu ve YouTube upload yetkisi gerekir; bu panel kendi kendine video yüklemez.</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr))" id="schedule"></div><h3>Kaydedilen taslaklar</h3><div id="draftList" class="note">Henüz kaydedilmiş taslak yok.</div></section>
+<section class="panel"><h2 style="margin-top:0">Haftalık yayın akışı</h2><div id="weekly" class="note"></div><div class="actions"><button id="weeklyReport" class="secondary">Performans CSV raporu</button></div></section>
+<footer class="note" style="padding:18px 4px">Medyantep TV • Organik büyüme, kaynaklı içerik ve telif haklarına saygılı yayıncılık.</footer>
 </main>
 <script>
-let tokenClient=null, accessToken=null, latestSummary={};
-const $=id=>document.getElementById(id), fmt=n=>Number(n||0).toLocaleString('tr-TR');
-
-function renderRecommendations(x){
- const el=$('recommendations');if(!el)return;
- const conversion=x.views?((x.gained/x.views)*100).toFixed(2):'0.00';
- el.innerHTML='<ul>'+
- '<li><b>Abone dönüşümü:</b> Son 28 günde '+fmt(x.views)+' görüntülemeye karşılık '+fmt(x.gained)+' abone kazanılmış (yaklaşık %'+conversion+'). Videonun sonunda kısa ve doğal bir abone olma çağrısı deneyin.</li>'+
- '<li><b>Yerel gündem:</b> Gaziantep ve ilçelerinden doğrulanmış gelişmeleri 30–60 saniyelik Shorts ve daha kapsamlı saha haberleri olarak yayınlayın.</li>'+\n '<li><b>Belgesel ve bilgilendirme:</b> Tarih, kültür, şehir hafızası, bilim ve günlük yaşam konularında kaynaklı 5–12 dakikalık videolar hazırlayın; uzun videolardan Shorts kesitleri çıkarın.</li>'+
- '<li><b>Ulusal gündem:</b> Günün önemli gelişmesini kaynak göstererek kısa özet ve açıklayıcı takip videosu şeklinde sunun.</li>'+
- '<li><b>Haftalık yayın deneyi:</b> 3 yerel Shorts, 2 ulusal gündem videosu ve 1 röportaj yayınlayıp sonuçları karşılaştırın.</li>'+
- '<li><b>Ölçüm:</b> Bu panel şu anda abone, görüntüleme ve izlenme süresini izliyor. Tıklanma oranı ve izleyici tutma için YouTube Studio ayrıntılı raporlarını ayrıca inceleyin.</li></ul>';
+'use strict';
+let tokenClient=null,accessToken=null,latest={};let refreshTimer=null;const $=id=>document.getElementById(id);const fmt=n=>Number(n||0).toLocaleString('tr-TR');
+function setStatus(t,c='muted'){$('status').className='status '+c;$('status').textContent=t}
+function escapeText(s){return String(s||'').trim()}
+function generateDraft(){
+ const topic=escapeText($('topic').value),format=$('format').value,duration=$('duration').value,angle=escapeText($('angle').value);
+ if(!topic){$('topic').focus();setStatus('Önce içerik konusunu yazın.','bad');return}
+ const names={documentary:'BELGESEL',explainer:'BİLGİLENDİRME DOSYASI',news:'HABER DOSYASI',promo:'TANITIM FİLMİ',interview:'RÖPORTAJ',short:'SHORTS'};
+ const intro={documentary:'Bir şehrin hafızasında saklı kalan bu hikâyenin izini sürüyoruz.',explainer:'Bu konuda doğru bilinenleri ve merak edilen ayrıntıları açık, anlaşılır biçimde ele alıyoruz.',news:'Bu gelişmenin arka planını, etkilerini ve doğrulanmış bilgileri inceliyoruz.',promo:'Bu tanıtımda öne çıkan özellikleri, insanları ve deneyimi doğal bir anlatımla göstereceğiz.',interview:'Konuyu, deneyimi yaşayan veya uzmanlığı bulunan kişilerin anlatımıyla ele alıyoruz.',short:'Bir dakikadan kısa sürede merak edilen konunun özünü anlatıyoruz.'};
+ const scenes=format==='short'?['0–3 sn | Merak uyandıran soru veya güçlü görüntü','3–15 sn | Konunun kısa bağlamı','15–40 sn | En önemli 2–3 bilgi / görüntü','Son 5 sn | Sonuç ve izleyiciye soru']:['Açılış | Konuyu ve merak unsurunu tanıt; güçlü ama yanıltıcı olmayan görüntü kullan.','Bağlam | Konunun geçmişini ve neden önemli olduğunu açıkla.','Saha / kanıt | Mekân, belge, uzman veya tanık görüşüyle anlatımı destekle.','Derinleşme | Farklı bakışları ve doğrulanmış ayrıntıları aktar.','Sonuç | Ana mesajı toparla; izleyiciye düşünmesi için soru bırak.'];
+ const out=names[format]+'\nKONU: '+topic+'\nSÜRE: '+duration+'\nHEDEF / VURGU: '+(angle||'Genel izleyici')+'\n\nBAŞLIK ÖNERİLERİ\n1. '+topic+': Bilinmeyen Hikâye\n2. '+topic+' Hakkında Merak Edilenler\n3. '+topic+' | Geçmişten Bugüne\n\nAÇILIŞ / İLK CÜMLE\n'+intro[format]+'\n\nSAHNE PLANI\n'+scenes.map((s,i)=>(i+1)+'. '+s).join('\n')+'\n\nANLATICI METNİ TASLAĞI\nBugün '+topic+' konusunu ele alıyoruz. Önce bu konunun nerede ve nasıl ortaya çıktığını inceleyeceğiz. Ardından konuyla ilgili belgeleri, uzman görüşlerini ve sahadaki gözlemleri aktaracağız. Elde edilen bilgileri karşılaştırarak hangi noktaların doğrulandığını, hangilerinin henüz teyide ihtiyaç duyduğunu açıkça belirteceğiz. Amacımız, izleyiciye güvenilir ve anlaşılır bir içerik sunmak.\n\nSHORTS KESİT FİKİRLERİ\n• En şaşırtıcı doğrulanmış ayrıntı\n• Uzman / tanık görüşünden güçlü 20–40 saniye\n• “Bunu biliyor muydunuz?” formatında kısa bilgi\n\nYOUTUBE AÇIKLAMASI\nMedyantep TV’de '+topic+' konusunu kaynaklar ve saha görüntüleri eşliğinde inceliyoruz. Videoda aktarılan bilgilerin kaynakları ve ek notlar: [KAYNAKLARI BURAYA EKLEYİN]. Görüş ve önerilerinizi yorumlarda paylaşın.\n\nKAYNAK VE DOĞRULAMA NOTLARI\n• Kullanılacak resmi belge / kurum kaynağı: [EKLEYİN]\n• Uzman veya görüşü alınacak kişi: [EKLEYİN]\n• Çekim tarihi ve konumu: [EKLEYİN]\n• Doğrulanması gereken iddialar: [EKLEYİN]\n• Görsel / müzik lisans bilgileri: [EKLEYİN]\n\nNot: Bu metin bir üretim taslağıdır. Köşeli parantezli alanları doldurun; doğrulanmamış iddiaları yayınlamayın.';
+ $('scriptOutput').textContent=out;return out;
 }
-async function loadTopVideos(startDate,endDate){
- const q=new URLSearchParams({ids:'channel==MINE',startDate,endDate,metrics:'views,subscribersGained,averageViewDuration',dimensions:'video',sort:'-views',maxResults:'10'});
- const report=await api('https://youtubeanalytics.googleapis.com/v2/reports?'+q.toString());
- const rows=(report.rows||[]).slice(0,10),ids=rows.map(r=>r[0]).filter(Boolean);
- let titles={};
- if(ids.length){const data=await api('https://youtube.googleapis.com/youtube/v3/videos?part=snippet&id='+encodeURIComponent(ids.join(',')));(data.items||[]).forEach(v=>titles[v.id]=v.snippet.title)}
- const body=$('videoTable').querySelector('tbody');body.innerHTML='';
- if(!rows.length){body.innerHTML='<tr><td colspan="4" class="note" style="padding:12px">Bu dönemde video düzeyinde rapor verisi bulunamadı.</td></tr>';return}
- rows.forEach(r=>{const tr=document.createElement('tr');tr.style.borderBottom='1px solid #eef0f3';const title=document.createElement('td');title.style.padding='10px';title.textContent=titles[r[0]]||('Video '+r[0]);const vals=[r[1],r[2],Math.round(Number(r[3]||0))+' sn'];tr.appendChild(title);vals.forEach(v=>{const td=document.createElement('td');td.style.cssText='text-align:right;padding:10px;white-space:nowrap';td.textContent=typeof v==='number'?fmt(v):v;tr.appendChild(td)});body.appendChild(tr)});
-}
-function renderContentPlan(){
- const plan=[
- ['Pazartesi','Gaziantep haftaya başlarken: doğrulanmış yerel gündem özeti','1 Shorts + 1 kısa haber'],
- ['Salı','İlçelerden saha haberi veya vatandaşın gündemini anlatan röportaj','1 röportaj/Shorts'],
- ['Çarşamba','Türkiye gündemindeki önemli gelişme: kaynaklı ve tarafsız açıklama','1 gündem videosu'],
- ['Perşembe','Gaziantep’te hizmet, ulaşım veya ekonomi başlığı','1 saha Shorts'],
- ['Cuma','Haftanın öne çıkan 5 gelişmesi','1 haftalık özet'],
- ['Cumartesi','Sokak röportajı veya özel dosya','1 röportaj'],
- ['Pazar','Haftalık değerlendirme ve gelecek hafta takip edilecek konular','1 değerlendirme']
- ];
- const el=$('contentPlan');el.innerHTML='';const ul=document.createElement('ul');
- plan.forEach(p=>{const li=document.createElement('li');li.style.marginBottom='9px';const b=document.createElement('b');b.textContent=p[0]+': ';li.appendChild(b);li.appendChild(document.createTextNode(p[1]+' — '+p[2]));ul.appendChild(li)});el.appendChild(ul);
-}
-function downloadWeeklyReport(){
- const x=latestSummary;if(!x.views){status('Önce YouTube verilerini bağlayıp güncelleyin.','bad');return}
- const rows=[['Medyantep TV - Büyüme raporu'],['Metrik','Son 28 gün'],['Abone sayısı',x.subs],['Görüntüleme',x.views],['Kazanılan aboneler',x.gained],['İzlenme süresi (saat)',x.watchHours],['Günlük veri satırı',x.days],[],['Öneri','Aksiyon'],['Yerel haber','3 yerel Shorts ve saha haberi testi'],['Ulusal gündem','2 kısa gündem videosu testi'],['Röportaj','1 özel röportaj yayınlayıp performansını ölç']];
- const csv='\\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\\r\
-');
- const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
- a.href=url;a.download='medyantep-tv-buyume-raporu.csv';a.click();URL.revokeObjectURL(url);
-}
-
-function status(t,cls='muted'){$('status').className='status '+cls;$('status').textContent=t}
-function auth(){
- const clientId=$('clientId').value.trim();
- if(!clientId){status('Önce Google OAuth İstemci Kimliği girin.','bad');return}
- if(!window.google?.accounts?.oauth2){status('Google kimlik servisi yüklenemedi. Sayfayı yenileyip tekrar deneyin.','bad');return}
- tokenClient=google.accounts.oauth2.initTokenClient({client_id:clientId,scope:'https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly',callback:async r=>{if(r.error){status('Google bağlantısı tamamlanamadı: '+r.error,'bad');return}accessToken=r.access_token;status('Bağlantı kuruldu. Kanal analizleri alınıyor…','good');await loadAnalytics()}});
- tokenClient.requestAccessToken({prompt:'consent'});
-}
-async function api(url){const r=await fetch(url,{headers:{Authorization:'Bearer '+accessToken}});if(!r.ok)throw new Error('YouTube API: '+r.status+' '+(await r.text()).slice(0,180));return r.json()}
-async function loadAnalytics(){
- try{
-  const ch=await api('https://youtube.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true');
-  const c=ch.items?.[0];if(!c)throw new Error('Bu Google hesabında yönetilen YouTube kanalı bulunamadı.');
-  $('subs').textContent=fmt(c.statistics.subscriberCount);
-  const end=new Date(),start=new Date();start.setDate(end.getDate()-28);
-  const date=d=>d.toISOString().slice(0,10);
-  const q=new URLSearchParams({ids:'channel==MINE',startDate:date(start),endDate:date(end),metrics:'views,subscribersGained,estimatedMinutesWatched',dimensions:'day',sort:'day'});
-  const report=await api('https://youtubeanalytics.googleapis.com/v2/reports?'+q.toString());
-  await loadTopVideos(date(start),date(end));
-  const rows=report.rows||[];let views=0,gained=0,minutes=0;
-  rows.forEach(r=>{views+=Number(r[1]||0);gained+=Number(r[2]||0);minutes+=Number(r[3]||0)});
-  $('views').textContent=fmt(views);$('gained').textContent=fmt(gained);$('watch').textContent=fmt(Math.round(minutes/60));
-  const max=Math.max(1,...rows.map(r=>Number(r[1]||0)));$('chart').innerHTML='';
-  rows.slice(-28).forEach(r=>{const b=document.createElement('div');b.className='bar';b.style.height=Math.max(3,Number(r[1]||0)/max*135)+'px';const s=document.createElement('span');s.textContent=String(r[0]).slice(5);b.appendChild(s);$('chart').appendChild(b)});
-  $('chartNote').textContent='Son 28 gün: '+date(start)+' – '+date(end)+'. Günlük görüntüleme.';
-  latestSummary={views,gained,watchHours:Math.round(minutes/60),days:rows.length,subs:Number(c.statistics.subscriberCount||0)};
-  renderRecommendations(latestSummary);
-  status('Kanal başarıyla bağlandı. Veriler güncellendi.','good');
- }catch(e){status(e.message,'bad')}
-}
-$('connect').addEventListener('click',auth);
-$('weeklyReport').addEventListener('click',downloadWeeklyReport);\nrenderContentPlan();
-$('disconnect').addEventListener('click',()=>{if(accessToken&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(accessToken,()=>{});accessToken=null;tokenClient=null;['subs','views','gained','watch'].forEach(id=>$(id).textContent='—');$('chart').innerHTML='';status('Bağlantı kesildi.');});
+function loadDrafts(){let arr=[];try{arr=JSON.parse(localStorage.getItem('mtv_drafts')||'[]')}catch(e){}const el=$('draftList');el.innerHTML='';if(!arr.length){el.textContent='Henüz kaydedilmiş taslak yok.';return}arr.slice().reverse().forEach((d,i)=>{const box=document.createElement('div');box.className='listitem';const b=document.createElement('b');b.textContent=d.topic+' ';const small=document.createElement('span');small.textContent='— '+d.date;const open=document.createElement('button');open.className='light';open.style.marginLeft='8px';open.textContent='Aç';open.onclick=()=>{$('topic').value=d.topic;$('scriptOutput').textContent=d.text};box.append(b,small,open);el.appendChild(box)})}
+function saveDraft(){const t=$('scriptOutput').textContent;if(!t||t.startsWith('Konu yazıp')){setStatus('Önce bir taslak oluşturun.','bad');return}let a=[];try{a=JSON.parse(localStorage.getItem('mtv_drafts')||'[]')}catch(e){}a.push({topic:escapeText($('topic').value),date:new Date().toLocaleString('tr-TR'),text:t});try{localStorage.setItem('mtv_drafts',JSON.stringify(a.slice(-40)));loadDrafts();setStatus('Taslak bu tarayıcıya kaydedildi.','good')}catch(e){setStatus('Tarayıcı depolama alanına kaydedilemedi.','bad')}}
+function renderSchedule(){const data=[['Pazartesi','Yerel gündem','Shorts + haber'],['Salı','İnsan ve emek','Röportaj'],['Çarşamba','Ulusal gündem','Açıklayıcı video'],['Perşembe','Şehir hafızası','Belgesel çekimi'],['Cuma','Haftanın özeti','Özet video'],['Cumartesi','Tanıtım / özel dosya','Saha içeriği'],['Pazar','Bilim, çevre, rehber','Bilgilendirme']];$('schedule').innerHTML='';data.forEach(x=>{const d=document.createElement('div');d.className='metric';d.innerHTML='<small>'+x[0]+'</small><strong style="font-size:17px">'+x[1]+'</strong><p class="note">'+x[2]+'</p>'; $('schedule').appendChild(d)});$('weekly').innerHTML='<ul>'+data.map(x=>'<li><b>'+x[0]+':</b> '+x[1]+' — '+x[2]+'</li>').join('')+'</ul>'}
+async function api(url){const r=await fetch(url,{headers:{Authorization:'Bearer '+accessToken}});if(!r.ok){let msg='';try{msg=(await r.text()).slice(0,160)}catch(e){}throw new Error('YouTube API '+r.status+' '+msg)}return r.json()}
+async function loadAnalytics(){if(!accessToken)return;try{setStatus('YouTube verileri alınıyor…');const ch=await api('https://youtube.googleapis.com/youtube/v3/channels?part=statistics&mine=true');const c=ch.items&&ch.items[0];if(!c)throw new Error('Bu hesapta yönetilen kanal bulunamadı.');const end=new Date(),start=new Date();start.setDate(end.getDate()-28);const date=d=>d.toISOString().slice(0,10);const q=new URLSearchParams({ids:'channel==MINE',startDate:date(start),endDate:date(end),metrics:'views,subscribersGained,estimatedMinutesWatched',dimensions:'day',sort:'day'});const rep=await api('https://youtubeanalytics.googleapis.com/v2/reports?'+q);const rows=rep.rows||[];let views=0,gained=0,mins=0;rows.forEach(r=>{views+=+r[1]||0;gained+=+r[2]||0;mins+=+r[3]||0});latest={subs:+c.statistics.subscriberCount||0,views,gained,watch:Math.round(mins/60),days:rows.length};$('subs').textContent=fmt(latest.subs);$('views').textContent=fmt(views);$('gained').textContent=fmt(gained);$('watch').textContent=fmt(latest.watch);$('chart').innerHTML='';const max=Math.max(1,...rows.map(r=>+r[1]||0));rows.forEach(r=>{const b=document.createElement('div');b.className='bar';b.style.height=Math.max(3,(+r[1]||0)/max*115)+'px';const s=document.createElement('span');s.textContent=String(r[0]).slice(5);b.appendChild(s);$('chart').appendChild(b)});$('chartNote').textContent='Son 28 gün günlük görüntüleme • Son kontrol: '+new Date().toLocaleString('tr-TR');$('topVideos').textContent='Toplam '+fmt(views)+' görüntüleme. Video bazlı detaylar YouTube Studio’da incelenebilir.';setStatus('Kanal verileri güncellendi.','good')}catch(e){setStatus(e.message,'bad')}}
+function connect(){const id=$('clientId').value.trim();if(!id){setStatus('OAuth istemci kimliğini girin.','bad');return}if(!window.google?.accounts?.oauth2){setStatus('Google giriş servisi henüz yüklenmedi. Birkaç saniye sonra deneyin.','bad');return}tokenClient=google.accounts.oauth2.initTokenClient({client_id:id,scope:'https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly',callback:async r=>{if(r.error){setStatus('Google bağlantısı başarısız: '+r.error,'bad');return}accessToken=r.access_token;await loadAnalytics();clearInterval(refreshTimer);refreshTimer=setInterval(loadAnalytics,30*60*1000)}});tokenClient.requestAccessToken({prompt:'consent'})}
+function report(){if(!latest.views){setStatus('Önce kanalı bağlayıp verileri alın.','bad');return}const rows=[['Metrik','Son 28 gün'],['Abone',latest.subs],['Görüntüleme',latest.views],['Kazanılan abone',latest.gained],['İzlenme saati',latest.watch]];const csv='\uFEFF'+rows.map(r=>r.join(';')).join('\r\n');const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='medyantep-tv-rapor.csv';a.click();URL.revokeObjectURL(u)}
+$('connect').onclick=connect;$('refresh').onclick=loadAnalytics;$('disconnect').onclick=()=>{clearInterval(refreshTimer);if(accessToken&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(accessToken,()=>{});accessToken=null;latest={};['subs','views','gained','watch'].forEach(id=>$(id).textContent='—');$('chart').innerHTML='';setStatus('Bağlantı kesildi.')};$('generate').onclick=generateDraft;$('saveDraft').onclick=saveDraft;$('copyDraft').onclick=async()=>{try{await navigator.clipboard.writeText($('scriptOutput').textContent);setStatus('Taslak kopyalandı.','good')}catch(e){setStatus('Kopyalama desteklenmedi; metni seçip kopyalayın.','bad')}};$('downloadDraft').onclick=()=>{const b=new Blob([$('scriptOutput').textContent],{type:'text/plain;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='medyantep-video-taslagi.txt';a.click();URL.revokeObjectURL(u)};$('weeklyReport').onclick=report;renderSchedule();loadDrafts();
 </script></body></html>
