@@ -42,7 +42,55 @@ body{background:#eaf0fa;padding-top:0}
 @media(max-width:1100px){.menu-toggle{display:block;flex:none}.appbar{padding:9px 12px}.sidebar{display:block;transform:translateX(-105%);transition:transform .22s ease;top:0;width:min(290px,84vw);padding-top:88px;box-shadow:12px 0 30px #0005}.sidebar.open{transform:translateX(0)}.shell{margin-left:0}.appbar{z-index:30}.sidebrand{height:110px}.sidebrand img{width:94px;height:94px}.sidenav a{padding:12px;font-size:14px}.nav-scrim{display:none;position:fixed;inset:0;background:#02081788;z-index:18}.nav-scrim.show{display:block}}
 @media(max-width:560px){.appbar{min-height:70px;gap:8px}.brand img{width:clamp(132px,39vw,190px);height:42px}.brandcopy{padding-left:7px}.brandcopy h1{font-size:13px}.brandcopy p{font-size:9px;line-height:1.2}.bar-right{gap:5px}.avatar{width:30px;height:30px;font-size:11px}.welcome{min-height:120px;padding:17px 15px}.welcome:after{width:120px;height:80px;right:0;top:18px}.welcome h2{font-size:20px;max-width:75%}.welcome p{max-width:76%;font-size:11px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{display:flex;flex-direction:column}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));order:2}.modules{grid-template-columns:repeat(2,minmax(0,1fr))}.module{min-height:90px;align-items:center}.module h3{font-size:12px}.module p{font-size:10px}.panel h3{font-size:11px}.status,.summary{font-size:10px}.notice{font-size:10px}.quickgrid{gap:5px}}
 @media(max-width:380px){.modules,.side{grid-template-columns:1fr}.welcome h2{max-width:100%}.welcome p{max-width:100%}.welcome:after{opacity:.25}}
-@media(max-width:1100px){.sidebar{display:block!important;transform:translateX(-105%)}.sidebar.open{transform:translateX(0)}.menu-toggle{display:block!important}}\n</style></head><body>
+@media(max-width:1100px){.sidebar{display:block!important;transform:translateX(-105%)}.sidebar.open{transform:translateX(0)}.menu-toggle{display:block!important}}\n
+/* Reference dashboard visual system: desktop-first, responsive mobile */
+.appbar{min-height:96px;padding:8px 28px 8px 270px;gap:22px;background:#020d26;border-bottom:3px solid #ed101b}
+.brand img{width:clamp(260px,25vw,390px);height:76px;object-fit:contain}
+.brandcopy h1{font-size:clamp(20px,2vw,27px)}
+.brandcopy p{font-size:14px}
+.bar-right:before{content:"⌕  Panelde ara...";width:190px;height:40px}
+.bar-right:after{content:"♧     ✉";color:#fff;font-size:23px;letter-spacing:10px}
+.sidebar{top:99px;padding-top:12px;width:248px}
+.sidebrand{height:164px;border:0;background:transparent}
+.sidebrand img{width:145px;height:145px}
+.sidenav a{font-size:15px;padding:12px 13px}
+.shell{margin-left:248px;padding:0 20px 26px;background:#eaf0fa}
+.welcome{min-height:166px;margin:0 0 16px;padding:28px 32px;border-radius:0 0 18px 18px;border-bottom:4px solid #ed101b;background:linear-gradient(90deg,#07152f 0%,#32152d 34%,#7b2336 60%,#101b37 100%),url('./castle-banner.svg') right center/auto 100% no-repeat;isolation:isolate}
+.welcome:after{content:"";position:absolute;inset:0 0 0 auto;width:58%;height:100%;background:url('./castle-banner.svg') center/cover no-repeat;opacity:.98;z-index:0;pointer-events:none}
+.welcome h2,.welcome p{z-index:2}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:0 0 18px}
+.stat{min-height:88px;padding:15px 18px;border-radius:14px}
+.layout{grid-template-columns:minmax(0,1fr) 245px;gap:14px}
+.section-title{font-size:22px;margin:15px 0 10px}
+.modules{gap:10px}
+.module{min-height:76px;padding:12px 15px;border-radius:15px;box-shadow:0 4px 12px #06132d18}
+.module .ico{width:52px;height:52px;font-size:27px}
+.module h3{font-size:18px}
+.module p{font-size:13px}
+.panel{padding:12px;border-radius:15px}
+.panel h3{font-size:15px}
+.foot{margin-top:18px;padding:15px;background:#f8faff;border-radius:30px;font-size:13px}
+@media(max-width:1100px){.appbar{padding:9px 14px}.sidebar{top:0;padding-top:90px}.shell{margin:0}.welcome{border-radius:0 0 16px 16px}.bar-right:before{display:none}}
+@media(max-width:560px){
+.appbar{min-height:72px;padding:8px 10px;gap:8px}
+.brand img{width:clamp(138px,39vw,190px);height:44px}
+.brandcopy{padding-left:8px}.brandcopy h1{font-size:12px;line-height:1.15}.brandcopy p{font-size:9px}
+.bar-right:after{display:none}.avatar{width:30px;height:30px}
+.shell{padding:0 9px 20px}
+.welcome{min-height:145px;padding:20px 16px;background:linear-gradient(90deg,#07152fdd,#32152ddd),url('./castle-banner.svg') center/cover no-repeat}
+.welcome:after{width:66%;background:url('./castle-banner.svg') center/cover no-repeat;opacity:.68}
+.welcome h2{font-size:20px;max-width:100%}.welcome p{font-size:11px;max-width:80%}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.stat{min-height:72px;padding:10px;border-radius:12px}.stat .symbol{width:35px;height:35px;font-size:19px}.stat strong{font-size:20px}
+.layout{display:flex;flex-direction:column}.layout>div{order:1}.layout>.side{order:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.modules{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.module{min-height:94px;padding:10px 8px;gap:8px;align-items:center}
+.module .ico{width:36px;height:36px;font-size:19px}.module h3{font-size:12px}.module p{font-size:10px}
+.section-title{font-size:16px;margin:17px 0 9px}
+.panel{padding:9px}.panel h3{font-size:11px;padding:8px}
+.notice{font-size:10px}
+}
+</style></head><body>
 <header class="appbar"><button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">☰</button><div class="brand"><img src="./wordmark.svg?v=9" alt="Medyantep Gaziantep’in Haber Merkezi"><div class="brandcopy"><h1>Medyantep Yönetim Merkezi</h1><p>Haber Portalı ve TV Stüdyosu · Tek Panel</p></div></div><div class="bar-right"><div class="date" id="today"></div><div class="avatar" aria-label="Yönetici">EB</div></div></header>
 <nav class="sidebar"><div class="sidebrand"><img src="./icon.svg?v=8" alt="Medyantep"></div><div class="sidenav"><a class="active" href="./"><span>⌂</span>Ana Sayfa</a><a href="https://medyantep.com.tr/admin/"><span>▤</span>Haber Yönetimi　›</a><a href="https://medyantep.com.tr/"><span>◉</span>Haber Akışı　›</a><a href="https://medyantep.com.tr/"><span>▱</span>Kategoriler　›</a><a href="https://medyantep.com.tr/"><span>▧</span>Medya Kütüphanesi　›</a><a href="https://medyantep.com.tr/youtube-growth/"><span>▣</span>TV Stüdyosu　›</a><a href="https://medyantep.com.tr/youtube-growth/#productionBoard"><span>▷</span>Video Yönetimi　›</a><a href="https://studio.youtube.com/"><span>▶</span>YouTube Studio</a><a href="https://medyantep.com.tr/youtube-growth/"><span>▥</span>Kanal İstatistikleri</a><a href="#"><span>♙</span>Kullanıcılar</a><a href="#"><span>⚙</span>Site Ayarları</a><a href="#"><span>♧</span>Entegrasyonlar</a><a href="#"><span>▤</span>Raporlar</a></div></nav><div class="nav-scrim" id="navScrim"></div><main class="shell"><section class="welcome"><h2>Hoş Geldiniz, Eray Bulut 👋</h2><p>Medyantep Yönetim Merkezi’ne hoş geldiniz.</p></section>
 <div class="notice"><b>Erişim güvenliği:</b> Yönetim sayfasının yalnızca size açık olduğundan emin olmak için Cloudflare Access girişini ayrıca test edin. Bu sayfa tek başına kimlik doğrulaması sağlamaz.</div>
