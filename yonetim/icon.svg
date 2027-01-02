@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#101827"/>
-<rect x="76" y="76" width="360" height="360" rx="82" fill="#d90016"/>
-<path d="M160 350V218c0-35 23-58 58-58 25 0 43 11 53 30 11-19 30-30 56-30 39 0 65 27 65 70v120h-63V239c0-15-7-24-20-24-13 0-21 10-21 25v110h-62V239c0-15-7-24-20-24-13 0-21 10-21 25v110z" fill="#fff"/>
-<path d="M112 394H400" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+<rect width="512" height="512" rx="112" fill="#00102d"/>
+<circle cx="256" cy="256" r="226" fill="none" stroke="#fff" stroke-width="13"/>
+<circle cx="256" cy="256" r="210" fill="none" stroke="#ed101b" stroke-width="10"/>
+<image href="../assets/medyantep-logo.svg" x="38" y="190" width="436" height="132" preserveAspectRatio="xMidYMid meet"/>
 </svg>
