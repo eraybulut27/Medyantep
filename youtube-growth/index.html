@@ -31,6 +31,16 @@
 <div id="recommendations" class="note">Kanal verileri yenilendiğinde öneriler burada gösterilir.</div>
 </section>
 <section class="panel">
+<h2 style="margin-top:0">En iyi performanslı videolar</h2>
+<p class="note">Son 28 günde görüntüleme ve kazanılan aboneye göre sıralanır. Veriler yalnızca kanal sahibinin izniyle alınır.</p>
+<div style="overflow-x:auto"><table id="videoTable" style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:10px;border-bottom:1px solid #e4e7ec">Video</th><th style="text-align:right;padding:10px;border-bottom:1px solid #e4e7ec">Görüntüleme</th><th style="text-align:right;padding:10px;border-bottom:1px solid #e4e7ec">Abone</th><th style="text-align:right;padding:10px;border-bottom:1px solid #e4e7ec">Ort. izleme</th></tr></thead><tbody><tr><td colspan="4" class="note" style="padding:12px">Kanal bağlantısı kurulduğunda yüklenecek.</td></tr></tbody></table></div>
+</section>
+<section class="panel">
+<h2 style="margin-top:0">7 günlük içerik takvimi</h2>
+<p class="note">Medyantep TV için gerçek ve organik izleyici kazanımına yönelik yayın taslağı. Haberleri yayınlamadan önce doğrulayın.</p>
+<div id="contentPlan" class="note"></div>
+</section>
+<section class="panel">
 <h2 style="margin-top:0">Haftalık büyüme raporu</h2>
 <p class="note">Güncel analiz özetini ve en iyi performanslı içeriklere yönelik çalışma notlarını CSV dosyası olarak indirebilirsiniz.</p>
 <button id="weeklyReport" class="secondary" type="button">Büyüme raporunu indir</button>
@@ -51,6 +61,29 @@ function renderRecommendations(x){
  '<li><b>Ulusal gündem:</b> Günün önemli gelişmesini kaynak göstererek kısa özet ve açıklayıcı takip videosu şeklinde sunun.</li>'+
  '<li><b>Haftalık yayın deneyi:</b> 3 yerel Shorts, 2 ulusal gündem videosu ve 1 röportaj yayınlayıp sonuçları karşılaştırın.</li>'+
  '<li><b>Ölçüm:</b> Bu panel şu anda abone, görüntüleme ve izlenme süresini izliyor. Tıklanma oranı ve izleyici tutma için YouTube Studio ayrıntılı raporlarını ayrıca inceleyin.</li></ul>';
+}
+async function loadTopVideos(startDate,endDate){
+ const q=new URLSearchParams({ids:'channel==MINE',startDate,endDate,metrics:'views,subscribersGained,averageViewDuration',dimensions:'video',sort:'-views',maxResults:'10'});
+ const report=await api('https://youtubeanalytics.googleapis.com/v2/reports?'+q.toString());
+ const rows=(report.rows||[]).slice(0,10),ids=rows.map(r=>r[0]).filter(Boolean);
+ let titles={};
+ if(ids.length){const data=await api('https://youtube.googleapis.com/youtube/v3/videos?part=snippet&id='+encodeURIComponent(ids.join(',')));(data.items||[]).forEach(v=>titles[v.id]=v.snippet.title)}
+ const body=$('videoTable').querySelector('tbody');body.innerHTML='';
+ if(!rows.length){body.innerHTML='<tr><td colspan="4" class="note" style="padding:12px">Bu dönemde video düzeyinde rapor verisi bulunamadı.</td></tr>';return}
+ rows.forEach(r=>{const tr=document.createElement('tr');tr.style.borderBottom='1px solid #eef0f3';const title=document.createElement('td');title.style.padding='10px';title.textContent=titles[r[0]]||('Video '+r[0]);const vals=[r[1],r[2],Math.round(Number(r[3]||0))+' sn'];tr.appendChild(title);vals.forEach(v=>{const td=document.createElement('td');td.style.cssText='text-align:right;padding:10px;white-space:nowrap';td.textContent=typeof v==='number'?fmt(v):v;tr.appendChild(td)});body.appendChild(tr)});
+}
+function renderContentPlan(){
+ const plan=[
+ ['Pazartesi','Gaziantep haftaya başlarken: doğrulanmış yerel gündem özeti','1 Shorts + 1 kısa haber'],
+ ['Salı','İlçelerden saha haberi veya vatandaşın gündemini anlatan röportaj','1 röportaj/Shorts'],
+ ['Çarşamba','Türkiye gündemindeki önemli gelişme: kaynaklı ve tarafsız açıklama','1 gündem videosu'],
+ ['Perşembe','Gaziantep’te hizmet, ulaşım veya ekonomi başlığı','1 saha Shorts'],
+ ['Cuma','Haftanın öne çıkan 5 gelişmesi','1 haftalık özet'],
+ ['Cumartesi','Sokak röportajı veya özel dosya','1 röportaj'],
+ ['Pazar','Haftalık değerlendirme ve gelecek hafta takip edilecek konular','1 değerlendirme']
+ ];
+ const el=$('contentPlan');el.innerHTML='';const ul=document.createElement('ul');
+ plan.forEach(p=>{const li=document.createElement('li');li.style.marginBottom='9px';const b=document.createElement('b');b.textContent=p[0]+': ';li.appendChild(b);li.appendChild(document.createTextNode(p[1]+' — '+p[2]));ul.appendChild(li)});el.appendChild(ul);
 }
 function downloadWeeklyReport(){
  const x=latestSummary;if(!x.views){status('Önce YouTube verilerini bağlayıp güncelleyin.','bad');return}
@@ -79,6 +112,7 @@ async function loadAnalytics(){
   const date=d=>d.toISOString().slice(0,10);
   const q=new URLSearchParams({ids:'channel==MINE',startDate:date(start),endDate:date(end),metrics:'views,subscribersGained,estimatedMinutesWatched',dimensions:'day',sort:'day'});
   const report=await api('https://youtubeanalytics.googleapis.com/v2/reports?'+q.toString());
+  await loadTopVideos(date(start),date(end));
   const rows=report.rows||[];let views=0,gained=0,minutes=0;
   rows.forEach(r=>{views+=Number(r[1]||0);gained+=Number(r[2]||0);minutes+=Number(r[3]||0)});
   $('views').textContent=fmt(views);$('gained').textContent=fmt(gained);$('watch').textContent=fmt(Math.round(minutes/60));
@@ -91,6 +125,6 @@ async function loadAnalytics(){
  }catch(e){status(e.message,'bad')}
 }
 $('connect').addEventListener('click',auth);
-$('weeklyReport').addEventListener('click',downloadWeeklyReport);
+$('weeklyReport').addEventListener('click',downloadWeeklyReport);\nrenderContentPlan();
 $('disconnect').addEventListener('click',()=>{if(accessToken&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(accessToken,()=>{});accessToken=null;tokenClient=null;['subs','views','gained','watch'].forEach(id=>$(id).textContent='—');$('chart').innerHTML='';status('Bağlantı kesildi.');});
 </script></body></html>
