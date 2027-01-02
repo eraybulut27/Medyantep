@@ -1,0 +1,49 @@
+name: Medyantep site health monitor
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: medyantep-site-health
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check public pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          check_url() {
+            local url="$1"
+            local expected="$2"
+            local body
+            local code
+            body="$(mktemp)"
+            code="$(curl --location --silent --show-error --max-time 35 \
+              --output "$body" --write-out '%{http_code}' "$url")"
+            echo "$url -> HTTP $code"
+            if [[ "$code" -lt 200 || "$code" -ge 400 ]]; then
+              echo "::error title=Page unavailable::$url returned HTTP $code"
+              cat "$body" | head -c 1200
+              rm -f "$body"
+              return 1
+            fi
+            if ! grep -qi "$expected" "$body"; then
+              echo "::error title=Expected content missing::$url did not contain expected marker: $expected"
+              cat "$body" | head -c 1200
+              rm -f "$body"
+              return 1
+            fi
+            rm -f "$body"
+          }
+          check_url "https://medyantep.com.tr/" "Medyantep"
+          check_url "https://medyantep.com.tr/youtube-growth/" "Medyantep TV"
+          echo "All monitored pages responded successfully."
