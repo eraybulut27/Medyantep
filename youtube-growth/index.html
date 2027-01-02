@@ -12,6 +12,29 @@
 .queue-priority{font-size:10px;font-weight:800;color:#a32635}.queue-empty{padding:16px;border:1px dashed #d0d5dd;border-radius:9px;text-align:center;color:#667085}
 @media(max-width:760px){.queue-row{grid-template-columns:1fr 1fr}.queue-row>div:first-child{grid-column:1/-1}.queue-row .queue-delete{justify-self:end}}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.wrap{padding:14px}.metric strong{font-size:21px}}@media(max-width:380px){.grid{grid-template-columns:1fr 1fr}}
+
+/* Mobil ekran uyumu: uzun içeriklerin yatay taşmasını önle */
+html{width:100%;max-width:100%;overflow-x:hidden}
+body,main,.wrap{width:100%;max-width:100%;min-width:0}
+.wrap{overflow-x:clip}
+.panel,.metric,.two,.two>div,.field{min-width:0;max-width:100%}
+.output{width:100%;max-width:100%;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;overflow-x:hidden}
+input,select,textarea{min-width:0;max-width:100%}
+.row{min-width:0;max-width:100%}
+@media(max-width:760px){
+ .two{grid-template-columns:minmax(0,1fr)}
+ .two>div{width:100%;min-width:0}
+ .panel{padding:16px}
+ .output{font-size:14px;line-height:1.65;padding:12px}
+ .actions button{max-width:100%}
+}
+@media(max-width:420px){
+ .wrap{padding:10px}
+ .panel{padding:13px;border-radius:13px}
+ .row>.field{min-width:0;flex-basis:100%}
+ .row>button{max-width:100%}
+ .output{font-size:13px}
+}
 </style>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
