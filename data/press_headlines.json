@@ -1,6 +1,12 @@
 {
-  "updated_at": "2027-01-02T11:16:58.649992+00:00",
+  "updated_at": "2027-01-02T11:46:57.497557+00:00",
   "items": [
+    {
+      "paper": "Hürriyet",
+      "group": "national",
+      "title": "Türkiye'den İran'daki vatandaşlara güvenlik uyarısı: Askeri alanlardan uzak durun",
+      "link": "https://www.hurriyet.com.tr/gundem/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-43435251"
+    },
     {
       "paper": "Hürriyet",
       "group": "national",
@@ -104,12 +110,6 @@
       "link": "https://www.hurriyet.com.tr/gundem/gok-vatanin-yildizlari-yarisiyor-43434834"
     },
     {
-      "paper": "Hürriyet",
-      "group": "national",
-      "title": "71 yıl sonra öğrenci affıyla döndü... 98’lik üniversiteli",
-      "link": "https://www.hurriyet.com.tr/gundem/71-yil-sonra-ogrenci-affiyla-dondu-98lik-universiteli-43434837"
-    },
-    {
       "paper": "Sabah",
       "group": "national",
       "title": "SON DAKİKA! İran’ın zirvesindeki 17 isim hedef listesinde! İsrail basınından çarpıcı iddia!",
@@ -118,8 +118,8 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "ABD Başkanı Donald Trump: “İran’ı savaşarak yenmek anlaşmaktan daha kolay\"",
-      "link": "https://www.sabah.com.tr/dunya/abd-baskani-donald-trump-irani-savasarak-yenmek-anlasmaktan-daha-kolay-7734814"
+      "title": "Irak'a saldırı anı saniye saniye kamerada! Kameralar canlı yayındayken bombalar patladı",
+      "link": "https://www.sabah.com.tr/gundem/2027/01/02/iraka-saldiri-ani-saniye-saniye-kamerada-kameralar-canli-yayindayken-bombalar-patladi"
     },
     {
       "paper": "Sabah",
@@ -130,20 +130,26 @@
     {
       "paper": "Sabah",
       "group": "national",
+      "title": "ABD Başkanı Donald Trump: “İran’ı savaşarak yenmek anlaşmaktan daha kolay\"",
+      "link": "https://www.sabah.com.tr/dunya/abd-baskani-donald-trump-irani-savasarak-yenmek-anlasmaktan-daha-kolay-7734814"
+    },
+    {
+      "paper": "Sabah",
+      "group": "national",
       "title": "SON DAKİKA! İran’dan peş peşe açıklamalar: Hedef listesi güncellendi! \"ABD’ye benzeri görülmemiş karşılık vereceğiz\"",
       "link": "https://www.sabah.com.tr/dunya/son-dakika-irandan-pes-pese-aciklamalar-hedef-listesi-guncellendi-abdye-benzeri-gorulmemis-karsilik-verecegiz-7734799"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "A Haber Tahran sokaklarında: İsrailliler sığınakta, İranlılar meydanda! Ellerinde bayraklarla protestolar düzenliyorlar",
-      "link": "https://www.sabah.com.tr/dunya/a-haber-tahran-sokaklarinda-israilliler-siginakta-iranlilar-meydanda-ellerinde-bayraklarla-protestolar-duzenliyorlar-7734796"
+      "title": "Galatasaray'da 3 imza birden! Cimbom'dan iç transfer operasyonu...",
+      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/galatasarayda-3-imza-birden-cimbomdan-ic-transfer-operasyonu"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Galatasaray'da 3 imza birden! Cimbom'dan iç transfer operasyonu...",
-      "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/galatasarayda-3-imza-birden-cimbomdan-ic-transfer-operasyonu"
+      "title": "A Haber Tahran sokaklarında: İsrailliler sığınakta, İranlılar meydanda! Ellerinde bayraklarla protestolar düzenliyorlar",
+      "link": "https://www.sabah.com.tr/dunya/a-haber-tahran-sokaklarinda-israilliler-siginakta-iranlilar-meydanda-ellerinde-bayraklarla-protestolar-duzenliyorlar-7734796"
     },
     {
       "paper": "Sabah",
@@ -160,20 +166,20 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "MEMUR ZAMMI OCAK 2027 | Memura ortalama 100 bin TL! Polis, öğretmen, doktor... İşte 3'lü maaş hesaplama tablosu",
-      "link": "https://www.sabah.com.tr/ekonomi/memur-zammi-ocak-2027-memura-en-az-100-bin-tl-polis-ogretmen-doktor-iste-3lu-maas-hesaplama-tablosu-7734786"
-    },
-    {
-      "paper": "Sabah",
-      "group": "national",
       "title": "George Ilenikhena, Galatasaray için gemileri yaktı! Suudi Arabistan'da büyük kriz...",
       "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/george-ilenikhena-galatasaray-icin-gemileri-yakti-suudi-arabistanda-buyuk-kriz"
     },
     {
       "paper": "Sözcü",
       "group": "national",
-      "title": "Koreliler sazlardan küçük tekneler örerek ateşe verdiler",
-      "link": "https://www.sozcu.com.tr/koreliler-sazlardan-kucuk-tekneler-orerek-atese-verdiler-p395665"
+      "title": "Nasr suresinin anlamı nedir? Hamaney'in paylaşımıyla gündemde!",
+      "link": "https://www.sozcu.com.tr/nasr-suresinin-anlami-nedir-hamaney-in-paylasimiyla-gundemde-p395667"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Galatasaray’da ilk ayrılık açıklandı: İşte yeni takımı",
+      "link": "https://www.sozcu.com.tr/galatasaray-da-ilk-ayrilik-aciklandi-iste-yeni-takimi-p395666"
     },
     {
       "paper": "Sözcü",
@@ -198,12 +204,6 @@
       "group": "national",
       "title": "Köfteci Yusuf'ta bugün her şeye zam geldi",
       "link": "https://www.sozcu.com.tr/kofteci-yusuf-ta-bugun-her-seye-zam-geldi-p395655"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Yeni yaşını sahnede kutlayan İbrahim Tatlıses'in son hali gündem oldu",
-      "link": "https://www.sozcu.com.tr/yeni-yasini-sahnede-kutlayan-ibrahim-tatlises-in-son-hali-gundem-oldu-p395654"
     },
     {
       "paper": "Sözcü",
@@ -280,6 +280,24 @@
     {
       "paper": "Milliyet",
       "group": "national",
+      "title": "Dışişleri Bakanı Hakan Fidan, İranlı mevkidaşı Arakçi ile telefonda görüştü",
+      "link": "https://www.milliyet.com.tr/dunya/son-dakika-disisleri-bakani-hakan-fidan-iranli-mevkidasi-arakci-ile-telefonda-gorustu-7838185"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "İran basını duyurdu! ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+      "link": "https://www.milliyet.com.tr/dunya/son-dakika-iran-basini-duyurdu-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu-7838180"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "İran füzeleri havada imha edildi, parçaları Suriye'ye düştü",
+      "link": "https://www.milliyet.com.tr/gundem/iran-fuzeleri-havada-imha-edildi-parcalari-suriyeye-dustu-7838178"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
       "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD-İsrail saldırısında öldüğü iddia edilmişti! Mücteba Hamaney yaşıyor mu? İran'dan ilk açıklama",
       "link": "https://www.milliyet.com.tr/dunya/live-son-dakika-irandan-pes-pese-misillemeler-abd-buyukelciligine-saldiri-sicak-goruntu-7837954"
     },
@@ -288,30 +306,6 @@
       "group": "national",
       "title": "Canlı yayında Kerbela'ya saldırı anı! Korkunç görüntüler",
       "link": "https://www.milliyet.com.tr/dunya/canli-yayinda-kerbelaya-saldiri-ani-korkunc-goruntuler-7838100"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Güney Kıbrıs'ta İran füzesi alarmı! Sirenler çaldı, sığınaklara koştular",
-      "link": "https://www.milliyet.com.tr/dunya/son-dakika-guney-kibrista-iran-fuzesi-alarmi-sirenler-caldi-siginaklara-kostular-7838093"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "Türkiye'nin Havana Büyükelçiliği, 'tahliye' iddialarını yalanladı",
-      "link": "https://www.milliyet.com.tr/dunya/turkiyenin-havana-buyukelciligi-tahliye-iddialarini-yalanladi-7838084"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "ABD-İsrail saldırısının ardından İran Cumhurbaşkanı Pezeşkiyan'dan ilk açıklama",
-      "link": "https://www.milliyet.com.tr/dunya/son-dakika-abd-israil-saldirisinin-ardindan-iran-cumhurbaskani-pezeskiyandan-ilk-aciklama-7838039"
-    },
-    {
-      "paper": "Milliyet",
-      "group": "national",
-      "title": "İran füzeleri havada imha edildi, parçaları Suriye'ye düştü",
-      "link": "https://www.milliyet.com.tr/gundem/iran-fuzeleri-havada-imha-edildi-parcalari-suriyeye-dustu-7838178"
     },
     {
       "paper": "Milliyet",
@@ -336,6 +330,12 @@
       "group": "national",
       "title": "Yola dökülen pancarlar faciaya neden oldu! 2 ölü, 3 ağır yaralı",
       "link": "https://www.milliyet.com.tr/gundem/yola-dokulen-pancarlar-faciaya-neden-oldu-2-olu-3-agir-yarali-7838140"
+    },
+    {
+      "paper": "Milliyet",
+      "group": "national",
+      "title": "Bursa'da kontrolden çıkan TIR ortalığı savaş alanına çevirdi",
+      "link": "https://www.milliyet.com.tr/gundem/bursada-kontrolden-cikan-tir-ortaligi-savas-alanina-cevirdi-7838134"
     },
     {
       "paper": "Milliyet",
@@ -384,6 +384,36 @@
       "group": "national",
       "title": "Fiber ağ uzunluğu 613 bin km’ye çıktı",
       "link": "https://www.milliyet.com.tr/ekonomi/fiber-ag-uzunlugu-613-bin-kmye-cikti-7837870"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Yılbaşı ve hafta sonu tatili birleşti: Uludağ'da tatilci yoğunluğu",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/yilbasi-ve-hafta-sonu-tatili-birlesti-uludag-da-tatilci-yogunlugu-2570069"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Denizi yok ama tezgahlarda tam 30 çeşit var! Kilosu 70 liradan balık satılıyor....",
+      "link": "https://www.cumhuriyet.com.tr/yasam/denizi-yok-ama-tezgahlarda-tam-30-cesit-var-kilosu-70-liradan-balik-satiliyor-2570068"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Muş İl Milli Eğitim Müdürü görevden alındı: AKP'li vekilin yeğenini atamadığı iddia edildi",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/mus-il-milli-egitim-muduru-gorevden-alindi-akp-li-vekilin-yegenini-atamadigi-iddia-edildi-2570067"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Dünyanın en iyi kahveleri gelecekte daha kötü tat verebilir: İklim krizi aromayı ve fiyatı vuracak",
+      "link": "https://www.cumhuriyet.com.tr/yasam/dunyanin-en-iyi-kahveleri-gelecekte-daha-kotu-tat-verebilir-iklim-krizi-aromayi-ve-fiyati-vuracak-2570066"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Acı tesadüf... Kalp krizi geçiren uzman çavuşun babası da aynı nedenle ölmüş",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/aci-tesaduf-kalp-krizi-geciren-uzman-cavusun-babasi-da-ayni-nedenle-olmus-2570065"
     },
     {
       "paper": "Cumhuriyet",
@@ -464,40 +494,88 @@
       "link": "https://www.cumhuriyet.com.tr/turkiye/kocaeli-nde-66-yasindaki-kadin-evinde-olu-bulundu-2570052"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "YENİ Parti, 2027 bütçesinin 'faiz' yükünü açıkladı: Emekli ve öğrenci için dikkat çeken hesap",
-      "link": "https://www.cumhuriyet.com.tr/siyaset/yeni-parti-2027-butcesinin-faiz-yukunu-acikladi-emekli-ve-ogrenci-icin-dikkat-ceken-hesap-2570051"
+      "title": "AB uçuş emniyeti kurumu, Orta Doğu'da 12 ülkenin hava sahasında uçulmaması tavsiyesinde bulundu",
+      "link": "https://www.trthaber.com/haber/dunya/ab-ucus-emniyeti-kurumu-orta-doguda-12-ulkenin-hava-sahasinda-uculmamasi-tavsiyesinde-bulundu-968980.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Arz düştü, fiyatlar uçuşa geçti! Geçen yıl umduğunu bulamayan çiftçinin yüzü güldü",
-      "link": "https://www.cumhuriyet.com.tr/yasam/arz-dustu-fiyatlar-ucusa-gecti-gecen-yil-umdugunu-bulamayan-ciftcinin-yuzu-guldu-2570050"
+      "title": "Katar İçişleri Bakanlığı: Başkent Doha'daki ABD Büyükelçiliği binası insansız hava aracıyla hedef alındı",
+      "link": "https://www.trthaber.com/haber/dunya/katar-icisleri-bakanligi-baskent-dohadaki-abd-buyukelciligi-binasi-insansiz-hava-araciyla-hedef-alindi-968979.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "18 yaşındaki sürücünün feci ölümü! Otomobille evin duvarından içeri girdi",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/18-yasindaki-surucunun-feci-olumu-otomobille-evin-duvarindan-iceri-girdi-2570048"
+      "title": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
+      "link": "https://www.trthaber.com/haber/dunya/iran-saglik-bakanligi-abd-ve-israilin-duzenledigi-saldirilarda-97-kisi-hayatini-kaybetti-968978.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Keçiörengücü Başkanı açıkladı: Galatasaray ile Barış Alper Yılmaz görüşmesi",
-      "link": "https://www.cumhuriyet.com.tr/spor/keciorengucu-baskani-acikladi-galatasaray-ile-baris-alper-yilmaz-gorusmesi-2570049"
+      "title": "Kuveyt: Hava savunma sistemleri İran kaynaklı füze saldırılarına karşı koyuyor",
+      "link": "https://www.trthaber.com/haber/dunya/kuveyt-hava-savunma-sistemleri-iran-kaynakli-fuze-saldirilarina-karsi-koyuyor-968977.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Fatih Erbakan’dan ABD ve İsrail’in İran’a saldırılarına tepki: 'İncirlik ve Kürecik üsleri kapatılmalı'",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/fatih-erbakan-dan-abd-ve-israil-in-iran-a-saldirilarina-tepki-incirlik-ve-kurecik-usleri-kapatilmali-2570045"
+      "title": "Suudi Arabistan'ın başkenti Riyad'daki ABD Büyükelçiliği yeniden hedef alındı",
+      "link": "https://www.trthaber.com/haber/dunya/suudi-arabistanin-baskenti-riyaddaki-abd-buyukelciligi-yeniden-hedef-alindi-968976.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İran basını: ABD ve İsrail, Huzistan eyaletindeki Bender İmam ve Karun petrokimya tesislerine saldırı düzenledi",
+      "link": "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israil-huzistan-eyaletindeki-bender-imam-ve-karun-petrokimya-tesislerine-saldiri-duzenledi-968975.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "DMM'den Türk hava sahası ve İran sınır kapıları iddialarına yalanlama",
+      "link": "https://www.trthaber.com/haber/gundem/dmmden-turk-hava-sahasi-ve-iran-sinir-kapilari-iddialarina-yalanlama-968974.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İran Devrim Muhafızları: ABDİsrail'in saldırılarında 3 asker öldü",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abd-israilin-saldirilarinda-3-asker-oldu-968973.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+      "link": "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu-968972.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Emirates, bugün ve yarın için çok sayıda uçuşunu iptal etti",
+      "link": "https://www.trthaber.com/haber/dunya/emirates-bugun-ve-yarin-icin-cok-sayida-ucusunu-iptal-etti-968971.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Irak'ta 28 kişi hayatını kaybetti, 120 kişi yaralandı",
+      "link": "https://www.trthaber.com/haber/dunya/irakta-28-kisi-hayatini-kaybetti-120-kisi-yaralandi-968970.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "İran basını: Daha önce de saldırılara maruz kalan Natanz Nükleer Tesisi yeniden hedef alındı",
+      "link": "https://www.trthaber.com/haber/dunya/iran-basini-daha-once-de-saldirilara-maruz-kalan-natanz-nukleer-tesisi-yeniden-hedef-alindi-968969.html"
+    },
+    {
+      "paper": "TRT Haber",
+      "group": "national",
+      "title": "Huzistan Valiliği: ABD ve İsrail, Abadan Petrol Rafinerisi'ne saldırdı",
+      "link": "https://www.trthaber.com/haber/dunya/huzistan-valiligi-abd-ve-israil-abadan-petrol-rafinerisine-saldirdi-968968.html"
     },
     {
       "paper": "TRT Haber",
       "group": "national",
       "title": "ABD ve İsrail'in İran'a saldırılarında en az 60 kişi öldü, onlarca kişi yaralandı",
-      "link": "https://www.trthaber.com/haber/dunya/abd-ve-israilin-irana-saldirilarinda-en-az-60-kisi-oldu-onlarca-kisi-yaralandi-968967.html"
+      "link": "https://www.trthaber.com/haber/guncel/abd-ve-israilin-irana-saldirilarinda-en-az-60-kisi-oldu-onlarca-kisi-yaralandi-968967.html"
     },
     {
       "paper": "TRT Haber",
@@ -522,84 +600,6 @@
       "group": "national",
       "title": "Lufthansa, Orta Doğu'da 6 noktaya uçuşlarını askıya aldı",
       "link": "https://www.trthaber.com/haber/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi-968963.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İran, İsrail'e ait ikinci İHA'yı düşürdüğünü duyurdu",
-      "link": "https://www.trthaber.com/haber/dunya/iran-israile-ait-ikinci-ihayi-dusurdugunu-duyurdu-968962.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Kömürhan Köprüsünden 6 yılda 20,7 milyon araç geçti",
-      "link": "https://www.trthaber.com/haber/turkiye/komurhan-koprusunden-6-yilda-207-milyon-arac-gecti-968961.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Pezeşkiyan: İran'a yönelik her türlü saldırganlık ezici bir karşılıkla yanıtlanacak",
-      "link": "https://www.trthaber.com/haber/dunya/pezeskiyan-irana-yonelik-her-turlu-saldirganlik-ezici-bir-karsilikla-yanitlanacak-968960.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Kuveyt ordusu: İran'ın sabah saatlerinden bu yana Kuveyt'e düzenlediği saldırılarda 3 Mısırlı hayatını kaybetti, 3 kişi yaralandı",
-      "link": "https://www.trthaber.com/haber/dunya/kuveyt-ordusu-iranin-sabah-saatlerinden-bu-yana-kuveyte-duzenledigi-saldirilarda-3-misirli-hayatini-kaybetti-3-kisi-yaralandi-968959.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İran Devrim Muhafızları, küresel ticareti gelecek uzun yıllar boyunca aksatmakla tehdit etti",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuresel-ticareti-gelecek-uzun-yillar-boyunca-aksatmakla-tehdit-etti-968958.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "MKE 2026'da milyonlarca fişek ve mühimmat ile yüzlerce silah teslim etti",
-      "link": "https://www.trthaber.com/haber/savunma/mke-2026da-milyonlarca-fisek-ve-muhimmat-ile-yuzlerce-silah-teslim-etti-968957.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Almanya'dan ABD ve İran'a diplomatik müzakerelere dönme çağrısı",
-      "link": "https://www.trthaber.com/haber/dunya/almanyadan-abd-ve-irana-diplomatik-muzakerelere-donme-cagrisi-968956.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İran saldırıları nedeniyle BAE'de hava savunma sistemleri bir kez daha devreye girdi",
-      "link": "https://www.trthaber.com/haber/dunya/iran-saldirilari-nedeniyle-baede-hava-savunma-sistemleri-bir-kez-daha-devreye-girdi-968955.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Irak, İran savaşı sırasında çıkan çatışmaların ortasında kaldı",
-      "link": "https://www.trthaber.com/haber/dunya/irak-iran-savasi-sirasinda-cikan-catismalarin-ortasinda-kaldi-968954.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "AB'den ABD ve İsrail'in İran'a yönelik yeni saldırılarının ardından diplomasi çağrısı",
-      "link": "https://www.trthaber.com/haber/dunya/abden-abd-ve-israilin-irana-yonelik-yeni-saldirilarinin-ardindan-diplomasi-cagrisi-968953.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "BM Özel Raportörü, İran'a yönelik hukuka aykırı saldırıları kınadı",
-      "link": "https://www.trthaber.com/haber/dunya/bm-ozel-raportoru-irana-yonelik-hukuka-aykiri-saldirilari-kinadi-968952.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Bağdat kenti ile Musenna ve Diyala vilayetlerine düzenlenen saldırılarda ölü ve yaralılar olduğu bildirildi",
-      "link": "https://www.trthaber.com/haber/dunya/bagdat-kenti-ile-musenna-ve-diyala-vilayetlerine-duzenlenen-saldirilarda-olu-ve-yaralilar-oldugu-bildirildi-968951.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İran Dışişleri Bakanı Arakçi: İran, egemenliğini ve toprak bütünlüğünü savunmaya kararlı",
-      "link": "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-iran-egemenligini-ve-toprak-butunlugunu-savunmaya-kararli-968950.html"
     },
     {
       "paper": "NTV",
