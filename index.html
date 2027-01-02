@@ -339,6 +339,20 @@ header .brand-logo{
 @media(max-width:650px){.tv-hub{margin-bottom:25px;padding-top:14px}.tv-hub-head{padding:11px 10px}.tv-icon{font-size:25px}.tv-brand p{font-size:9px}.tv-live-pill{font-size:8px;padding:7px 8px}.tv-content{grid-template-columns:1fr;padding:9px;gap:9px}.tv-player-screen{min-height:150px}.tv-player-actions{align-items:flex-start;flex-direction:column}.tv-player-actions span{text-align:left}.tv-channel{flex-basis:88px;min-height:69px}.tv-schedule{padding:11px}}
 @media(prefers-reduced-motion:reduce){.tv-live-pill i,.tv-onair i{animation:none}}
 
+
+/* Medyantep TV YouTube kanal kartı */
+.medyantep-channel-card{position:relative;isolation:isolate;overflow:hidden;margin:14px 0 0;padding:0 13px 13px;border:1px solid #334b68;border-radius:13px;background:radial-gradient(circle at 95% 8%,#a9273c66,transparent 34%),linear-gradient(145deg,#0d192b,#1c3553 62%,#101d30);color:#fff;box-shadow:0 9px 22px #0b1b3026}
+.medyantep-channel-card:after{content:"";position:absolute;z-index:-1;width:150px;height:150px;right:-65px;bottom:35px;border:1px solid #ffffff12;border-radius:50%;box-shadow:0 0 0 18px #ffffff08,0 0 0 36px #ffffff05}
+.mtv-card-top{display:flex;align-items:center;gap:7px;padding:11px 0;border-bottom:1px solid #ffffff20;color:#d8e1ec;font-size:9px;font-weight:900;letter-spacing:1.1px}
+.mtv-live-dot{width:7px;height:7px;border-radius:50%;background:#ed4054;box-shadow:0 0 0 4px #ed405426}.mtv-youtube-mark{margin-left:auto;color:#ff4659;font-size:17px}
+.mtv-card-brand{display:flex;align-items:center;gap:11px;padding:17px 1px 14px}
+.mtv-play-emblem{display:grid;place-items:center;flex:0 0 49px;width:49px;height:49px;border:1px solid #ffffff38;border-radius:13px;background:linear-gradient(145deg,#e52b43,#9f142a);font-size:21px;box-shadow:0 5px 14px #0004}
+.mtv-card-brand>div:last-child{min-width:0}.mtv-card-brand>div:last-child>span{font-size:8px;letter-spacing:1.2px;color:#e6b967;font-weight:900}
+.mtv-card-brand h2{font-size:20px;line-height:1.1;letter-spacing:.4px;margin:5px 0}.mtv-card-brand h2 b{color:#f04b5b}.mtv-card-brand p{font-size:10px;line-height:1.5;color:#c5d0df;margin:0}
+.mtv-channel-button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:39px;border-radius:7px;background:#e52b43;color:#fff;font-size:11px;font-weight:900;letter-spacing:.45px;box-shadow:0 4px 12px #0003}
+.mtv-channel-button:hover{background:#f13c52}.mtv-subscribe-link{display:block;text-align:center;padding:10px 0 4px;color:#f1c875;font-size:10px;font-weight:800}
+.mtv-card-foot{display:flex;justify-content:space-between;gap:4px;margin-top:8px;padding-top:10px;border-top:1px solid #ffffff20}.mtv-card-foot span{font-size:8px;letter-spacing:.4px;color:#d1dbe7;font-weight:800}
+@media(max-width:600px){.medyantep-channel-card{margin-top:12px;padding-left:12px;padding-right:12px}.mtv-card-brand h2{font-size:19px}}
 </style>
 </head>
 <body>
@@ -408,7 +422,14 @@ header .brand-logo{
       <button class="chip" data-filter="Türkiye">Türkiye</button>
       <button class="chip" data-filter="Gündem">Gündem</button>
     </div>
-    <div class="home-content-layout"><div class="main-news-column"><div class="news-grid" id="newsGrid"><div class="empty">Haberler yükleniyor…</div></div><div id="wideAdSlot" class="ad-stack"><a class="ad-slot ad-slot-main" href="mailto:info@medyantep.com.tr?subject=Medyantep%20Reklam%20Talebi" aria-label="Medyantep geniş reklam alanı için iletişim"><span class="ad-slot-inner"><span class="ad-slot-label">MEDYANTEP REKLAM</span><span class="ad-slot-title">Markanızı Gaziantep’e duyurun</span><span class="ad-slot-note">Geniş reklam alanı · 970 × 110</span><span class="ad-slot-cta">REKLAM VERİN</span></span></a></div></div><aside><div class="corner-panel" aria-label="Köşe yazıları"><div class="corner-head"><h2>KÖŞE YAZILARI</h2><p>Yazarların yorumları ve şehir gündemine bakış</p></div><div class="corner-list" id="cornerList"><div class="corner-empty">Köşe yazıları yükleniyor…</div></div></div><div id="sideAdSlot" class="ad-stack"><a class="ad-slot ad-slot-side" href="mailto:info@medyantep.com.tr?subject=Medyantep%20Reklam%20Talebi" aria-label="Medyantep dikey reklam alanı için iletişim"><span class="ad-slot-inner"><span class="ad-slot-label">SPONSOR ALANI</span><span class="ad-slot-title">İşletmenizi öne çıkarın</span><span class="ad-slot-note">Köşe yazıları yanında · 300 × 250</span><span class="ad-slot-cta">REKLAM VERİN</span></span></a></div>
+    <div class="home-content-layout"><div class="main-news-column"><div class="news-grid" id="newsGrid"><div class="empty">Haberler yükleniyor…</div></div><div id="wideAdSlot" class="ad-stack"><a class="ad-slot ad-slot-main" href="mailto:info@medyantep.com.tr?subject=Medyantep%20Reklam%20Talebi" aria-label="Medyantep geniş reklam alanı için iletişim"><span class="ad-slot-inner"><span class="ad-slot-label">MEDYANTEP REKLAM</span><span class="ad-slot-title">Markanızı Gaziantep’e duyurun</span><span class="ad-slot-note">Geniş reklam alanı · 970 × 110</span><span class="ad-slot-cta">REKLAM VERİN</span></span></a></div></div><aside><div class="corner-panel" aria-label="Köşe yazıları"><div class="corner-head"><h2>KÖŞE YAZILARI</h2><p>Yazarların yorumları ve şehir gündemine bakış</p></div><div class="corner-list" id="cornerList"><div class="corner-empty">Köşe yazıları yükleniyor…</div></div></div><section class="medyantep-channel-card" aria-label="Medyantep TV YouTube kanalı">
+ <div class="mtv-card-top"><span class="mtv-live-dot"></span><span>MEDYANTEP MEDYA AĞI</span><span class="mtv-youtube-mark">▶</span></div>
+ <div class="mtv-card-brand"><div class="mtv-play-emblem">▶</div><div><span>YOUTUBE KANALIMIZ</span><h2>MEDYANTEP <b>TV</b></h2><p>Gaziantep’ten gündeme, özel röportajlardan belgesellere.</p></div></div>
+ <a class="mtv-channel-button" href="https://youtube.com/@medyanteptv" target="_blank" rel="noopener noreferrer">▶ KANALI ZİYARET ET</a>
+ <a class="mtv-subscribe-link" href="https://youtube.com/@medyanteptv?sub_confirmation=1" target="_blank" rel="noopener noreferrer">YouTube’da abone ol ↗</a>
+ <div class="mtv-card-foot"><span>SON DAKİKA</span><span>ÖZEL HABER</span><span>BELGESEL</span></div>
+</section>
+<div id="sideAdSlot" class="ad-stack"><a class="ad-slot ad-slot-side" href="mailto:info@medyantep.com.tr?subject=Medyantep%20Reklam%20Talebi" aria-label="Medyantep dikey reklam alanı için iletişim"><span class="ad-slot-inner"><span class="ad-slot-label">SPONSOR ALANI</span><span class="ad-slot-title">İşletmenizi öne çıkarın</span><span class="ad-slot-note">Köşe yazıları yanında · 300 × 250</span><span class="ad-slot-cta">REKLAM VERİN</span></span></a></div>
 <section class="local-trends" id="gaziantepTrends" aria-label="Gaziantep gündemde">
   <div class="local-trends-head"><span class="local-trends-kicker">GAZİANTEP YEREL GÜNDEM</span><h2>Şehirde Ne Konuşuluyor?</h2><p>Gaziantep ve ilçelerinden öne çıkan haberler</p></div>
   <div class="local-trend-tabs" role="tablist" aria-label="Haber sıralaması">
