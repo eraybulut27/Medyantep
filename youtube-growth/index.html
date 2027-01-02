@@ -27,7 +27,7 @@
 <section class="panel"><h2 style="margin-top:0">Son 28 günlük izlenme eğilimi</h2><div id="chart" class="chart"></div><p id="chartNote" class="note">Grafik, kanal bağlantısı kurulduğunda oluşturulur.</p></section>
 <section class="panel">
 <h2 style="margin-top:0">Medyantep içerik stratejisi</h2>
-<p class="note">Kanalın son 28 günlük verilerine göre uygulanabilir yayın önerileri.</p>
+<p class="note">Haber, belgesel, bilgilendirme, röportaj ve Shorts formatlarını birlikte değerlendiren yayın önerileri.</p>
 <div id="recommendations" class="note">Kanal verileri yenilendiğinde öneriler burada gösterilir.</div>
 </section>
 <section class="panel">
@@ -41,6 +41,17 @@
 <div id="contentPlan" class="note"></div>
 </section>
 <section class="panel">
+<section class="panel">
+<h2 style="margin-top:0">Belgesel ve bilgilendirme içerik atölyesi</h2>
+<p class="note">Medyantep TV yalnızca son dakika haberleriyle sınırlı kalmayacak. Kalıcı izlenme ve güven oluşturabilecek özgün, kaynaklı ve dikkat çekici anlatımlar da üretecek.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-top:12px">
+<div class="metric"><small>Şehir hafızası</small><strong style="font-size:17px">Gaziantep’in bilinmeyen hikâyeleri</strong><p class="note">Tarihi yapılar, eski mahalleler, Zeugma, zanaatlar ve sözlü tarih.</p></div>
+<div class="metric"><small>Bilgilendirme</small><strong style="font-size:17px">Merak edilenler</strong><p class="note">Kamu hizmetleri, tüketici hakları, afet hazırlığı ve günlük yaşam rehberleri.</p></div>
+<div class="metric"><small>Mini belgesel</small><strong style="font-size:17px">İnsan ve emek</strong><p class="note">Yerel üreticiler, ustalar, çiftçiler ve mesleklerin perde arkası.</p></div>
+<div class="metric"><small>Bilim ve çevre</small><strong style="font-size:17px">Anlaşılır anlatım</strong><p class="note">Su, tarım, çevre, teknoloji ve bilimsel gelişmeleri güvenilir kaynaklarla açıklama.</p></div>
+</div>
+<p class="note"><b>Üretim yöntemi:</b> Her uzun belgeselden 2–4 kısa kesit çıkarılabilir. Her iddia kaynakla doğrulanmalı, arşiv görüntülerinin kullanım hakkı kontrol edilmeli, röportajlarda izin alınmalı ve canlandırmalar gerçek görüntü gibi sunulmamalıdır.</p>
+</section>
 <h2 style="margin-top:0">Haftalık büyüme raporu</h2>
 <p class="note">Güncel analiz özetini ve en iyi performanslı içeriklere yönelik çalışma notlarını CSV dosyası olarak indirebilirsiniz.</p>
 <button id="weeklyReport" class="secondary" type="button">Büyüme raporunu indir</button>
@@ -57,7 +68,7 @@ function renderRecommendations(x){
  const conversion=x.views?((x.gained/x.views)*100).toFixed(2):'0.00';
  el.innerHTML='<ul>'+
  '<li><b>Abone dönüşümü:</b> Son 28 günde '+fmt(x.views)+' görüntülemeye karşılık '+fmt(x.gained)+' abone kazanılmış (yaklaşık %'+conversion+'). Videonun sonunda kısa ve doğal bir abone olma çağrısı deneyin.</li>'+
- '<li><b>Yerel gündem:</b> Gaziantep ve ilçelerinden doğrulanmış gelişmeleri 30–60 saniyelik Shorts ve daha kapsamlı saha haberleri olarak yayınlayın.</li>'+
+ '<li><b>Yerel gündem:</b> Gaziantep ve ilçelerinden doğrulanmış gelişmeleri 30–60 saniyelik Shorts ve daha kapsamlı saha haberleri olarak yayınlayın.</li>'+\n '<li><b>Belgesel ve bilgilendirme:</b> Tarih, kültür, şehir hafızası, bilim ve günlük yaşam konularında kaynaklı 5–12 dakikalık videolar hazırlayın; uzun videolardan Shorts kesitleri çıkarın.</li>'+
  '<li><b>Ulusal gündem:</b> Günün önemli gelişmesini kaynak göstererek kısa özet ve açıklayıcı takip videosu şeklinde sunun.</li>'+
  '<li><b>Haftalık yayın deneyi:</b> 3 yerel Shorts, 2 ulusal gündem videosu ve 1 röportaj yayınlayıp sonuçları karşılaştırın.</li>'+
  '<li><b>Ölçüm:</b> Bu panel şu anda abone, görüntüleme ve izlenme süresini izliyor. Tıklanma oranı ve izleyici tutma için YouTube Studio ayrıntılı raporlarını ayrıca inceleyin.</li></ul>';
