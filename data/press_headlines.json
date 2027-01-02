@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:41:08.449217+00:00",
+  "updated_at": "2027-01-02T06:21:32.010443+00:00",
   "items": [
     {
       "paper": "Hürriyet",
@@ -154,20 +154,62 @@
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Sofranızda yeni bir sayfa açın",
-      "link": "https://www.sabah.com.tr/yazarlar/cumartesi/selahattin-donmez/2027/01/02/sofranizda-yeni-bir-sayfa-acin"
+      "title": "Kazmayı vurduğu an hayatı değişti! Elazığ’da toprağın altından adeta hazine fışkırdı: \"Tam 84 metrekare\"",
+      "link": "https://www.sabah.com.tr/yasam/kazmayi-vurdugu-an-hayati-degisti-elazigda-topragin-altindan-adeta-hazine-fiskirdi-tam-84-metrekare-7734733"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "Başkentte ulaşım çilesine tepki: Artık yeter",
-      "link": "https://www.sabah.com.tr/yasam/baskentte-ulasim-cilesine-tepki-artik-yeter-7734685"
+      "title": "ABD/İsrail-İran savaşında son dakika: İran'ın tepe yönetimi hedefte: ‘Hamaney öldü’ iddiası ortalığı karıştırdı!",
+      "link": "https://www.sabah.com.tr/dunya/canli-abdisrail-iran-savasinda-son-dakika-iranin-tepe-yonetimi-hedefte-hamaney-oldu-iddiasi-ortaligi-karistirdi-7734728"
     },
     {
       "paper": "Sabah",
       "group": "national",
-      "title": "SON DAKİKA | Orta Doğu'da savaş yeniden başladı! ABD-İsrail savaş uçakları İran'ı vurdu: 21 noktada patlama",
-      "link": "https://www.sabah.com.tr/yasam/canli-son-dakika-trump-irana-saldiri-sinyali-vermisti-tahran-ve-meshedde-pes-pese-patlamalar-7734630"
+      "title": "Hükümetin 2027 öncelikleri belli oldu: Emekliye destek sosyal konuta hız: 4 alanda yeni düzenlemeler",
+      "link": "https://www.sabah.com.tr/ekonomi/emekliye-destek-sosyal-konuta-hiz-7734636"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Ebru Şahin, eksi 6 derecede buz gibi suya girdi!",
+      "link": "https://www.sozcu.com.tr/ebru-sahin-eksi-6-derecede-buz-gibi-suya-girdi-p395593"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Tüm bombaların anası (MOAB) nedir? İşte ABD'nin İran'a attğı GBU-43/B bombasının özellikleri ve gücü",
+      "link": "https://www.sozcu.com.tr/tum-bombalarin-anasi-moab-nedir-iste-abd-nin-iran-a-attgi-gbu-43-b-bombasinin-ozellikleri-ve-gucu-p395592"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Sular durulmuyor! Özcan Deniz ve abisi yine karşı karşıya!",
+      "link": "https://www.sozcu.com.tr/sular-durulmuyor-ozcan-deniz-ve-abisi-yine-karsi-karsiya-p395591"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Türk tekstil devi Avrupa'daki fabrikasını kapattı: Yüzlerce kişi işsiz kaldı",
+      "link": "https://www.sozcu.com.tr/turk-tekstil-devi-avrupa-daki-fabrikasini-kapatti-yuzlerce-kisi-issiz-kaldi-p395590"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Bakan Şimşek 2027 yol haritasını duyurdu: Emekli, kiracı ve esnafa üçlü destek paketi",
+      "link": "https://www.sozcu.com.tr/bakan-simsek-2027-yol-haritasini-duyurdu-emekli-kiraci-ve-esnafa-uclu-destek-paketi-p395588"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Covid-19'un çıktığı ülkede salgın hareketliliği: Vakalar 1,75 milyonu aştı! Yeni bir salgın dalgası mı?",
+      "link": "https://www.sozcu.com.tr/covid-19-un-ciktigi-ulkede-salgin-hareketliligi-vakalar-1-75-milyonu-asti-yeni-bir-salgin-dalgasi-mi-p395587"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Federasyon başkanından canlı yayında skandal hareket: Kadın sporcuya yumruk attı",
+      "link": "https://www.sozcu.com.tr/federasyon-baskanindan-canli-yayinda-skandal-hareket-kadin-sporcuya-yumruk-atti-p395586"
     },
     {
       "paper": "Sözcü",
@@ -186,6 +228,12 @@
       "group": "national",
       "title": "Ne Galatasaray, ne Fenerbahçe ne de Beşiktaş! 3. Lig ekibi Süper Lig devlerini solladı",
       "link": "https://www.sozcu.com.tr/ne-galatasaray-ne-fenerbahce-ne-de-besiktas-3-lig-ekibi-super-lig-devlerini-solladi-p395583"
+    },
+    {
+      "paper": "Sözcü",
+      "group": "national",
+      "title": "Ova evinde şüpheli ölüm! Erkek arkadaşı gözaltına alındı",
+      "link": "https://www.sozcu.com.tr/ova-evinde-supheli-olum-erkek-arkadasi-gozaltina-alindi-p395582"
     },
     {
       "paper": "Sözcü",
@@ -230,58 +278,10 @@
       "link": "https://www.sozcu.com.tr/istanbul-da-pazartesi-baslayip-persembeye-kadar-surecek-p395575"
     },
     {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Market alışverişinde yeni dönem: Artık ürünlerin üzerinde yazması zorunlu olacak",
-      "link": "https://www.sozcu.com.tr/market-alisverisinde-yeni-donem-artik-urunlerin-uzerinde-yazmasi-zorunlu-olacak-p395574"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Osimhen dönüyor: İşte forma giyeceği maç",
-      "link": "https://www.sozcu.com.tr/osimhen-donuyor-iste-forma-giyecegi-mac-p395573"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Hulusi Akar'dan fon iddialarına yanıt",
-      "link": "https://www.sozcu.com.tr/hulusi-akar-dan-fon-iddialarina-yanit-p395572"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Son dakika... ABD ve İsrail, İran'ı vurdu... Tahran misilleme saldırıları düzenliyor",
-      "link": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi",
-      "link": "https://www.sozcu.com.tr/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-p395570"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
-      "link": "https://www.sozcu.com.tr/abd-ordusu-iran-a-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi-p395569"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Trump: İran'ı savaşarak yenmek, anlaşmaktan daha kolay",
-      "link": "https://www.sozcu.com.tr/trump-iran-i-savasarak-yenmek-anlasmaktan-daha-kolay-p395567"
-    },
-    {
-      "paper": "Sözcü",
-      "group": "national",
-      "title": "Son Dakika! İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili ve ailesi, saldırılarda hayatını kaybetti",
-      "link": "https://www.sozcu.com.tr/son-dakika-iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ve-ailesi-p395566"
-    },
-    {
       "paper": "Milliyet",
       "group": "national",
       "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD ve İsrail'den İran'a saldırı! Füzeler peş peşe ateşleniyor: 'Tahran'daki kritik isim hayatını kaybetti'",
-      "link": "https://www.milliyet.com.tr/dunya/live-son-dakika-iranin-meshed-kentinde-pes-pese-patlamalar-7837954"
+      "link": "https://www.milliyet.com.tr/dunya/live-son-dakika-abd-ve-israilden-irana-saldiri-fuzeler-pes-pese-atesleniyor-tahrandan-misilleme-yagmuru-7837954"
     },
     {
       "paper": "Milliyet",
@@ -388,6 +388,66 @@
     {
       "paper": "Cumhuriyet",
       "group": "national",
+      "title": "TKDF'den 2026 raporu: 268 kadın cinayeti, 122 şüpheli ölüm...",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/tkdf-den-2026-raporu-268-kadin-cinayeti-122-supheli-olum-2569987"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Galatasaray'ın Torreira kararı sonrası Fiorentina'dan yeni hamle",
+      "link": "https://www.cumhuriyet.com.tr/spor/galatasaray-in-torreira-karari-sonrasi-fiorentina-dan-yeni-hamle-2569986"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Bursa’da minibüs ile hafif ticari araç çarpıştı: 2 yaralı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/bursa-da-minibus-ile-hafif-ticari-arac-carpisti-2-yarali-2569984"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Son dakika depremler! Deprem mi oldu? 2 Ocak 2027 nerede, ne zaman deprem oldu?",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremler-deprem-mi-oldu-2-ocak-2027-nerede-ne-zaman-deprem-oldu-2569985"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "New York Belediye Başkanı Mamdani: 'Amerikan halkı savaş istemiyor'",
+      "link": "https://www.cumhuriyet.com.tr/dunya/new-york-belediye-baskani-mamdani-amerikan-halki-savas-istemiyor-2569983"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Abdullah Avcı'nın acı günü: Babası vefat etti",
+      "link": "https://www.cumhuriyet.com.tr/spor/abdullah-avci-nin-aci-gunu-babasi-vefat-etti-2569982"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "İran'a yönelik saldırıların ardından bazı ülkeler hava sahasını kapattı: Uçaklar İstanbul'a döndü",
+      "link": "https://www.cumhuriyet.com.tr/dunya/iran-a-yonelik-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-ucaklar-istanbul-a-dondu-2569981"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Leeds United, Everton karşısında 3 puanı üç golle aldı",
+      "link": "https://www.cumhuriyet.com.tr/spor/leeds-united-everton-karsisinda-3-puani-uc-golle-aldi-2569980"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Beykoz'da gecekondu alevlere teslim oldu: 1 yaralı",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/beykoz-da-gecekondu-alevlere-teslim-oldu-1-yarali-2569979"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
+      "title": "Bursa'da minibüs ile hafif ticari araç çarpıştı: Yaralılar var",
+      "link": "https://www.cumhuriyet.com.tr/turkiye/bursa-da-minibus-ile-hafif-ticari-arac-carpisti-yaralilar-var-2569978"
+    },
+    {
+      "paper": "Cumhuriyet",
+      "group": "national",
       "title": "Meteoroloji açıkladı: 2 Ocak 2027 hava durumu raporu... Bugün hava nasıl olacak?",
       "link": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-2-ocak-2027-hava-durumu-raporu-bugun-hava-nasil-olacak-2569977"
     },
@@ -434,64 +494,34 @@
       "link": "https://www.cumhuriyet.com.tr/turkiye/ankara-yil-boyu-direnislere-sahne-oldu-madenciler-ve-ogretmenler-haklarini-grevle-aldi-2569904"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Türkiye’nin değerli toprakları yine ranta açıldı: Yalnızca 4 ÇED olumsuz kararı verildi",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/turkiye-nin-degerli-topraklari-yine-ranta-acildi-yalnizca-4-ced-olumsuz-karari-verildi-2569905"
+      "title": "Memur ve emekli zammında gözler 4 Ocak'ta",
+      "link": "https://www.trthaber.com/haber/ekonomi/memur-ve-emekli-zamminda-gozler-4-ocakta-968870.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Altay tankında bir söz daha tutulmadı: 2007’den 2026’ya projenin kilit anları",
-      "link": "https://www.cumhuriyet.com.tr/turkiye/altay-tankinda-bir-soz-daha-tutulmadi-2007-den-2026-ya-projenin-kilit-anlari-2569906"
+      "title": "Irak'ın Erbil kentinde füze saldırıları düzenlendi",
+      "link": "https://www.trthaber.com/haber/dunya/irakin-erbil-kentinde-fuze-saldirilari-duzenlendi-968869.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Bağımsızlık Sevdası",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/oner-yagci/bagimsizlik-sevdasi-2569907"
+      "title": "İran Devrim Muhafızları, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladığını duyurdu",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-korfezdeki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladigini-duyurdu-968868.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Ciddiyet - 2 Ocak 2027",
-      "link": "https://www.cumhuriyet.com.tr/cizerler/ciddiyet-2-ocak-2027-2569930"
+      "title": "İzmir'de aracıyla drift atan sürücüye ceza yağdı",
+      "link": "https://www.trthaber.com/haber/turkiye/izmirde-araciyla-drift-atan-surucuye-ceza-yagdi-968867.html"
     },
     {
-      "paper": "Cumhuriyet",
+      "paper": "TRT Haber",
       "group": "national",
-      "title": "Güç, denge ve sosyal uyumsuzluk - Cihat Karaali",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/guc-denge-ve-sosyal-uyumsuzluk-cihat-karaali-2569932"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Karışık kafayla",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi/karisik-kafayla-2569933"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "2027 nasıl geçer?",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/mustafa-balbay/2027-nasil-gecer-2569934"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Direnişin simgesi Küba",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen/direnisin-simgesi-kuba-2569936"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Demirtaş’ı tasfiye planı",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur/demirtas-i-tasfiye-plani-2569937"
-    },
-    {
-      "paper": "Cumhuriyet",
-      "group": "national",
-      "title": "Homeros’tan yasadışı bahise",
-      "link": "https://www.cumhuriyet.com.tr/yazarlar/murat-agirel/homeros-tan-yasadisi-bahise-2569938"
+      "title": "İran Devrim Muhafızları: ABD'nin Körfez'deki erken uyarı ve füze savunma radarları imha edildi",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-korfezdeki-erken-uyari-ve-fuze-savunma-radarlari-imha-edildi-968866.html"
     },
     {
       "paper": "TRT Haber",
@@ -570,36 +600,6 @@
       "group": "national",
       "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
       "link": "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İrandan ABD ve İsrail'e sert karşılık verileceği mesajı",
-      "link": "https://www.trthaber.com/haber/dunya/irandan-abd-ve-israile-sert-karsilik-verilecegi-mesaji-968852.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
-      "link": "https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "Trump, İran'ı savaşarak yenmenin anlaşmaktan daha kolay olduğunu söyledi",
-      "link": "https://www.trthaber.com/haber/dunya/trump-irani-savasarak-yenmenin-anlasmaktan-daha-kolay-oldugunu-soyledi-968850.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için yasa dışı ve ahlak dışı nitelemesi",
-      "link": "https://www.trthaber.com/haber/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi-968849.html"
-    },
-    {
-      "paper": "TRT Haber",
-      "group": "national",
-      "title": "İran: ABD/İsrail'in düzenlediği saldırılarda Bender Abbas ve Tebriz kentinde 7 kişi yaşamını yitirdi",
-      "link": "https://www.trthaber.com/haber/dunya/iran-abdisrailin-duzenledigi-saldirilarda-bender-abbas-ve-tebriz-kentinde-7-kisi-yasamini-yitirdi-968848.html"
     },
     {
       "paper": "NTV",
@@ -946,8 +946,8 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te mahalleyi boşaltıyorlar - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXp5ZXAxaEtaVmpjQW11MU1yZXpJckc1bHJJSjhNdEo3LU1rMlpOZTBQb1NhTWQxQS1kLWFNS0t5N3JnNDlMNDVCUmxEOVZ5U2JJWE9fdzg5dnRxRjd1TTl4Yjc4bkt4eW12R0oxUkFtUk5LZWx0QmJMSXZTcXFFZ0E4SXE2U1RTQWfSAY8BQVVfeXFMTWppcWdqeTZ4QjAzWk9lZHdxYlB5SXcwUVNIeFBvdTJCRmk4ejdOMDdpSE1ETDF5aHBpZjk4dWxyZjZBc2pxcEhiWTIxR3c3bkVkTVp5UGptRkN3YXdyNFFXQjctVHpId2pLUmZHOUduWDJhdE9TVnNRcElwRm1fZlZsbWVmRkZHRnN3T0Ntam8?oc=5"
+      "title": "Gaziantep'e çok önemli atama - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzcDFLaWtBNXNTM0o3ZFd3VFlacnpwNS1qOV9VUWpMSkFaMVBscWhSbkJvV0EyYjU5SEVrZnV3R2xMRGQ4a0p3U2pndVdReGQxMlBQcHdOU3N2TXdkX1JYczJEWGJUS0RNSXBDdWNXRVZSYWlSQW5lb1UzOEdlWDTSAYQBQVVfeXFMT1hmU05IeWVTbmRTYlZIQk1VOXA1VWhmQ3Z2VGg3NmF2blE2cUlWeEdIcTBZTlhzdlplcjgya3Q3ZGQ2Qlhha3VKbmZ2MDkzZ05hek4wSTZvakZFVXIzaEE4WElLaHRnUkRSMkFDc0VNZ0ZvVUU3aVdSZUdIQnRkNnRXNDZM?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -958,20 +958,20 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep'te oraya giden ilk 1.000 kişi hediyeyi alacak - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlRBZDFuXzc3cEVGWFIwTzU5Vkd5RzRvV3AtV0pXZlNxU3dDVWU0QjRPRDJKMHlDS2FJUmRkclpkaTRXYUx6eWZiUC1obVNIem94TVQwUDB3dDlFaEhCX1drajA4QVNxOFRhX29ZSGN0bXkweThFeUctN1VPQ1JzTVMzNzRKdTRvMXRWdDZDc0luVDFuZnlJTkVkQ25LdXNNalHSAacBQVVfeXFMTXdoVG9PQVBOdEdlZnNRZlI0YVJqV2FiczkxdXY3dmtmWWMyRGxXY2w4aktPbGlPcEN4M2VSUkxHMnRpNWtheGRjcmZPS0plQ2QzX0pERV94ZVViZ1ZmX1dnLTRYTnBqVnlEeGhPQW02cmxhZjJfX0NleHgzVWhKT3JuVEc1U0hlRlp1TE10MnpVQ01RcnZfcXF6RGxJeFB3dmR2NGFrV0k?oc=5"
-    },
-    {
-      "paper": "Gaziantep gündemi",
-      "group": "local",
       "title": "SON DAKİKA! Gaziantep FK'da Volkan Demirel'i yıkan karar! - Gaziantep Oluşum Gazetesi",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVdTWVc2WVlQM0lwMEZ1UDA4dzIxcTQ1anhUUEdlQ01aSThpZlA0ejRjZkd4UFNscmVuQ292a241SUNzUl9RZmJIMXg1QWVmY0xCejFRR3AxUXRmT2pmUC1QYjVfUjg3ZkZMWUk3YWN0eEhZRC1paDI5VDR6SFl2dEV4U1JUclNqNjdzZGx4S05ISFA3TFRTQ2JsaHFIeTlaU0HSAacBQVVfeXFMTXh3TGk3VG9jdHBPc0hFUjh6LWhWa0djbkZVQmZXRm41M1VOMTRVcTM5T29iU3g3aHBoYk0zbXJDb3d1eEduTmVYVDhNQ1BaRTRyX2RndVJOZDJxNzFQdW16LXMwTnl0Y2k1NjRUNmNGUGZscmw1dFREYlF6MFdrMWQwMUE0N0ZTYjZIdnFnWGZfcTZGM18waDFDa29OZ2tlV1gxT3ZqSTg?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
+      "title": "Gaziantep FK Trabzonspor'un kalecisini istiyor - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVFhZDk1S1MxMzJPbmNOOXdFaFVyQVViTEtpOUhjckM1QkxyRm5BRlhxcTVKamVYWmFVd0FqeU5xM21TV3ZPeG9EYVdpWkZVLWZpOFRSMG1ObGs3NWc3S0pwRm5FYXV5OVpCby1aS01CcVktN1FfeV96OUtzTHFFMnJyMW1BWVhJUFJjYnA2b2owSVlQNUNZ0gGcAUFVX3lxTE9veVFRVlJnYlhFUkhLOEJGcTNxVndEYjhYV2czZW5SdXZtZTR6NndmUS12a3FUNlNpUEo3ZExUUl9UaXd1Ukdyd1JvS1FWclRQTTcxSVNpWGxzc2gzLUxZUHBWdFNfRGc1WTIwVFg5X1E4YmlFNnU2dDM3c082cFBSLWFJMm13cEo1SkRoQVllbWx4OWdienNHSkh5bA?oc=5"
+    },
+    {
+      "paper": "Gaziantep gündemi",
+      "group": "local",
       "title": "Gaziantep'in 2026 gurur tablosu! Japonya'dan Avrupa'ya ödülleri topladı - Haber 7",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWY5d1hLaUVSRXFDUEVzek9pdzhReHA5WHFZU1g1ZF9HbnRVTlZyLXhFZmh0LU1sZUhzSWZfQlduUjM3bUUzN0s5dXlMS1dXV0dfelpfTGJKN29CZ0lBRFBFeS1rTWlIZGlYUXpCU0V0ODYzLThueTZ2YzNLVUozb0J5a25hUWsteHp6RldIaW5CWWFlRlIteFhINUxFclE0bG5Nb1Z4ZWJwdnFGT0U2WE9TdnhoTmPSAboBQVVfeXFMTUtiekFhTmtLV2RsYzNpRkY2aUZrX0wwMzF0TGZrTDFDdkxheU9sX1loS2V3Rm96cDljeUlpLWxIQXlmaHVUVUZHSldWYlBkaWdZNVA1NlZrQ05mUHc1Tm9sNE9kd1BVU01fd1pjTENwOUNaMUhabk9ZNkxRMlhvSFdyYXRWWnZURVc3ZEFFQ1RxU0NGbHdfaUsyU3Rqc0xPZmR2enZYOFZkaExiXzdjNHktR3lvTlZadkJB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYWY5d1hLaUVSRXFDUEVzek9pdzhReHA5WHFZU1g1ZF9HbnRVTlZyLXhFZmh0LU1sZUhzSWZfQlduUjM3bUUzN0s5dXlMS1dXV0dfelpfTGJKN29CZ0lBRFBFeS1rTWlIZGlYUXpCU0V0ODYzLThueTZ2YzNLVUozb0J5a25hUWsteHp6RldIaW5CWWFlRlIteFhINUxFclE0bG5Nb1Z4ZWJwdnFGT0U2WE9TdnhoTmM?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
@@ -1024,14 +1024,14 @@
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Gaziantep Büyükşehir'den 2026'da engelli ve yaşlı bireylere kapsamlı destek - Haber 7",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9wa3dtcWpSZUNqeFhuRkk1U1pGM0FvOUo0NU1HdW5oeWZrazdva2VrZWp4RElDV1JvVUhNNlc5c1N1TXV5b2NFUzhmZmFOWmYxWUEyaFFKV3dHSVB5SFRmUDVYZ3Nmakt1S2RTbkk3ZlFwRFNmYzRPZ2wtMjFhS0lfU2FmUXkzWXZTdnhPci1JcGdhUXoyeDdsajVlUHdWUFluUG9hNG5vc2h5VkduVl81V2xVdG540gHAAUFVX3lxTE5DbEpVQWFPOHJmSWpBeDlGWWpYSFMtdnR1RWJEQVRYOXNNSlNRUWRJeElfRkl3aV9kbWgxbmRqVFFkWWs2RU84cDZxNTQ4UUVPalItLUNwSURXNk85eTNrZlMtcnctWUpBWnZvLU82UHlScjFsQjdJcDJwZlNFVDJwYV9LUXctLVVpOWpDU0Q1SUxWVDBMNHMtOHdmOGF6LVBWZFliNEJ4OC02TF9LMUo5X1k2S01IVmkxeW1GeFNoOA?oc=5"
+      "title": "Gaziantep'te mahalleyi boşaltıyorlar - Gaziantep Oluşum Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXp5ZXAxaEtaVmpjQW11MU1yZXpJckc1bHJJSjhNdEo3LU1rMlpOZTBQb1NhTWQxQS1kLWFNS0t5N3JnNDlMNDVCUmxEOVZ5U2JJWE9fdzg5dnRxRjd1TTl4Yjc4bkt4eW12R0oxUkFtUk5LZWx0QmJMSXZTcXFFZ0E4SXE2U1RTQWfSAY8BQVVfeXFMTWppcWdqeTZ4QjAzWk9lZHdxYlB5SXcwUVNIeFBvdTJCRmk4ejdOMDdpSE1ETDF5aHBpZjk4dWxyZjZBc2pxcEhiWTIxR3c3bkVkTVp5UGptRkN3YXdyNFFXQjctVHpId2pLUmZHOUduWDJhdE9TVnNRcElwRm1fZlZsbWVmRkZHRnN3T0Ntam8?oc=5"
     },
     {
       "paper": "Gaziantep gündemi",
       "group": "local",
-      "title": "Bağ evinde yangın 1 ölü - Gaziantep Oluşum Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12UDBCVGJ1dW10YU9JMTVUQVE3NHExR1N3VWpFb3NIdE9udHdjcE5KemVscGJhRmQ3aGJNTG10bS1QNk90Z3hET182ekh0d0ZXamJNcHhZMXZxSnNDNDZheDV4QXltSDZZQm8tZmJUdUZrRllWYmh5VUt30gF_QVVfeXFMTXFsRzN2U3pqZU9LaW1ISXdaeThOOXFrZVh1SUZ6a016UW1WS3JZWV92dTNrTkQ4ellkMG1XUDNlSGp6Ty15UUtJOEg2QXM1RW1hM21nVjRBbXE2QXl0MmJYZEJydFlIVlgtd2IxeW91aXZPcHdRS0w1ajk2Tm9mZw?oc=5"
+      "title": "Gaziantep Büyükşehir'den 2026'da engelli ve yaşlı bireylere kapsamlı destek - Haber 7",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVG9wa3dtcWpSZUNqeFhuRkk1U1pGM0FvOUo0NU1HdW5oeWZrazdva2VrZWp4RElDV1JvVUhNNlc5c1N1TXV5b2NFUzhmZmFOWmYxWUEyaFFKV3dHSVB5SFRmUDVYZ3Nmakt1S2RTbkk3ZlFwRFNmYzRPZ2wtMjFhS0lfU2FmUXkzWXZTdnhPci1JcGdhUXoyeDdsajVlUHdWUFluUG9hNG5vc2h5VkduVl81V2xVdG540gHAAUFVX3lxTE5DbEpVQWFPOHJmSWpBeDlGWWpYSFMtdnR1RWJEQVRYOXNNSlNRUWRJeElfRkl3aV9kbWgxbmRqVFFkWWs2RU84cDZxNTQ4UUVPalItLUNwSURXNk85eTNrZlMtcnctWUpBWnZvLU82UHlScjFsQjdJcDJwZlNFVDJwYV9LUXctLVVpOWpDU0Q1SUxWVDBMNHMtOHdmOGF6LVBWZFliNEJ4OC02TF9LMUo5X1k2S01IVmkxeW1GeFNoOA?oc=5"
     },
     {
       "paper": "Araban gündemi",
