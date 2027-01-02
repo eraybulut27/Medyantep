@@ -25,13 +25,41 @@
 <div class="metric"><small>İzlenme süresi</small><strong id="watch">—</strong><span class="muted note">Saat</span></div>
 </section>
 <section class="panel"><h2 style="margin-top:0">Son 28 günlük izlenme eğilimi</h2><div id="chart" class="chart"></div><p id="chartNote" class="note">Grafik, kanal bağlantısı kurulduğunda oluşturulur.</p></section>
+<section class="panel">
+<h2 style="margin-top:0">Medyantep içerik stratejisi</h2>
+<p class="note">Kanalın son 28 günlük verilerine göre uygulanabilir yayın önerileri.</p>
+<div id="recommendations" class="note">Kanal verileri yenilendiğinde öneriler burada gösterilir.</div>
+</section>
+<section class="panel">
+<h2 style="margin-top:0">Haftalık büyüme raporu</h2>
+<p class="note">Güncel analiz özetini ve en iyi performanslı içeriklere yönelik çalışma notlarını CSV dosyası olarak indirebilirsiniz.</p>
+<button id="weeklyReport" class="secondary" type="button">Büyüme raporunu indir</button>
+</section>
 <section class="panel"><h2 style="margin-top:0">İlk büyüme planı</h2><ul class="note"><li>Yerel ve ulusal gündem için düzenli haber/Shorts yayın akışı.</li><li>Her video için güçlü ama yanıltıcı olmayan başlık ve kapak önerileri.</li><li>İzleyici tutma, tıklanma oranı ve abone dönüşümünün haftalık takibi.</li><li>Yayın saatlerini kanalın gerçek izleyici verilerine göre belirleme.</li></ul><p class="note">Bu panel bot abone, sahte izlenme, otomatik beğeni veya yorum üretmez. İçerik performansını artırmaya ve gerçek izleyici kazanmaya odaklanır.</p></section>
 <footer class="note" style="padding:20px 4px">Medyantep TV • Analiz verileri YouTube API üzerinden alınır. Bağlantı için Google Cloud Console'da YouTube Data API v3 ve YouTube Analytics API etkinleştirilmelidir.</footer>
 </main>
 <script>
-let tokenClient=null, accessToken=null;
+let tokenClient=null, accessToken=null, latestSummary={};
 const $=id=>document.getElementById(id), fmt=n=>Number(n||0).toLocaleString('tr-TR');
-function status(t,cls='muted'){$('status').className='status '+cls;$('status').textContent=t}
+
+function renderRecommendations(x){
+ const el=$('recommendations');if(!el)return;
+ const conversion=x.views?((x.gained/x.views)*100).toFixed(2):'0.00';
+ el.innerHTML='<ul>'+
+ '<li><b>Abone dönüşümü:</b> Son 28 günde '+fmt(x.views)+' görüntülemeye karşılık '+fmt(x.gained)+' abone kazanılmış (yaklaşık %'+conversion+'). Videonun sonunda kısa ve doğal bir abone olma çağrısı deneyin.</li>'+
+ '<li><b>Yerel gündem:</b> Gaziantep ve ilçelerinden doğrulanmış gelişmeleri 30–60 saniyelik Shorts ve daha kapsamlı saha haberleri olarak yayınlayın.</li>'+
+ '<li><b>Ulusal gündem:</b> Günün önemli gelişmesini kaynak göstererek kısa özet ve açıklayıcı takip videosu şeklinde sunun.</li>'+
+ '<li><b>Haftalık yayın deneyi:</b> 3 yerel Shorts, 2 ulusal gündem videosu ve 1 röportaj yayınlayıp sonuçları karşılaştırın.</li>'+
+ '<li><b>Ölçüm:</b> Bu panel şu anda abone, görüntüleme ve izlenme süresini izliyor. Tıklanma oranı ve izleyici tutma için YouTube Studio ayrıntılı raporlarını ayrıca inceleyin.</li></ul>';
+}
+function downloadWeeklyReport(){
+ const x=latestSummary;if(!x.views){status('Önce YouTube verilerini bağlayıp güncelleyin.','bad');return}
+ const rows=[['Medyantep TV - Büyüme raporu'],['Metrik','Son 28 gün'],['Abone sayısı',x.subs],['Görüntüleme',x.views],['Kazanılan aboneler',x.gained],['İzlenme süresi (saat)',x.watchHours],['Günlük veri satırı',x.days],[],['Öneri','Aksiyon'],['Yerel haber','3 yerel Shorts ve saha haberi testi'],['Ulusal gündem','2 kısa gündem videosu testi'],['Röportaj','1 özel röportaj yayınlayıp performansını ölç']];
+ const csv='\\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\\r\\n');
+ const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='medyantep-tv-buyume-raporu.csv';a.click();URL.revokeObjectURL(url);
+}
+\nfunction status(t,cls='muted'){$('status').className='status '+cls;$('status').textContent=t}
 function auth(){
  const clientId=$('clientId').value.trim();
  if(!clientId){status('Önce Google OAuth İstemci Kimliği girin.','bad');return}
@@ -55,9 +83,9 @@ async function loadAnalytics(){
   const max=Math.max(1,...rows.map(r=>Number(r[1]||0)));$('chart').innerHTML='';
   rows.slice(-28).forEach(r=>{const b=document.createElement('div');b.className='bar';b.style.height=Math.max(3,Number(r[1]||0)/max*135)+'px';const s=document.createElement('span');s.textContent=String(r[0]).slice(5);b.appendChild(s);$('chart').appendChild(b)});
   $('chartNote').textContent='Son 28 gün: '+date(start)+' – '+date(end)+'. Günlük görüntüleme.';
-  status('Kanal başarıyla bağlandı. Veriler güncellendi.','good');
+  latestSummary={views,gained,watchHours:Math.round(minutes/60),days:rows.length,subs:Number(c.statistics.subscriberCount||0)};\n  renderRecommendations(latestSummary);\n  status('Kanal başarıyla bağlandı. Veriler güncellendi.','good');
  }catch(e){status(e.message,'bad')}
 }
-$('connect').addEventListener('click',auth);
+$('connect').addEventListener('click',auth);\n$('weeklyReport').addEventListener('click',downloadWeeklyReport);
 $('disconnect').addEventListener('click',()=>{if(accessToken&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(accessToken,()=>{});accessToken=null;tokenClient=null;['subs','views','gained','watch'].forEach(id=>$(id).textContent='—');$('chart').innerHTML='';status('Bağlantı kesildi.');});
 </script></body></html>
