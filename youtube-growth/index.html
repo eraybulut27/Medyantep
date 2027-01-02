@@ -42,7 +42,7 @@ function auth(){
 async function api(url){const r=await fetch(url,{headers:{Authorization:'Bearer '+accessToken}});if(!r.ok)throw new Error('YouTube API: '+r.status+' '+(await r.text()).slice(0,180));return r.json()}
 async function loadAnalytics(){
  try{
-  const ch=await api('https://youtube.googleapis.com/youtube/v3/channels?part=snippet,statistics&id=mine');
+  const ch=await api('https://youtube.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true');
   const c=ch.items?.[0];if(!c)throw new Error('Bu Google hesabında yönetilen YouTube kanalı bulunamadı.');
   $('subs').textContent=fmt(c.statistics.subscriberCount);
   const end=new Date(),start=new Date();start.setDate(end.getDate()-28);
